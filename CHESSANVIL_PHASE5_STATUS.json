@@ -1,0 +1,58 @@
+{
+  "phase": 5,
+  "name": "Advertising + Monetization Infrastructure",
+  "sourceImplementation": "PASS",
+  "productionCertification": "REVIEW",
+  "provider": "AdSense-capable, disabled by default",
+  "sourceAudit": {
+    "passed": 24,
+    "failed": 0
+  },
+  "typescriptSyntax": {
+    "version": "5.8.3",
+    "files": 367,
+    "errors": 0
+  },
+  "preserved": {
+    "phase1": "PASS",
+    "phase2": "PASS",
+    "phase3": "PASS",
+    "phase4": "PASS",
+    "multilingualSeo": "PASS",
+    "seoActivationRetention": "PASS",
+    "stableBaseline": "PASS",
+    "stockfishLite": "PASS",
+    "phase48H": "PASS"
+  },
+  "advertisingGuardrails": {
+    "premiumRequestFree": true,
+    "playAnalyzeTrainSlotFree": true,
+    "providerDisabledByDefault": true,
+    "realIdsRequired": true,
+    "cmpReleaseGateRequired": true,
+    "sourcePublisherIdCommitted": false,
+    "adsTxtGeneratedFromRealId": true
+  },
+  "aggregateAdMetrics": [
+    "ad_slot_eligible",
+    "ad_request_started",
+    "ad_request_failed"
+  ],
+  "review": [
+    "Caffeine Motoko stable-migration compile",
+    "post-bindgen Candid parity",
+    "full dependency-backed TypeScript/Biome/Vitest/Vite build",
+    "Caffeine preview/build",
+    "real AdSense account/site approval",
+    "real publisher and ad unit configuration",
+    "certified CMP/provider consent configuration",
+    "live ads.txt authorization",
+    "real ad requests/fill/earnings"
+  ],
+  "localValidator": {
+    "pass": 17,
+    "review": 5,
+    "block": 0,
+    "decision": "REVIEW"
+  }
+}

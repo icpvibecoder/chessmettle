@@ -1,0 +1,10 @@
+PASS	phase6-source	completed
+PASS	phase48h-source	completed
+PASS	phase48h-failure-isolation	completed
+PASS	stockfish-lite	completed
+REVIEW	stockfish-full-assets	not proven/available; see log
+REVIEW	production-qualification	Set CHESSANVIL_CORPUS_ROOT, CHESSANVIL_EVIDENCE_ROOT, CHESSANVIL_PUZZLE_ROOT and CHESSANVIL_EVALUATION_ROOT to certify a real release.
+REVIEW	dependency-backed-frontend	pnpm/project dependencies unavailable; full typecheck/Biome/Vitest/Vite not executed.
+REVIEW	caffeine	Caffeine CLI unavailable.
+
+PASS=4 REVIEW=4 BLOCK=0

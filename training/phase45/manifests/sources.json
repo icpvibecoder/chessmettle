@@ -1,0 +1,136 @@
+{
+  "schema": 4,
+  "phase": 45,
+  "acquired_files": 0,
+  "sources": [
+    {
+      "id": "lichess-rated-games",
+      "url": "https://database.lichess.org/#standard_games",
+      "declared_terms": "CC0 exports via lichess-org/database",
+      "state": "reference_only",
+      "targets": [
+        "human_move",
+        "clock_risk",
+        "opening"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "lichess-evals",
+      "url": "https://database.lichess.org/#evals",
+      "declared_terms": "revalidate selected export/file",
+      "state": "reference_only",
+      "targets": [
+        "objective"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "lichess-puzzles",
+      "url": "https://database.lichess.org/#puzzles",
+      "declared_terms": "CC0",
+      "state": "reference_only",
+      "targets": [
+        "teaching"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "lichess-openings",
+      "url": "https://github.com/lichess-org/chess-openings",
+      "declared_terms": "CC0",
+      "state": "reference_only",
+      "targets": [
+        "opening"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "stockfish-master-binpacks",
+      "url": "https://huggingface.co/datasets/official-stockfish/master-binpacks",
+      "declared_terms": "ODbL catalogue",
+      "state": "reference_only",
+      "targets": [
+        "objective_nnue"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "stockfish-smallnet-binpacks",
+      "url": "https://huggingface.co/datasets/official-stockfish/master-smallnet-binpacks",
+      "declared_terms": "revalidate selected files",
+      "state": "reference_only",
+      "targets": [
+        "objective_nnue"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "stockfish-fishtest-pgns",
+      "url": "https://huggingface.co/datasets/official-stockfish/fishtest_pgns",
+      "declared_terms": "LGPL-3.0 dataset card",
+      "state": "reference_only",
+      "targets": [
+        "engine_test_context"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "lc0-selfplay",
+      "url": "https://lczero.org/play/networks/bestnets/",
+      "declared_terms": "selected run/checkpoint-specific; revalidate at acquisition",
+      "state": "reference_only",
+      "targets": [
+        "policy_value_research",
+        "alternative_candidates"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "syzygy",
+      "url": "https://official-stockfish.github.io/docs/stockfish-wiki/Advanced-topics.html",
+      "declared_terms": "selected source/table-specific",
+      "state": "reference_only",
+      "targets": [
+        "exact_endgame"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "rights-cleared-expert",
+      "url": "local://expert-reviewed",
+      "declared_terms": "licensed/public-domain/user-provided only",
+      "state": "reference_only",
+      "targets": [
+        "teaching",
+        "benchmark"
+      ],
+      "bounded": true,
+      "checksum": null
+    },
+    {
+      "id": "chessanvil-opt-in",
+      "url": "local://consented-evidence",
+      "declared_terms": "opt-in local evidence only",
+      "state": "local_opt_in",
+      "targets": [
+        "personal",
+        "learning_outcome",
+        "clock_risk"
+      ],
+      "bounded": true,
+      "checksum": null
+    }
+  ],
+  "spec_revision": "major-engine-strength-release-2026-10-02",
+  "acquisition_note": "Major-engine source upgrade implemented. No new external dataset/model artifact was acquired in this environment; full Stockfish/Lc0/Maia assets and all training evidence remain REVIEW until actual verified acquisition/runtime execution."
+}

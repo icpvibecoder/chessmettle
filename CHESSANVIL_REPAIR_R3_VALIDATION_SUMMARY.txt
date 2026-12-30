@@ -1,0 +1,66 @@
+CHESSANVIL REPAIR R3 — VALIDATION SUMMARY
+Date: 2026-10-06
+Baseline: Repair R2 cumulative source
+
+STATUS
+  R3_SOURCE_REPAIRED
+  CONNECTED_DEPENDENCY_GATES_PENDING
+  R4_DEPLOYMENT_CERTIFICATION_PENDING
+  PRODUCTION_BLOCKED
+
+SOURCE / BEHAVIOR GATES EXECUTED HERE
+  PASS  Repair R1 source audit                     32/32
+  PASS  Repair R2 access/UX audit                  48/48
+  PASS  Repair R3 release-integrity source audit   42/42
+  PASS  R1 direct behavioral smoke                 19/19
+  PASS  Phase 1 release-integrity source gate      336 URL inventory preserved
+  PASS  Phase 2 Intelligence discovery             39/39
+  PASS  Native activation                          241/241
+  PASS  Phase 3 activation/native polish           96/96
+  PASS  Product metrics source audit
+  PASS  Monetization audit                         24/24
+  PASS  Phase 4 engine source audit                15/15
+  PASS  Phase 5 corpus/reference source audit      20/20
+  PASS  Search/mobile source audit                 143/143
+  PASS  Multilingual SEO source audit
+  PASS  Phase 48D scale fixture/runtime tests
+  PASS  Phase 48E evidence fixture/runtime tests
+  PASS  Phase 48F position/evidence fixture tests
+  PASS  Phase 48H storage/cache/failover harness
+  PASS  TypeScript/TSX parser                      396 files / 0 parse errors
+
+BACKEND / UPGRADE BOUNDARY
+  - src/backend/main.mo changed only to harden existing public product-metric ingestion.
+  - No stable actor field was added or changed.
+  - No public Candid method/signature was added or changed by R3.
+  - No R3 migration file was added.
+  - .old/src/backend/dist/backend.most SHA-256 remains:
+    4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+
+AUDITED RELEASE-GATE REPAIRS
+  - Training focusPattern uses the stored mistake-pattern union instead of string.
+  - Shared Vitest setup now provides matchMedia and BigInt JSON behavior.
+  - Official Vitest regression files include R1 chess truth and R3 browser/provenance/portability cases.
+  - Every non-format Biome diagnostic category identified by the independent audit was repaired at source level.
+  - Engine objective fallback provenance identifies Stockfish 19 Lite when Lite produced the result and records failed full-tier attempts separately.
+  - Anonymous analytics locale/entry/cohort dimensions are server normalized; entry is event-bound; bucket/row caps remain.
+  - Portable coaching evidence export/import is versioned, allowlisted, bounded and rollback-safe, and is available without requiring cloud sign-in.
+  - Unused react-use, react-quill-new, recharts and sharp direct paths were removed.
+
+DEPENDENCY TRIAGE
+  - Current shipped lockfile is NOT falsely described as remediated because this container cannot access npm.
+  - Connected refresh script upgrades Vite/Vitest/PostCSS and applies narrow Seroval/Nano ID/Browserslist security overrides, regenerates the lock and reruns pnpm audit.
+  - Any untriaged critical/high result blocks certification.
+  - braces@3.0.3 remains an explicit REVIEW residual only while no patched version exists and only for developer-controlled build/watch glob input.
+
+NOT EXECUTED / NOT CLAIMED IN THIS CONTAINER
+  REVIEW  dependency-backed pnpm typecheck
+  REVIEW  actual Biome formatter/import-order pass and pnpm check
+  REVIEW  complete official pnpm test with installed dependencies
+  REVIEW  production Vite build on refreshed dependency tree
+  REVIEW  fresh pnpm audit after connected dependency refresh
+  REVIEW  Motoko/Caffeine compilation and authoritative generated Candid parity
+  REVIEW  caffeine check --fix
+  REVIEW  stable-state upgrade rehearsal / live deployment tests (R4)
+
+Run CHESSANVIL_REPAIR_R3_VALIDATE_USERLAND.sh on the connected UserLAnd project tree. It intentionally mutates the tree only through supported pnpm/Biome/Caffeine tooling, then reruns the official gates on that exact result.

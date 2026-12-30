@@ -1,0 +1,28 @@
+{
+  "schema": "chessmettle.c5-5.static-prerender-simulation.v1",
+  "date": "2026-10-06",
+  "productionViteBuild": false,
+  "purpose": "Validate generated crawler HTML from the C5.5 prerenderers without representing it as a dependency-backed production build.",
+  "pass": true,
+  "legacyPublicRoutes": 240,
+  "localizedRoutes": 96,
+  "publishedLocales": 4,
+  "semanticClusters": 24,
+  "multilingualBuiltAuditPass": true,
+  "rootAlternates": {
+    "en": "https://chessanvil.com/en",
+    "fr": "https://chessanvil.com/fr",
+    "ru": "https://chessanvil.com/ru",
+    "zh-Hans": "https://chessanvil.com/zh-hans",
+    "x-default": "https://chessanvil.com/"
+  },
+  "coreStaticMainTokens": {
+    "/": 128,
+    "/analysis": 109,
+    "/openings": 120,
+    "/endgames": 102,
+    "/chess-rules": 116
+  },
+  "coreH2SectionsEach": 3,
+  "note": "A temporary synthetic Vite shell was used only to exercise the prerender generators and built SEO audit. dist was deleted immediately afterward. Official pnpm build remains unverified in this environment."
+}

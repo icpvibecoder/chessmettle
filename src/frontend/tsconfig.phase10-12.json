@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": [],
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": [
+    "src/lib/player/personal-chess-brain.ts",
+    "src/lib/training/adaptive-mastery.ts",
+    "src/lib/preparation/tournament-prep.ts"
+  ]
+}

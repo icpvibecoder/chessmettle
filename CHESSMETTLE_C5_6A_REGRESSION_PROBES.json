@@ -1,0 +1,44 @@
+{
+  "schema": "chessmettle.c5.6a.regression-probes.v1",
+  "generatedAt": "2026-10-31T22:24:26.182Z",
+  "pass": true,
+  "passed": 7,
+  "total": 7,
+  "results": [
+    {
+      "name": "R01 snapshot captures React state rather than self-reference",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R01 response locks at first capture",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R02 exact Stockfish Lite tier fallback remains comparable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R02 heuristic fallback remains unqualified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R02 unavailable result remains unqualified",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R03 predecessor backend baseline restored",
+      "pass": true,
+      "detail": "4143 bytes"
+    },
+    {
+      "name": "duplicate alternativeSolutions JSX removed",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

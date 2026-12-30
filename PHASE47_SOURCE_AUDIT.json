@@ -1,0 +1,19 @@
+{
+  "phase": 47,
+  "mode": "source-only",
+  "generatedAt": "2026-10-03T12:15:10.656Z",
+  "passes": [
+    "96 localized route records",
+    "24 stable semantic page IDs",
+    "localized routes unique",
+    "self canonicals + reciprocal locale clusters encoded",
+    "hreflang reciprocity",
+    "localized body, metadata and breadcrumbs populated",
+    "locale sitemaps match registry",
+    "robots sitemap declaration",
+    "crawlable non-forced language switcher",
+    "runtime html lang + hreflang support",
+    "multilingual terminology registry"
+  ],
+  "failures": []
+}

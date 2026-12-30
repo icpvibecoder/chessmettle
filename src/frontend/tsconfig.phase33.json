@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/lib/training/meta-coach.ts",
+    "src/components/training/MetaCoachPanel.tsx",
+    "src/__tests__/meta-coach.test.ts",
+    "src/lib/training/meta-coach-omega.ts",
+    "src/components/training/MetaCoachOmegaPanel.tsx",
+    "src/__tests__/meta-coach-omega.test.ts",
+    "src/pages/TrainingPage.tsx"
+  ]
+}

@@ -1,0 +1,53 @@
+CHESSANVIL PHASE 8 — FINAL PRODUCTION CERTIFICATION
+
+IMPLEMENTATION: PASS
+CORE RELEASE CERTIFICATION: REVIEW
+FULL PRODUCTION CERTIFICATION: REVIEW
+
+LOCAL CERTIFICATION RUN
+PASS: 16
+REVIEW: 10
+BLOCK: 0
+
+PASS
+- Phase 8 source certification contract: 8/8
+- Phase 1 release integrity
+- Phase 2 localized HTML/404 source repair
+- Phase 3 native activation: 241/241
+- Phase 4 aggregate analytics: 28/28
+- Phase 5 monetization source: 24/24
+- Phase 6 production-qualification source; corpus tier remains NONE and 100M claim false
+- Phase 7 search/mobile audit: 143/143
+- Multilingual registry/source SEO
+- SEO activation/retention repair
+- Real .old backend.most stable baseline retained (1,899 bytes)
+- Stockfish 19 Lite integrity
+- Phase 48H architecture and failure-isolation tests
+- Protected Phase 8 release files unchanged across the local certification run
+- Public URL inventory remains 240 legacy + 96 localized = 336; no new indexable URLs
+
+REVIEW — MUST RUN IN REAL USERLAND/CAFFEINE/DEPLOYED ENVIRONMENT
+- caffeine check --fix: authoritative Motoko stable-upgrade compile + generated Candid/bindings
+- strict Candid parity against src/backend/dist/backend.did
+- pnpm typecheck / Biome / Vitest / real Vite production build
+- final emitted Phase 2/47/7/8 HTML, security, performance and deployment-baseline audits
+- caffeine preview --build
+- complete deployed live crawl, crawler-UA sampling, canonicals/hreflang/JSON-LD/internal links
+- true HTTP 404 with genuine error body and no homepage canonical/schema
+- deployed PWA manifest/service worker/offline behavior
+- real Android CWV, board-first-usable, worker startup/cancel/recovery and offline resume evidence
+- first-party aggregate analytics accepted-count delta/admin report observation
+- AdSense request/CMP/ads.txt evidence only if ads are intentionally enabled
+- real external corpus release qualification only if a production corpus tier is claimed
+- real Deep/Maximum browser runtime only if those engine modes are claimed operational
+
+CURRENT LIVE CHECK
+The configured https://chessanvil.com origin was not reachable from this execution environment, so live HTTP/PWA certification is REVIEW, not PASS.
+
+STRICT RELEASE
+Run:
+  CHESSANVIL_ORIGIN=https://chessanvil.com \
+  CHESSANVIL_PHASE8_OPERATOR_EVIDENCE=./CHESSANVIL_PHASE8_OPERATOR_EVIDENCE.json \
+  ./CHESSANVIL_PHASE8_CERTIFY_USERLAND.sh --strict-release
+
+A `--strict-release` run blocks missing core-release evidence while allowing explicitly unclaimed optional corpus/full-engine capabilities to remain REVIEW. Use `--strict-full` when every optional production capability must also be proven.

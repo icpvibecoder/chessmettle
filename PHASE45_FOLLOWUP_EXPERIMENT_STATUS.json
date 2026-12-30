@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "phase": 45,
+  "revision": "training-runtime-optimization-followup-2026-10-02",
+  "experiments": [
+    {"id":"full-stockfish-official-baseline","status":"REVIEW","reason":"Full browser assets/runtime activation still requires real vendored assets and live target-browser evidence."},
+    {"id":"nnue-stage-a-broad","status":"REVIEW","reason":"Runnable config/runner exists; no audited binpack/trainer compute/checkpoint was run."},
+    {"id":"nnue-stage-b-hardcase","status":"REVIEW","reason":"Requires selected Stage A checkpoint, rights-cleared compatible converted Lc0-derived data, verified difficult positions and ordinary replay."},
+    {"id":"nnue-broad-mixed-staged-comparison","status":"REVIEW","reason":"No three real checkpoints under comparable declared budgets exist."},
+    {"id":"nnue-native-runtime-smoke","status":"REVIEW","reason":"No actual challenger .nnue exists."},
+    {"id":"nnue-wasm-runtime-smoke","status":"REVIEW","reason":"Requires actual challenger .nnue plus full intended browser/WASM build and live worker output."},
+    {"id":"native-cpu-pgo-speed","status":"REVIEW","reason":"Build/benchmark harness exists; no pinned Stockfish 19 source checkout/target CPU measurement was supplied."},
+    {"id":"wasm-speed","status":"REVIEW","reason":"Requires full assets and target browser/device measurements; native results are kept separate."},
+    {"id":"search-spsa-pilot","status":"REVIEW","reason":"Bounded harness exists; placeholder parameters intentionally prevent execution until source-compatible v19 parameters/bounds are reviewed."},
+    {"id":"search-independent-validation","status":"REVIEW","reason":"No independent balanced opening-pair short/target/long match evidence or prespecified SPRT result exists."},
+    {"id":"security-built-dist","status":"REVIEW","reason":"Source security checks ran, but security-audit blocks on missing production dist until UserLAnd build."},
+    {"id":"full-regression-build-caffeine","status":"REVIEW","reason":"pnpm/Caffeine CLI dependencies are unavailable in this container; UserLAnd validator owns these gates."},
+    {"id":"competitor-parity","status":"REVIEW","reason":"No benchmark evidence; no superiority or parity claim is made."},
+    {"id":"chessmimic-commercial-artifacts","status":"BLOCK","reason":"Commercial artifact/teacher/distillation use remains excluded absent separate permission."}
+  ],
+  "source_gates_passed": [
+    "phase45-followup-manifest-honesty",
+    "phase45-followup-config-safety",
+    "phase45-source-audit",
+    "phase40-44-protected-baseline",
+    "phase37-39-source-audit",
+    "phase40-44-source-audit",
+    "stockfish-lite-integrity",
+    "deployment-baseline",
+    "final-release-source-audit",
+    "phase45-core-typescript",
+    "python-script-syntax",
+    "shell-script-syntax"
+  ]
+}

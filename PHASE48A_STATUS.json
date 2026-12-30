@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "phase": "48A",
+  "revision": "corpus-architecture-licensing-2026-10-03",
+  "objective": "Architecture and licensing only; no full corpus ingestion.",
+  "capacity": {
+    "initialReferenceGames": 10000000,
+    "growthTargets": [
+      25000000,
+      50000000,
+      100000000
+    ]
+  },
+  "corpus": {
+    "bulkDataBundled": false,
+    "shardsBundled": 0,
+    "ingestionRuns": 0
+  },
+  "sources": {
+    "approvedMainCorpus": [
+      {
+        "id": "lichess-standard-games",
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "lichess-puzzles",
+        "license": "CC0 1.0"
+      },
+      {
+        "id": "lichess-evaluations",
+        "license": "CC0 1.0"
+      }
+    ],
+    "isolated": [
+      {
+        "id": "lichess-broadcast-isolated",
+        "license": "CC BY-SA 4.0",
+        "enabledForMainCorpus": false
+      }
+    ]
+  },
+  "pass": [
+    "typed corpus domain contracts",
+    "required GameRecord and PositionRecord fields",
+    "external immutable shard/storage interfaces",
+    "query contracts for position/opening/move-frequency/rating/time-control/puzzles/evaluations",
+    "privacy-preserving personalized corpus evidence references",
+    "dataset provenance contract",
+    "CC0 source-class licensing gate",
+    "Broadcast isolation",
+    "public /sources licensing page",
+    "bulk-data exclusion audit",
+    "Phase47 multilingual source audit",
+    "Phase47 protected-hash preservation",
+    "Stockfish asset integrity",
+    "deployment baseline",
+    "legacy final-release source audit",
+    "TypeScript parser validation",
+    "Node/shell syntax validation"
+  ],
+  "review": [
+    "dependency-backed full TypeScript typecheck (node/vite type packages absent in validation environment)",
+    "Biome (pnpm unavailable)",
+    "Vitest runtime (pnpm unavailable)",
+    "real Vite production build (pnpm unavailable)",
+    "Caffeine CLI check/build",
+    "deployed HTTP smoke"
+  ],
+  "block": [
+    "bundling bulk PGN/Zstandard/Parquet corpus data into the application ZIP",
+    "enabling unclear-rights datasets",
+    "mixing CC BY-SA Broadcast data into the main CC0 corpus without separate licensing treatment",
+    "claiming an ingestion run or corpus record count that did not actually run"
+  ]
+}

@@ -1,0 +1,2699 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-10-04T09:53:18.582Z",
+  "legacyUrlCount": 240,
+  "localizedUrlCount": 96,
+  "policy": "Preserve legacy URLs until live replacement/redirect correctness is proven. Never mass-redirect unmatched URLs.",
+  "legacy": [
+    {
+      "url": "https://chessmettle.com/",
+      "path": "/",
+      "classification": "KEEP",
+      "reason": "Legacy English URL remains established until a live one-hop migration is explicitly certified; an equivalent prefixed semantic page exists.",
+      "semanticPageId": "site.home",
+      "localizedEquivalent": "https://chessmettle.com/en"
+    },
+    {
+      "url": "https://chessmettle.com/about",
+      "path": "/about",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/analysis",
+      "path": "/analysis",
+      "classification": "KEEP",
+      "reason": "Legacy English URL remains established until a live one-hop migration is explicitly certified; an equivalent prefixed semantic page exists.",
+      "semanticPageId": "hub.analysis",
+      "localizedEquivalent": "https://chessmettle.com/en/analysis"
+    },
+    {
+      "url": "https://chessmettle.com/chess-rules",
+      "path": "/chess-rules",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms",
+      "path": "/chess-terms",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/battery",
+      "path": "/chess-terms/battery",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/clearance-sacrifice",
+      "path": "/chess-terms/clearance-sacrifice",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/exchange-sacrifice",
+      "path": "/chess-terms/exchange-sacrifice",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/fianchetto",
+      "path": "/chess-terms/fianchetto",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/fortress",
+      "path": "/chess-terms/fortress",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/gambit",
+      "path": "/chess-terms/gambit",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/pawn-chain",
+      "path": "/chess-terms/pawn-chain",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/perpetual-check",
+      "path": "/chess-terms/perpetual-check",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/rook-behind-passed-pawn",
+      "path": "/chess-terms/rook-behind-passed-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/chess-terms/underpromotion",
+      "path": "/chess-terms/underpromotion",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/contact",
+      "path": "/contact",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/data",
+      "path": "/data",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/editorial-policy",
+      "path": "/editorial-policy",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames",
+      "path": "/endgames",
+      "classification": "KEEP",
+      "reason": "Legacy English URL remains established until a live one-hop migration is explicitly certified; an equivalent prefixed semantic page exists.",
+      "semanticPageId": "hub.endgames",
+      "localizedEquivalent": "https://chessmettle.com/en/endgames"
+    },
+    {
+      "url": "https://chessmettle.com/endgames/basic-mating-patterns",
+      "path": "/endgames/basic-mating-patterns",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/connected-passed-pawns",
+      "path": "/endgames/concepts/connected-passed-pawns",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/cutting-off-the-king",
+      "path": "/endgames/concepts/cutting-off-the-king",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/distant-opposition",
+      "path": "/endgames/concepts/distant-opposition",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/opposite-colored-bishops",
+      "path": "/endgames/concepts/opposite-colored-bishops",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/outside-passed-pawn",
+      "path": "/endgames/concepts/outside-passed-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/rook-behind-passed-pawn",
+      "path": "/endgames/concepts/rook-behind-passed-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/triangulation",
+      "path": "/endgames/concepts/triangulation",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/vancura-defense",
+      "path": "/endgames/concepts/vancura-defense",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/wrong-colored-bishop-rook-pawn",
+      "path": "/endgames/concepts/wrong-colored-bishop-rook-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/concepts/zugzwang",
+      "path": "/endgames/concepts/zugzwang",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/key-squares",
+      "path": "/endgames/key-squares",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/king-pawn-vs-king",
+      "path": "/endgames/king-pawn-vs-king",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/lucena-position",
+      "path": "/endgames/lucena-position",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/opposition",
+      "path": "/endgames/opposition",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/philidor-position",
+      "path": "/endgames/philidor-position",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/queen-vs-king",
+      "path": "/endgames/queen-vs-king",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/rook-pawn-endings",
+      "path": "/endgames/rook-pawn-endings",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/endgames/rook-vs-king",
+      "path": "/endgames/rook-vs-king",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games",
+      "path": "/games",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/caro-kann-advance-model",
+      "path": "/games/caro-kann-advance-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/caro-kann-classical-model",
+      "path": "/games/caro-kann-classical-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/dutch-leningrad-model",
+      "path": "/games/dutch-leningrad-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/english-four-knights-model",
+      "path": "/games/english-four-knights-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/fools-mate-pattern",
+      "path": "/games/fools-mate-pattern",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/french-advance-center-model",
+      "path": "/games/french-advance-center-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/french-exchange-development-model",
+      "path": "/games/french-exchange-development-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/italian-two-knights-model",
+      "path": "/games/italian-two-knights-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/kings-indian-classical-model",
+      "path": "/games/kings-indian-classical-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/legals-mate-pattern",
+      "path": "/games/legals-mate-pattern",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/london-development-model",
+      "path": "/games/london-development-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/nimzo-rubinstein-model",
+      "path": "/games/nimzo-rubinstein-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/pirc-austrian-model",
+      "path": "/games/pirc-austrian-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/queens-gambit-accepted-model",
+      "path": "/games/queens-gambit-accepted-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/queens-gambit-development-model",
+      "path": "/games/queens-gambit-development-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/ruy-lopez-development-model",
+      "path": "/games/ruy-lopez-development-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/scandinavian-qa5-model",
+      "path": "/games/scandinavian-qa5-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/scholars-mate-pattern",
+      "path": "/games/scholars-mate-pattern",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/sicilian-dragon-development-model",
+      "path": "/games/sicilian-dragon-development-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/games/sicilian-najdorf-development-model",
+      "path": "/games/sicilian-najdorf-development-model",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/how-chessanvil-analysis-works",
+      "path": "/how-chessanvil-analysis-works",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn",
+      "path": "/learn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/back-rank-mate",
+      "path": "/learn/back-rank-mate",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/backward-pawn",
+      "path": "/learn/backward-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/bishop-on-long-diagonal",
+      "path": "/learn/bishop-on-long-diagonal",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/bishop-pair",
+      "path": "/learn/bishop-pair",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/blunder-check",
+      "path": "/learn/blunder-check",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/can-a-pawn-move-backwards",
+      "path": "/learn/can-a-pawn-move-backwards",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/can-king-capture-a-piece",
+      "path": "/learn/can-king-capture-a-piece",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/can-you-castle-out-of-check",
+      "path": "/learn/can-you-castle-out-of-check",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/can-you-castle-through-check",
+      "path": "/learn/can-you-castle-through-check",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/candidate-moves",
+      "path": "/learn/candidate-moves",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/center-control",
+      "path": "/learn/center-control",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/check-vs-checkmate",
+      "path": "/learn/check-vs-checkmate",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/chess-board-setup",
+      "path": "/learn/chess-board-setup",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/chess-notation-basics",
+      "path": "/learn/chess-notation-basics",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/chess-outpost",
+      "path": "/learn/chess-outpost",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/doubled-pawns",
+      "path": "/learn/doubled-pawns",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/exchange-good-pieces",
+      "path": "/learn/exchange-good-pieces",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/fifty-move-rule",
+      "path": "/learn/fifty-move-rule",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/how-castling-works",
+      "path": "/learn/how-castling-works",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/initiative-in-chess",
+      "path": "/learn/initiative-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/insufficient-material",
+      "path": "/learn/insufficient-material",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/isolated-pawn",
+      "path": "/learn/isolated-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/king-and-pawn-opposition",
+      "path": "/learn/king-and-pawn-opposition",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/king-safety",
+      "path": "/learn/king-safety",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/knight-vs-bishop",
+      "path": "/learn/knight-vs-bishop",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/loose-pieces",
+      "path": "/learn/loose-pieces",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/minor-piece-outside-pawn-chain",
+      "path": "/learn/minor-piece-outside-pawn-chain",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/open-file",
+      "path": "/learn/open-file",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/opposite-colored-bishops",
+      "path": "/learn/opposite-colored-bishops",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/pawn-breaks",
+      "path": "/learn/pawn-breaks",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/pawn-promotion-rules",
+      "path": "/learn/pawn-promotion-rules",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/piece-development",
+      "path": "/learn/piece-development",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/prophylaxis-in-chess",
+      "path": "/learn/prophylaxis-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/queen-endgame-basics",
+      "path": "/learn/queen-endgame-basics",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/removal-of-defender",
+      "path": "/learn/removal-of-defender",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/rook-endgame-principles",
+      "path": "/learn/rook-endgame-principles",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/rook-lift",
+      "path": "/learn/rook-lift",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/rook-on-seventh-rank",
+      "path": "/learn/rook-on-seventh-rank",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/rook-vs-minor-piece",
+      "path": "/learn/rook-vs-minor-piece",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/semi-open-file",
+      "path": "/learn/semi-open-file",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/space-advantage",
+      "path": "/learn/space-advantage",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/stalemate-vs-checkmate",
+      "path": "/learn/stalemate-vs-checkmate",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/tempo-in-chess",
+      "path": "/learn/tempo-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/threefold-repetition",
+      "path": "/learn/threefold-repetition",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/triangulation-in-chess",
+      "path": "/learn/triangulation-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/weak-squares",
+      "path": "/learn/weak-squares",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-a-discovered-attack",
+      "path": "/learn/what-is-a-discovered-attack",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-a-fork-in-chess",
+      "path": "/learn/what-is-a-fork-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-a-passed-pawn",
+      "path": "/learn/what-is-a-passed-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-a-pin-in-chess",
+      "path": "/learn/what-is-a-pin-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-a-skewer-in-chess",
+      "path": "/learn/what-is-a-skewer-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-attraction-in-chess",
+      "path": "/learn/what-is-attraction-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-deflection-in-chess",
+      "path": "/learn/what-is-deflection-in-chess",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-en-passant",
+      "path": "/learn/what-is-en-passant",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-overloading",
+      "path": "/learn/what-is-overloading",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-stalemate",
+      "path": "/learn/what-is-stalemate",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/what-is-zwischenzug",
+      "path": "/learn/what-is-zwischenzug",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/when-to-trade-queens",
+      "path": "/learn/when-to-trade-queens",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/learn/zugzwang",
+      "path": "/learn/zugzwang",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/methodology",
+      "path": "/methodology",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings",
+      "path": "/openings",
+      "classification": "KEEP",
+      "reason": "Legacy English URL remains established until a live one-hop migration is explicitly certified; an equivalent prefixed semantic page exists.",
+      "semanticPageId": "hub.openings",
+      "localizedEquivalent": "https://chessmettle.com/en/openings"
+    },
+    {
+      "url": "https://chessmettle.com/openings/caro-kann",
+      "path": "/openings/caro-kann",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/caro-kann/advance",
+      "path": "/openings/caro-kann/advance",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/caro-kann/classical",
+      "path": "/openings/caro-kann/classical",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/dutch-defense",
+      "path": "/openings/dutch-defense",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/dutch-defense/leningrad",
+      "path": "/openings/dutch-defense/leningrad",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/dutch-defense/stonewall",
+      "path": "/openings/dutch-defense/stonewall",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/english-opening",
+      "path": "/openings/english-opening",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/english-opening/four-knights",
+      "path": "/openings/english-opening/four-knights",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/english-opening/symmetrical",
+      "path": "/openings/english-opening/symmetrical",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/french-defense",
+      "path": "/openings/french-defense",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/french-defense/advance",
+      "path": "/openings/french-defense/advance",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/french-defense/exchange",
+      "path": "/openings/french-defense/exchange",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/italian-game",
+      "path": "/openings/italian-game",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/italian-game/giuoco-piano",
+      "path": "/openings/italian-game/giuoco-piano",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/italian-game/two-knights",
+      "path": "/openings/italian-game/two-knights",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/kings-indian-defense",
+      "path": "/openings/kings-indian-defense",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/kings-indian-defense/classical",
+      "path": "/openings/kings-indian-defense/classical",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/kings-indian-defense/samisch",
+      "path": "/openings/kings-indian-defense/samisch",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/london-system",
+      "path": "/openings/london-system",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/london-system/classical-setup",
+      "path": "/openings/london-system/classical-setup",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/london-system/early-c5",
+      "path": "/openings/london-system/early-c5",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/nimzo-indian",
+      "path": "/openings/nimzo-indian",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/nimzo-indian/classical",
+      "path": "/openings/nimzo-indian/classical",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/nimzo-indian/rubinstein",
+      "path": "/openings/nimzo-indian/rubinstein",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/pirc-defense",
+      "path": "/openings/pirc-defense",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/pirc-defense/austrian-attack",
+      "path": "/openings/pirc-defense/austrian-attack",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/pirc-defense/classical",
+      "path": "/openings/pirc-defense/classical",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/queens-gambit",
+      "path": "/openings/queens-gambit",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/queens-gambit/accepted",
+      "path": "/openings/queens-gambit/accepted",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/queens-gambit/declined",
+      "path": "/openings/queens-gambit/declined",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/ruy-lopez",
+      "path": "/openings/ruy-lopez",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/ruy-lopez/berlin",
+      "path": "/openings/ruy-lopez/berlin",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/ruy-lopez/exchange",
+      "path": "/openings/ruy-lopez/exchange",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/scandinavian-defense",
+      "path": "/openings/scandinavian-defense",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/scandinavian-defense/modern-nf6",
+      "path": "/openings/scandinavian-defense/modern-nf6",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/scandinavian-defense/qa5",
+      "path": "/openings/scandinavian-defense/qa5",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/sicilian-defense",
+      "path": "/openings/sicilian-defense",
+      "classification": "KEEP",
+      "reason": "Legacy English URL remains established until a live one-hop migration is explicitly certified; an equivalent prefixed semantic page exists.",
+      "semanticPageId": "opening.sicilian_defense",
+      "localizedEquivalent": "https://chessmettle.com/en/openings/sicilian-defense"
+    },
+    {
+      "url": "https://chessmettle.com/openings/sicilian-defense/dragon",
+      "path": "/openings/sicilian-defense/dragon",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/openings/sicilian-defense/najdorf",
+      "path": "/openings/sicilian-defense/najdorf",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures",
+      "path": "/pawn-structures",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/benoni-structure",
+      "path": "/pawn-structures/benoni-structure",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/carlsbad-structure",
+      "path": "/pawn-structures/carlsbad-structure",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/french-chain",
+      "path": "/pawn-structures/french-chain",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/hanging-pawns",
+      "path": "/pawn-structures/hanging-pawns",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/hedgehog-structure",
+      "path": "/pawn-structures/hedgehog-structure",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/isolated-queen-pawn",
+      "path": "/pawn-structures/isolated-queen-pawn",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/kings-indian-locked-center",
+      "path": "/pawn-structures/kings-indian-locked-center",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/maroczy-bind",
+      "path": "/pawn-structures/maroczy-bind",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/pawn-majority-endgame",
+      "path": "/pawn-structures/pawn-majority-endgame",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/scheveningen-structure",
+      "path": "/pawn-structures/scheveningen-structure",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/stonewall-structure",
+      "path": "/pawn-structures/stonewall-structure",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/pawn-structures/symmetrical-isolated-pawns",
+      "path": "/pawn-structures/symmetrical-isolated-pawns",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/play/computer",
+      "path": "/play/computer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/privacy",
+      "path": "/privacy",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/puzzles",
+      "path": "/puzzles",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/puzzles/advanced",
+      "path": "/puzzles/advanced",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/puzzles/beginner",
+      "path": "/puzzles/beginner",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/puzzles/daily",
+      "path": "/puzzles/daily",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/puzzles/intermediate",
+      "path": "/puzzles/intermediate",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/research",
+      "path": "/research",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/research/endgame-dependency-map",
+      "path": "/research/endgame-dependency-map",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/research/local-first-analysis-reproducibility",
+      "path": "/research/local-first-analysis-reproducibility",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/research/position-dna-method",
+      "path": "/research/position-dna-method",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/research/search-convergence-method",
+      "path": "/research/search-convergence-method",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/research/tactical-motif-taxonomy",
+      "path": "/research/tactical-motif-taxonomy",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/research/training-transfer-framework",
+      "path": "/research/training-transfer-framework",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/resources",
+      "path": "/resources",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/security",
+      "path": "/security",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/sources",
+      "path": "/sources",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics",
+      "path": "/tactics",
+      "classification": "KEEP",
+      "reason": "Legacy English URL remains established until a live one-hop migration is explicitly certified; an equivalent prefixed semantic page exists.",
+      "semanticPageId": "hub.tactics",
+      "localizedEquivalent": "https://chessmettle.com/en/tactics"
+    },
+    {
+      "url": "https://chessmettle.com/tactics/attraction",
+      "path": "/tactics/attraction",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/back-rank-mates",
+      "path": "/tactics/back-rank-mates",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/clearance",
+      "path": "/tactics/clearance",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/deflection",
+      "path": "/tactics/deflection",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/desperado",
+      "path": "/tactics/desperado",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/discovered-attacks",
+      "path": "/tactics/discovered-attacks",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/discovered-check",
+      "path": "/tactics/discovered-check",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/double-attacks",
+      "path": "/tactics/double-attacks",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/exchange-sacrifice",
+      "path": "/tactics/exchange-sacrifice",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/forks",
+      "path": "/tactics/forks",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/interference",
+      "path": "/tactics/interference",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/mating-nets",
+      "path": "/tactics/mating-nets",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/overloading",
+      "path": "/tactics/overloading",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/perpetual-check",
+      "path": "/tactics/perpetual-check",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/pins",
+      "path": "/tactics/pins",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/removing-the-defender",
+      "path": "/tactics/removing-the-defender",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/skewers",
+      "path": "/tactics/skewers",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/smothered-mate",
+      "path": "/tactics/smothered-mate",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/stalemate-trick",
+      "path": "/tactics/stalemate-trick",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/trapped-piece",
+      "path": "/tactics/trapped-piece",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/underpromotion",
+      "path": "/tactics/underpromotion",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/windmill",
+      "path": "/tactics/windmill",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/x-ray-attacks",
+      "path": "/tactics/x-ray-attacks",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tactics/zwischenzug",
+      "path": "/tactics/zwischenzug",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools",
+      "path": "/tools",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/chess-clock",
+      "path": "/tools/chess-clock",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/coordinate-trainer",
+      "path": "/tools/coordinate-trainer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/elo-calculator",
+      "path": "/tools/elo-calculator",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/endgame-type-identifier",
+      "path": "/tools/endgame-type-identifier",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/fen-editor",
+      "path": "/tools/fen-editor",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/fen-validator",
+      "path": "/tools/fen-validator",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/fen-viewer",
+      "path": "/tools/fen-viewer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/material-calculator",
+      "path": "/tools/material-calculator",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/move-sequence-visualizer",
+      "path": "/tools/move-sequence-visualizer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/notation-trainer",
+      "path": "/tools/notation-trainer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/opening-finder",
+      "path": "/tools/opening-finder",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/passed-pawn-analyzer",
+      "path": "/tools/passed-pawn-analyzer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/pawn-structure-identifier",
+      "path": "/tools/pawn-structure-identifier",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/performance-rating",
+      "path": "/tools/performance-rating",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/pgn-cleaner",
+      "path": "/tools/pgn-cleaner",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/pgn-editor",
+      "path": "/tools/pgn-editor",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/pgn-to-fen",
+      "path": "/tools/pgn-to-fen",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/pgn-validator",
+      "path": "/tools/pgn-validator",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/pgn-viewer",
+      "path": "/tools/pgn-viewer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/position-analyzer",
+      "path": "/tools/position-analyzer",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/position-complexity-estimator",
+      "path": "/tools/position-complexity-estimator",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/position-dna-inspector",
+      "path": "/tools/position-dna-inspector",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    },
+    {
+      "url": "https://chessmettle.com/tools/rating-change-calculator",
+      "path": "/tools/rating-change-calculator",
+      "classification": "KEEP",
+      "reason": "Established legacy SEO URL retained; no verified localized replacement migration is being forced.",
+      "semanticPageId": null,
+      "localizedEquivalent": null
+    }
+  ],
+  "localized": [
+    {
+      "url": "https://chessmettle.com/en",
+      "path": "/en",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "site.home",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr",
+      "path": "/fr",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "site.home",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru",
+      "path": "/ru",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "site.home",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans",
+      "path": "/zh-hans",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "site.home",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/openings",
+      "path": "/en/openings",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.openings",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/ouvertures",
+      "path": "/fr/ouvertures",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.openings",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/debyuty",
+      "path": "/ru/debyuty",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.openings",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/kaiju",
+      "path": "/zh-hans/kaiju",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.openings",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/endgames",
+      "path": "/en/endgames",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.endgames",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/finales",
+      "path": "/fr/finales",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.endgames",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/endshpil",
+      "path": "/ru/endshpil",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.endgames",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/canqi",
+      "path": "/zh-hans/canqi",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.endgames",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/tactics",
+      "path": "/en/tactics",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.tactics",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/tactique",
+      "path": "/fr/tactique",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.tactics",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/taktika",
+      "path": "/ru/taktika",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.tactics",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/zhanshu",
+      "path": "/zh-hans/zhanshu",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.tactics",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/strategy",
+      "path": "/en/strategy",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.strategy",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/strategie",
+      "path": "/fr/strategie",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.strategy",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/strategiya",
+      "path": "/ru/strategiya",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.strategy",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/zhanlue",
+      "path": "/zh-hans/zhanlue",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.strategy",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/training",
+      "path": "/en/training",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.training",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/entrainement",
+      "path": "/fr/entrainement",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.training",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/trenirovka",
+      "path": "/ru/trenirovka",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.training",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/xunlian",
+      "path": "/zh-hans/xunlian",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.training",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/analysis",
+      "path": "/en/analysis",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.analysis",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/analyse",
+      "path": "/fr/analyse",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.analysis",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/analiz",
+      "path": "/ru/analiz",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.analysis",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/fenxi",
+      "path": "/zh-hans/fenxi",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.analysis",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/glossary",
+      "path": "/en/glossary",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.glossary",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/glossaire",
+      "path": "/fr/glossaire",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.glossary",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/slovar",
+      "path": "/ru/slovar",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.glossary",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/shuyu",
+      "path": "/zh-hans/shuyu",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.glossary",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features",
+      "path": "/en/features",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.features",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites",
+      "path": "/fr/fonctionnalites",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.features",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii",
+      "path": "/ru/funkcii",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.features",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng",
+      "path": "/zh-hans/gongneng",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "hub.features",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/play",
+      "path": "/en/play",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "product.play",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/jouer",
+      "path": "/fr/jouer",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "product.play",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/igrat",
+      "path": "/ru/igrat",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "product.play",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/xiaqi",
+      "path": "/zh-hans/xiaqi",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "product.play",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/chess-mri",
+      "path": "/en/features/chess-mri",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.chess_mri",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/chess-mri",
+      "path": "/fr/fonctionnalites/chess-mri",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.chess_mri",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/chess-mri",
+      "path": "/ru/funkcii/chess-mri",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.chess_mri",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/chess-mri",
+      "path": "/zh-hans/gongneng/chess-mri",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.chess_mri",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/position-dna",
+      "path": "/en/features/position-dna",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.position_dna",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/position-dna",
+      "path": "/fr/fonctionnalites/position-dna",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.position_dna",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/position-dna",
+      "path": "/ru/funkcii/position-dna",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.position_dna",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/position-dna",
+      "path": "/zh-hans/gongneng/position-dna",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.position_dna",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/personal-curriculum",
+      "path": "/en/features/personal-curriculum",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.personal_curriculum",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/personal-curriculum",
+      "path": "/fr/fonctionnalites/personal-curriculum",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.personal_curriculum",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/personal-curriculum",
+      "path": "/ru/funkcii/personal-curriculum",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.personal_curriculum",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/personal-curriculum",
+      "path": "/zh-hans/gongneng/personal-curriculum",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.personal_curriculum",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/why-not-analysis",
+      "path": "/en/features/why-not-analysis",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.why_not",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/why-not-analysis",
+      "path": "/fr/fonctionnalites/why-not-analysis",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.why_not",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/why-not-analysis",
+      "path": "/ru/funkcii/why-not-analysis",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.why_not",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/why-not-analysis",
+      "path": "/zh-hans/gongneng/why-not-analysis",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.why_not",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/conversion-defense",
+      "path": "/en/features/conversion-defense",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.conversion_defense",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/conversion-defense",
+      "path": "/fr/fonctionnalites/conversion-defense",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.conversion_defense",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/conversion-defense",
+      "path": "/ru/funkcii/conversion-defense",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.conversion_defense",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/conversion-defense",
+      "path": "/zh-hans/gongneng/conversion-defense",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.conversion_defense",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/endgame-mastery",
+      "path": "/en/features/endgame-mastery",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.endgame_mastery",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/endgame-mastery",
+      "path": "/fr/fonctionnalites/endgame-mastery",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.endgame_mastery",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/endgame-mastery",
+      "path": "/ru/funkcii/endgame-mastery",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.endgame_mastery",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/endgame-mastery",
+      "path": "/zh-hans/gongneng/endgame-mastery",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.endgame_mastery",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/human-calculation-profiler",
+      "path": "/en/features/human-calculation-profiler",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.human_calculation_profiler",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/human-calculation-profiler",
+      "path": "/fr/fonctionnalites/human-calculation-profiler",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.human_calculation_profiler",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/human-calculation-profiler",
+      "path": "/ru/funkcii/human-calculation-profiler",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.human_calculation_profiler",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/human-calculation-profiler",
+      "path": "/zh-hans/gongneng/human-calculation-profiler",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.human_calculation_profiler",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/repertoire-intelligence",
+      "path": "/en/features/repertoire-intelligence",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.repertoire_intelligence",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/repertoire-intelligence",
+      "path": "/fr/fonctionnalites/repertoire-intelligence",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.repertoire_intelligence",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/repertoire-intelligence",
+      "path": "/ru/funkcii/repertoire-intelligence",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.repertoire_intelligence",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/repertoire-intelligence",
+      "path": "/zh-hans/gongneng/repertoire-intelligence",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.repertoire_intelligence",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/chess-digital-twin",
+      "path": "/en/features/chess-digital-twin",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.digital_twin",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/chess-digital-twin",
+      "path": "/fr/fonctionnalites/chess-digital-twin",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.digital_twin",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/chess-digital-twin",
+      "path": "/ru/funkcii/chess-digital-twin",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.digital_twin",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/chess-digital-twin",
+      "path": "/zh-hans/gongneng/chess-digital-twin",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.digital_twin",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/meta-coach",
+      "path": "/en/features/meta-coach",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.meta_coach",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/meta-coach",
+      "path": "/fr/fonctionnalites/meta-coach",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.meta_coach",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/meta-coach",
+      "path": "/ru/funkcii/meta-coach",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.meta_coach",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/meta-coach",
+      "path": "/zh-hans/gongneng/meta-coach",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.meta_coach",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/practical-chess-lab",
+      "path": "/en/features/practical-chess-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.practical_lab",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/practical-chess-lab",
+      "path": "/fr/fonctionnalites/practical-chess-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.practical_lab",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/practical-chess-lab",
+      "path": "/ru/funkcii/practical-chess-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.practical_lab",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/practical-chess-lab",
+      "path": "/zh-hans/gongneng/practical-chess-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.practical_lab",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/features/advanced-thinking-lab",
+      "path": "/en/features/advanced-thinking-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.advanced_thinking_lab",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/fonctionnalites/advanced-thinking-lab",
+      "path": "/fr/fonctionnalites/advanced-thinking-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.advanced_thinking_lab",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/funkcii/advanced-thinking-lab",
+      "path": "/ru/funkcii/advanced-thinking-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.advanced_thinking_lab",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/gongneng/advanced-thinking-lab",
+      "path": "/zh-hans/gongneng/advanced-thinking-lab",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "feature.advanced_thinking_lab",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/openings/sicilian-defense",
+      "path": "/en/openings/sicilian-defense",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "opening.sicilian_defense",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/ouvertures/defense-sicilienne",
+      "path": "/fr/ouvertures/defense-sicilienne",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "opening.sicilian_defense",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/debyuty/sicilianskaya-zashchita",
+      "path": "/ru/debyuty/sicilianskaya-zashchita",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "opening.sicilian_defense",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/kaiju/xixili-fangyu",
+      "path": "/zh-hans/kaiju/xixili-fangyu",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "opening.sicilian_defense",
+      "locale": "zh-hans"
+    },
+    {
+      "url": "https://chessmettle.com/en/glossary/isolated-queens-pawn",
+      "path": "/en/glossary/isolated-queens-pawn",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "glossary.isolated_queen_pawn",
+      "locale": "en"
+    },
+    {
+      "url": "https://chessmettle.com/fr/glossaire/pion-dame-isole",
+      "path": "/fr/glossaire/pion-dame-isole",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "glossary.isolated_queen_pawn",
+      "locale": "fr"
+    },
+    {
+      "url": "https://chessmettle.com/ru/slovar/izolirovannaya-ferzevaya-peshka",
+      "path": "/ru/slovar/izolirovannaya-ferzevaya-peshka",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "glossary.isolated_queen_pawn",
+      "locale": "ru"
+    },
+    {
+      "url": "https://chessmettle.com/zh-hans/shuyu/gu-houbing",
+      "path": "/zh-hans/shuyu/gu-houbing",
+      "classification": "KEEP",
+      "reason": "Published canonical localized URL",
+      "semanticPageId": "glossary.isolated_queen_pawn",
+      "locale": "zh-hans"
+    }
+  ]
+}

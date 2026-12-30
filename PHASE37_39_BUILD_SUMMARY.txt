@@ -1,0 +1,36 @@
+CHESSANVIL PHASES 37-39 — CATEGORY-DEFINING EXPANSION
+
+Phase 37 — Core Moat
+- Integrated Chess Digital Twin + local prediction calibration
+- Predictive Weakness Engine
+- Near/far/novel Generalization Engine
+- Independent hidden benchmarks
+- Confidence Calibration
+- Recall Before Reveal
+- Critical-Moment Memory Capture
+- Unified Chess Identity with provenance/deduplication
+
+Phase 38 — Advanced Player Value
+- Repertoire Red Team
+- rights-safe Master-Game Matching engine
+- Personal Chess Search
+- OTB Companion
+- 30/90/180-day Chess Seasons
+- Counterfactual Training Simulator
+- private-by-default Chess Skill Passport + JSON export
+
+Phase 39 — Network/Platform Foundations
+- explicit research consent + privacy-safe contribution builder
+- Population Skill Graph algorithms with minimum sample threshold
+- anonymized cohort comparison guardrails
+- coach share permissions + fail-closed marketplace readiness
+- sandboxed internal Training Module Protocol / SDK foundation
+
+Phase 36 launch rules preserved:
+- All released Phase 1-39 features remain Free launch access
+- Free is ad-eligible only when a provider is explicitly enabled
+- Premium Coming Soon remains non-purchasable and ad-free
+- billing remains disabled; no automatic conversion
+
+Source status: SOURCE-READY
+Production validation: run PHASE37_39_VALIDATE_USERLAND.sh (50 gates)

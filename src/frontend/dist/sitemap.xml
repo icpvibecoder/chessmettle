@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://chessmettle.com/sitemap-core.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemap-openings.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemap-endgames.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemap-learn.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemap-tools.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemap-reference.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemap-structures.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemap-research.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemaps/sitemap-fr.xml</loc></sitemap>
+  <sitemap><loc>https://chessmettle.com/sitemaps/sitemap-zh-hans.xml</loc></sitemap>
+</sitemapindex>

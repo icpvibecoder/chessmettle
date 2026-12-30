@@ -1,0 +1,45 @@
+ChessAnvil Phases 34 + 35 — source-ready build
+
+Phase 34: PlayerOS + Causal Learning Intelligence
+- PlayerOS longitudinal decision/pressure/memory profile
+- Position Genome + Error Genome
+- mistake precursor detection
+- causal improvement links
+- 7/30/90-day counterfactual training simulation
+- personal skill transfer graph
+- forgetting forecasts
+- training dose curves
+- evidence reliability
+- falsifiable Chess Experiment Engine
+- Personal Chess Research Lab
+
+Phase 35: Competitive Intelligence + Adversarial Performance
+- Tournament Performance Twin
+- evidence-gated local Opponent DNA
+- matchup/game-plan engine
+- decision process reconstruction
+- human-vs-engine divergence map
+- practical difficulty profiles
+- adaptive sparring targets
+- curriculum adversary
+- competitive transfer verification
+
+Guardrails:
+- Phase 33 EXTREME/Omega preserved and extended
+- no external AI/LLM/API/WebSocket dependency
+- no new public/indexable route
+- no backend schema or migration changes
+- Stockfish/WASM untouched
+- derived Phase 34/35 intelligence remains local and outside cloud snapshots
+- existing 240-route / 10-sitemap SEO surface preserved
+
+Source validation completed here:
+- Phase 34/35 audit PASS
+- prior Phase 13-33 source audits PASS
+- final release source audit PASS
+- deployment baseline PASS
+- Stockfish integrity PASS
+- new/modified TypeScript syntax PASS
+- strict TypeScript check of pure intelligence modules PASS
+
+Run PHASE34_35_VALIDATE_USERLAND.sh in UserLAnd for dependency-backed production validation.

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "phase": "48E",
+  "bulkEvidenceBundled": false,
+  "normalBuildRunsEvidenceIngestion": false,
+  "approvedSources": [
+    "lichess-puzzles",
+    "lichess-evaluations"
+  ],
+  "checks": 10
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": [],
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": [
+    "src/lib/player/universal-evidence-graph.ts",
+    "src/lib/chess/position-dna.ts",
+    "src/lib/player/chess-mri.ts",
+    "src/lib/training/practical-chess-lab.ts"
+  ]
+}

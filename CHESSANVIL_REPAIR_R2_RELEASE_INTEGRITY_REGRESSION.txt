@@ -1,0 +1,9 @@
+[phase8-final] PASS release-runner: strict Caffeine/build/live/device evidence chain is present
+[phase8-final] PASS stable-baseline: 1899 byte predecessor baseline retained
+[phase8-final] PASS migration-history: October 5 folded metrics migration retained for real upgrade check
+[phase8-final] PASS url-inventory: 336 unique public URLs preserved
+[phase8-final] PASS capability-honesty: corpus tier NONE; 100M claim=false
+[phase8-final] PASS pwa-boundary: private product routes excluded from runtime cache
+[phase8-final] PASS ads-honesty: no fabricated publisher id committed
+[phase8-final] PASS evidence-template: manual/runtime fields default to unproven
+[phase8-final] PASS 8/8

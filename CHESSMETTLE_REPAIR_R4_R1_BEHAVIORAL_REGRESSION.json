@@ -1,0 +1,176 @@
+{
+  "schema": "chessanvil.repair-r1.behavioral-validation.v1",
+  "generatedAt": "2026-10-05T23:58:49.198Z",
+  "methodology": "Pure-source runtime smoke using the available TypeScript compiler; no browser or external engine download required. Official locked dependency gates remain separate.",
+  "checks": [
+    {
+      "name": "terminal checkmate keeps decisive utility",
+      "pass": true,
+      "detail": {
+        "scoreCp": -100000,
+        "mateIn": -1,
+        "depth": 0,
+        "bestMove": null,
+        "pv": []
+      }
+    },
+    {
+      "name": "terminal stalemate remains neutral",
+      "pass": true,
+      "detail": {
+        "scoreCp": 0,
+        "mateIn": null,
+        "depth": 0,
+        "bestMove": null,
+        "pv": []
+      }
+    },
+    {
+      "name": "Fool's Mate Qh4# is not a blunder or missed mate",
+      "pass": true,
+      "detail": {
+        "san": "Qh4#",
+        "mateLoss": 0,
+        "mateQuality": "best",
+        "pattern": "calculation",
+        "afterMate": {
+          "scoreCp": -100000,
+          "mateIn": -1,
+          "depth": 0,
+          "bestMove": null,
+          "pv": []
+        }
+      }
+    },
+    {
+      "name": "uncapturable en-passant no longer blocks threefold",
+      "pass": true,
+      "detail": {
+        "status": "draw",
+        "result": "draw"
+      }
+    },
+    {
+      "name": "pinned en-passant target is excluded from repetition identity",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "legally capturable en-passant target remains in repetition identity",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "50-move threshold draw survives non-mating check",
+      "pass": true,
+      "detail": {
+        "status": "draw",
+        "result": "draw"
+      }
+    },
+    {
+      "name": "loaded insufficient-material position is immediately drawn",
+      "pass": true,
+      "detail": {
+        "status": "draw",
+        "result": "draw"
+      }
+    },
+    {
+      "name": "1.e4 remains ambiguous",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "1.e4 e5 remains ambiguous",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "Ruy Lopez is identified once distinguishable",
+      "pass": true,
+      "detail": {
+        "observed": "ruy-lopez"
+      }
+    },
+    {
+      "name": "selected-player review excludes opponent blunder",
+      "pass": true,
+      "detail": {
+        "wholeBlunders": 1,
+        "whiteBlunders": 0,
+        "ledgerBlunders": 0,
+        "critical": 0
+      }
+    },
+    {
+      "name": "mistake library active key is v2",
+      "pass": true,
+      "detail": {
+        "key": "chessanvil.mistakes.v2"
+      }
+    },
+    {
+      "name": "review ledger active key is v2",
+      "pass": true,
+      "detail": {
+        "key": "chessanvil.review-ledger.v2"
+      }
+    },
+    {
+      "name": "empty profile has no measured mastery or skill scores",
+      "pass": true,
+      "detail": {
+        "mastery": null,
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "priorities": 0
+      }
+    },
+    {
+      "name": "audited unsound seed exercises are out of rotation",
+      "pass": true,
+      "detail": {
+        "activePuzzleIds": [
+          "develop-with-tempo-01",
+          "castle-safety-01",
+          "central-break-01"
+        ]
+      }
+    },
+    {
+      "name": "queen-vs-king diagram does not start with side-not-to-move in check",
+      "pass": true,
+      "detail": {
+        "fen": "8/8/8/4k3/8/8/Q3K3/8 w - - 0 1"
+      }
+    },
+    {
+      "name": "forks diagram does not start with side-not-to-move in check",
+      "pass": true,
+      "detail": {
+        "fen": "1k6/2r5/5q2/3N4/8/8/8/4K3 w - - 0 1"
+      }
+    },
+    {
+      "name": "active teaching datasets have legal starts and solution moves",
+      "pass": true,
+      "detail": {
+        "invalid": []
+      }
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "pass": true
+}

@@ -1,0 +1,7 @@
+===== 10-security-source =====
+[security-audit] PASS: scanned 279 frontend source files for executable injection sinks and embedded credentials
+[security-audit] PASS: verified anonymous rejection, caller-only cloud ownership, bounded writes, no pre-upgrade hook, and no await boundary in custom backend code
+[security-audit] PASS: verified Caffeine actor-idl and authorization dependency guardrails
+[security-audit] PASS: verified 11 sitemap files exclude account/transient user state
+[security-audit] BLOCK — security regressions detected:
+  - dist/ is missing; the security gate must run after Vite writes the production bundle

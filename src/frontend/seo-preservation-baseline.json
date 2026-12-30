@@ -1,0 +1,2075 @@
+{
+  "source": "Original uploaded ChessMettle archive dist, 2026-11-19",
+  "pageCount": 294,
+  "protected": [
+    "canonical",
+    "robots",
+    "title",
+    "h1"
+  ],
+  "approvedDescriptionChanges": [
+    "learn/backward-pawn/index.html",
+    "learn/bishop-on-long-diagonal/index.html",
+    "learn/threefold-repetition/index.html"
+  ],
+  "pages": {
+    "offline.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "ChessMettle — offline",
+      "description": null,
+      "h1": "You are offline"
+    },
+    "404.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "Page not found — ChessMettle",
+      "description": "That page does not exist on ChessMettle.",
+      "h1": "Off the board"
+    },
+    "index.html": {
+      "canonical": "https://chessmettle.com/",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle — Strategic. Resilient. Precise.",
+      "description": "Local-first chess training and analysis.",
+      "h1": "Strategic. Resilient. Precise."
+    },
+    "sources/index.html": {
+      "canonical": "https://chessmettle.com/sources",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Sources and references — ChessMettle",
+      "description": "ChessMettle separates primary chess rules, open reference material and original editorial explanation.",
+      "h1": "Sources and references"
+    },
+    "404/index.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "Page not found — ChessMettle",
+      "description": "That page does not exist on ChessMettle.",
+      "h1": "Off the board"
+    },
+    "tactics/index.html": {
+      "canonical": "https://chessmettle.com/tactics",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess tactics: patterns and practice — ChessMettle",
+      "description": "Train forks, pins, skewers, deflection, zwischenzug, mating nets and other tactical patterns with diagrams and recognition drills.",
+      "h1": "Chess tactics"
+    },
+    "chess-terms/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess terms and glossary — ChessMettle",
+      "description": "Plain-English definitions of practical chess terms, from fianchetto and gambit to fortress and underpromotion.",
+      "h1": "Chess terms"
+    },
+    "pawn-structures/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess pawn structures: plans, breaks and piece placement — ChessMettle",
+      "description": "Study major chess pawn structures with recognition cues, plans for both sides, thematic pawn breaks, piece placement and training questions.",
+      "h1": "Chess pawn structures"
+    },
+    "intelligence/index.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "ChessMettle Intelligence Center — ChessMettle",
+      "description": "Private ChessMettle training workspace.",
+      "h1": "Intelligence Center"
+    },
+    "openings/index.html": {
+      "canonical": "https://chessmettle.com/openings",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess openings and interactive opening trainer — ChessMettle",
+      "description": "Study major chess openings, understand the plans behind the moves, and practice key lines on an interactive board.",
+      "h1": "Chess openings"
+    },
+    "games/index.html": {
+      "canonical": "https://chessmettle.com/games",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Interactive chess model games and pattern studies — ChessMettle",
+      "description": "Replay short legal model games and tactical studies with original ChessMettle commentary and links to related training.",
+      "h1": "Model games"
+    },
+    "analysis/index.html": {
+      "canonical": "https://chessmettle.com/analysis",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess Analysis Tool — Stockfish Review of Your Games — ChessMettle",
+      "description": "Paste a PGN or FEN for free browser-side Stockfish analysis. See critical mistakes, evaluation swings and best lines, then turn the positions into targeted practice. Local-first and private.",
+      "h1": "Analyze a game"
+    },
+    "training/index.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "Adaptive chess training — ChessMettle",
+      "description": "Private ChessMettle training workspace.",
+      "h1": "Today's training"
+    },
+    "puzzles/index.html": {
+      "canonical": "https://chessmettle.com/puzzles",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess puzzles and tactical training — ChessMettle",
+      "description": "Train tactical calculation with curated legal positions, daily practice, difficulty sets and local progress.",
+      "h1": "Chess puzzles"
+    },
+    "chess-rules/index.html": {
+      "canonical": "https://chessmettle.com/chess-rules",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess rules reference — ChessMettle",
+      "description": "A practical ChessMettle reference to castling, en passant, promotion, checkmate, stalemate, repetition and draw rules.",
+      "h1": "Chess rules"
+    },
+    "resources/index.html": {
+      "canonical": "https://chessmettle.com/resources",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle chess resources",
+      "description": "Chess rules, glossary, downloadable opening data, tools, model studies and analysis methodology in one reference hub.",
+      "h1": "Chess resources"
+    },
+    "en/index.html": {
+      "canonical": "https://chessmettle.com/en",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle — personalized chess training and analysis",
+      "description": "ChessMettle connects engine analysis, diagnosis and adaptive training in one local-first chess improvement system.",
+      "h1": "Strategic. Resilient. Precise."
+    },
+    "zh-hans/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle — 个性化国际象棋训练与分析",
+      "description": "ChessMettle 将引擎分析、诊断和自适应训练连接成一个本地优先的棋力提升系统。",
+      "h1": "锻造更强的棋力"
+    },
+    "security/index.html": {
+      "canonical": "https://chessmettle.com/security",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle security",
+      "description": "Security principles for ChessMettle accounts, Internet Identity, caller-bound cloud data and responsible reporting.",
+      "h1": "Security"
+    },
+    "contact/index.html": {
+      "canonical": "https://chessmettle.com/contact",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Contact ChessMettle",
+      "description": "Ways to report a chess, accessibility, privacy or security issue.",
+      "h1": "Contact ChessMettle"
+    },
+    "privacy/index.html": {
+      "canonical": "https://chessmettle.com/privacy",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle privacy",
+      "description": "How ChessMettle handles local training data, optional Internet Identity accounts and cloud progress.",
+      "h1": "Privacy"
+    },
+    "learn/index.html": {
+      "canonical": "https://chessmettle.com/learn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Learn chess: rules, strategy and practical improvement — ChessMettle",
+      "description": "Read concise chess lessons on rules, tactics, pawn structure, planning, endgames and decision-making.",
+      "h1": "Learn chess"
+    },
+    "endgames/index.html": {
+      "canonical": "https://chessmettle.com/endgames",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess endgames and interactive endgame training — ChessMettle",
+      "description": "Practice opposition, key squares, rook endings, basic mates and essential conversion techniques.",
+      "h1": "Chess endgames"
+    },
+    "account/index.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "ChessMettle account — ChessMettle",
+      "description": "Private ChessMettle training workspace.",
+      "h1": "Your ChessMettle account"
+    },
+    "reference/index.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "ChessMettle reference explorer — ChessMettle",
+      "description": "Private ChessMettle training workspace.",
+      "h1": "Reference game explorer"
+    },
+    "research/index.html": {
+      "canonical": "https://chessmettle.com/research",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle research notes and reproducible chess methods",
+      "description": "Read transparent ChessMettle research notes on position similarity, tactical taxonomy, endgame learning, search convergence and training transfer.",
+      "h1": "ChessMettle research notes"
+    },
+    "data/index.html": {
+      "canonical": "https://chessmettle.com/data",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle chess datasets",
+      "description": "Download versioned ChessMettle opening reference data in CSV or JSON with methodology, provenance, limitations and citation guidance.",
+      "h1": "ChessMettle data"
+    },
+    "tools/index.html": {
+      "canonical": "https://chessmettle.com/tools",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Free chess tools: ratings, PGN, FEN and board utilities — ChessMettle",
+      "description": "Use transparent chess tools for rating estimates, PGN/FEN work, Stockfish analysis, notation and board vision.",
+      "h1": "Chess tools"
+    },
+    "how-chessanvil-analysis-works/index.html": {
+      "canonical": "https://chessmettle.com/how-chessanvil-analysis-works",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "How ChessMettle analysis works",
+      "description": "How Stockfish evaluation, move classification and practice recommendations are used inside ChessMettle.",
+      "h1": "How ChessMettle analysis works"
+    },
+    "tools/performance-rating/index.html": {
+      "canonical": "https://chessmettle.com/tools/performance-rating",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Performance rating estimator — ChessMettle",
+      "description": "Uses the inverse logistic Elo curve with average opposition rating. Extreme 0% and 100% scores are clipped because a finite performance rating cannot represent them exactly.",
+      "h1": "Performance rating estimator"
+    },
+    "tools/fen-validator/index.html": {
+      "canonical": "https://chessmettle.com/tools/fen-validator",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "FEN validator — ChessMettle",
+      "description": "Validates Forsyth-Edwards Notation more strictly than a simple parser and explains common structural problems.",
+      "h1": "FEN validator"
+    },
+    "tools/rating-change-calculator/index.html": {
+      "canonical": "https://chessmettle.com/tools/rating-change-calculator",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rating change calculator — ChessMettle",
+      "description": "Enter opponent ratings and results to estimate the cumulative change from the standard Elo formula with one K-factor.",
+      "h1": "Rating change calculator"
+    },
+    "tools/notation-trainer/index.html": {
+      "canonical": "https://chessmettle.com/tools/notation-trainer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess notation trainer — ChessMettle",
+      "description": "Short interactive questions cover captures, checks, mate, castling and promotion without pretending to replace full game notation study.",
+      "h1": "Chess notation trainer"
+    },
+    "tools/pgn-validator/index.html": {
+      "canonical": "https://chessmettle.com/tools/pgn-validator",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "PGN validator — ChessMettle",
+      "description": "Paste a PGN and verify that its SAN move sequence can be replayed legally by the same rules engine used in analysis.",
+      "h1": "PGN validator"
+    },
+    "tools/elo-calculator/index.html": {
+      "canonical": "https://chessmettle.com/tools/elo-calculator",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Elo calculator — ChessMettle",
+      "description": "Uses the standard Elo expectation curve and a configurable K-factor. Enter your rating, the opponent’s rating and the result to see the expected score and the rating change. Planning tool only — not an official federation rating service.",
+      "h1": "Elo calculator"
+    },
+    "tools/passed-pawn-analyzer/index.html": {
+      "canonical": "https://chessmettle.com/tools/passed-pawn-analyzer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Passed pawn analyzer — ChessMettle",
+      "description": "Analyzes a FEN with ChessMettle's local structure engine and lists detected passed pawns for both sides together with related structural signals.",
+      "h1": "Passed pawn analyzer"
+    },
+    "tools/fen-editor/index.html": {
+      "canonical": "https://chessmettle.com/tools/fen-editor",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "FEN editor — ChessMettle",
+      "description": "Edit side to move, castling rights, en-passant square and move clocks while preserving the board placement from a valid FEN.",
+      "h1": "FEN editor"
+    },
+    "tools/position-dna-inspector/index.html": {
+      "canonical": "https://chessmettle.com/tools/position-dna-inspector",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Position DNA inspector — ChessMettle",
+      "description": "Shows phase, material signature, pawn-file skeletons, king zones, structural family and open-file features used by ChessMettle's local Position DNA system.",
+      "h1": "Position DNA inspector"
+    },
+    "tools/pawn-structure-identifier/index.html": {
+      "canonical": "https://chessmettle.com/tools/pawn-structure-identifier",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pawn structure identifier — ChessMettle",
+      "description": "Paste a legal FEN and ChessMettle's deterministic structure engine reports the pawn family, open and semi-open files, isolated and doubled pawns, passed pawns, weak squares and transformation signals.",
+      "h1": "Pawn structure identifier"
+    },
+    "tools/pgn-to-fen/index.html": {
+      "canonical": "https://chessmettle.com/tools/pgn-to-fen",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "PGN to FEN converter — ChessMettle",
+      "description": "Paste a PGN, step to the desired ply, and export the resulting FEN. Ideal for creating study positions, loading into the position analyzer, or sharing a specific moment from a game.",
+      "h1": "PGN to FEN converter"
+    },
+    "tools/chess-clock/index.html": {
+      "canonical": "https://chessmettle.com/tools/chess-clock",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess clock — ChessMettle",
+      "description": "Run a local two-sided clock for casual over-the-board practice. The timer stays on this device and does not affect ChessMettle ratings.",
+      "h1": "Chess clock"
+    },
+    "tools/coordinate-trainer/index.html": {
+      "canonical": "https://chessmettle.com/tools/coordinate-trainer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess coordinates trainer — ChessMettle",
+      "description": "A lightweight local drill for board vision. No score leaves the browser unless future account sync is explicitly enabled.",
+      "h1": "Chess coordinates trainer"
+    },
+    "tools/position-complexity-estimator/index.html": {
+      "canonical": "https://chessmettle.com/tools/position-complexity-estimator",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess position complexity estimator — ChessMettle",
+      "description": "Uses open files, weak squares, passed pawns, outposts and ChessMettle's deterministic forcing-density signal to produce an inspectable complexity estimate rather than an opaque score.",
+      "h1": "Chess position complexity estimator"
+    },
+    "tools/pgn-editor/index.html": {
+      "canonical": "https://chessmettle.com/tools/pgn-editor",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "PGN editor — ChessMettle",
+      "description": "A lightweight browser editor for game tags and movetext. Paste or type a PGN, fix headers, and check that the moves replay cleanly before sending the game to Stockfish analysis. Validation uses the same chess rules engine as the rest of ChessMettle.",
+      "h1": "PGN editor"
+    },
+    "tools/material-calculator/index.html": {
+      "canonical": "https://chessmettle.com/tools/material-calculator",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess material calculator — ChessMettle",
+      "description": "Summarizes White and Black material using transparent pawn-unit values. Positional compensation is deliberately not converted into a fake number.",
+      "h1": "Chess material calculator"
+    },
+    "tools/pgn-viewer/index.html": {
+      "canonical": "https://chessmettle.com/tools/pgn-viewer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "PGN viewer — ChessMettle",
+      "description": "Paste a PGN to inspect its tags and move sequence before sending it to the full Stockfish analysis board.",
+      "h1": "PGN viewer"
+    },
+    "tools/endgame-type-identifier/index.html": {
+      "canonical": "https://chessmettle.com/tools/endgame-type-identifier",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Endgame type identifier — ChessMettle",
+      "description": "Counts remaining queens, rooks, bishops, knights and pawns to describe the endgame family without pretending that material class alone determines the result.",
+      "h1": "Endgame type identifier"
+    },
+    "tools/opening-finder/index.html": {
+      "canonical": "https://chessmettle.com/tools/opening-finder",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Opening finder — ChessMettle",
+      "description": "Enter coordinate moves such as e2e4 c7c5 g1f3. ChessMettle compares the sequence with its curated opening lines and shows the matching family plus key plans. Useful for reviewing your own games or building a repertoire.",
+      "h1": "Opening finder"
+    },
+    "tools/position-analyzer/index.html": {
+      "canonical": "https://chessmettle.com/tools/position-analyzer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Position analyzer — ChessMettle",
+      "description": "Load a FEN, inspect the board, and ask the same browser-side Stockfish engine used elsewhere in ChessMettle for an evaluation and principal variation.",
+      "h1": "Position analyzer"
+    },
+    "tools/pgn-cleaner/index.html": {
+      "canonical": "https://chessmettle.com/tools/pgn-cleaner",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "PGN cleaner — ChessMettle",
+      "description": "Creates a clean main-line copy for study while preserving the parsed tag roster and legal SAN sequence.",
+      "h1": "PGN cleaner"
+    },
+    "tools/fen-viewer/index.html": {
+      "canonical": "https://chessmettle.com/tools/fen-viewer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "FEN viewer — ChessMettle",
+      "description": "Read side to move, castling rights, en-passant target, clocks and piece count from a Forsyth-Edwards Notation string.",
+      "h1": "FEN viewer"
+    },
+    "tools/move-sequence-visualizer/index.html": {
+      "canonical": "https://chessmettle.com/tools/move-sequence-visualizer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Move sequence visualizer — ChessMettle",
+      "description": "Enter UCI-style moves such as e2e4 e7e5 g1f3 and inspect the legal position reached after each move.",
+      "h1": "Move sequence visualizer"
+    },
+    "research/tactical-motif-taxonomy/index.html": {
+      "canonical": "https://chessmettle.com/research/tactical-motif-taxonomy",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "A practical taxonomy of tactical motifs — ChessMettle",
+      "description": "A transparent grouping of forcing, geometric and defender-removal motifs used across ChessMettle's tactical reference pages.",
+      "h1": "A practical taxonomy of tactical motifs"
+    },
+    "research/training-transfer-framework/index.html": {
+      "canonical": "https://chessmettle.com/research/training-transfer-framework",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "From puzzle recall to transfer: a five-level chess training framework — ChessMettle",
+      "description": "A framework for distinguishing repeated recall from genuine transfer to changed positions and practical game situations.",
+      "h1": "From puzzle recall to transfer: a five-level chess training framework"
+    },
+    "research/endgame-dependency-map/index.html": {
+      "canonical": "https://chessmettle.com/research/endgame-dependency-map",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Endgame concept dependency map — ChessMettle",
+      "description": "Why endgame study is more useful when concepts are connected through prerequisites, recognition and execution rather than learned as isolated positions.",
+      "h1": "Endgame concept dependency map"
+    },
+    "research/local-first-analysis-reproducibility/index.html": {
+      "canonical": "https://chessmettle.com/research/local-first-analysis-reproducibility",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Local-first chess analysis and reproducibility — ChessMettle",
+      "description": "Why ChessMettle keeps core engine analysis in the browser and records the conditions needed to interpret a result.",
+      "h1": "Local-first chess analysis and reproducibility"
+    },
+    "endgames/key-squares/index.html": {
+      "canonical": "https://chessmettle.com/endgames/key-squares",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Key Squares: interactive endgame trainer — ChessMettle",
+      "description": "A pawn can often promote if its king reaches one of the critical squares in front of it.",
+      "h1": "Key Squares"
+    },
+    "endgames/rook-pawn-endings/index.html": {
+      "canonical": "https://chessmettle.com/endgames/rook-pawn-endings",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook and Pawn Endings: interactive endgame trainer — ChessMettle",
+      "description": "Activity matters more than material counting in many rook endings.",
+      "h1": "Rook and Pawn Endings"
+    },
+    "endgames/opposition/index.html": {
+      "canonical": "https://chessmettle.com/endgames/opposition",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Opposition: interactive endgame trainer — ChessMettle",
+      "description": "Opposition is the geometry of forcing the enemy king to yield a critical square.",
+      "h1": "Opposition"
+    },
+    "endgames/basic-mating-patterns/index.html": {
+      "canonical": "https://chessmettle.com/endgames/basic-mating-patterns",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Basic Mating Patterns: interactive endgame trainer — ChessMettle",
+      "description": "Pattern recognition makes simple winning positions automatic and prevents accidental stalemate.",
+      "h1": "Basic Mating Patterns"
+    },
+    "endgames/queen-vs-king/index.html": {
+      "canonical": "https://chessmettle.com/endgames/queen-vs-king",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queen vs King: interactive endgame trainer — ChessMettle",
+      "description": "The queen restricts the king quickly, but your own king must join before mate.",
+      "h1": "Queen vs King"
+    },
+    "endgames/philidor-position/index.html": {
+      "canonical": "https://chessmettle.com/endgames/philidor-position",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Philidor Position: interactive endgame trainer — ChessMettle",
+      "description": "The Philidor is a core defensive rook-ending setup that keeps the attacking king off the sixth rank.",
+      "h1": "Philidor Position"
+    },
+    "endgames/rook-vs-king/index.html": {
+      "canonical": "https://chessmettle.com/endgames/rook-vs-king",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook vs King: interactive endgame trainer — ChessMettle",
+      "description": "The rook and king coordinate to shrink the defending king's box before delivering mate.",
+      "h1": "Rook vs King"
+    },
+    "endgames/king-pawn-vs-king/index.html": {
+      "canonical": "https://chessmettle.com/endgames/king-pawn-vs-king",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "King and Pawn vs King: interactive endgame trainer — ChessMettle",
+      "description": "The basic pawn ending teaches king activity, opposition and promotion races.",
+      "h1": "King and Pawn vs King"
+    },
+    "endgames/lucena-position/index.html": {
+      "canonical": "https://chessmettle.com/endgames/lucena-position",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Lucena Position: interactive endgame trainer — ChessMettle",
+      "description": "The Lucena is the essential winning rook-and-pawn technique: build a bridge to shield the king from checks.",
+      "h1": "Lucena Position"
+    },
+    "endgames/concepts/opposite-colored-bishops/index.html": {
+      "canonical": "https://chessmettle.com/endgames/concepts/opposite-colored-bishops",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Opposite-coloured bishop endings: endgame method and recognition — ChessMettle",
+      "description": "Opposite-coloured bishops often increase drawing chances because each bishop controls squares the other cannot contest directly.",
+      "h1": "Opposite-coloured bishop endings"
+    },
+    "endgames/concepts/outside-passed-pawn/index.html": {
+      "canonical": "https://chessmettle.com/endgames/concepts/outside-passed-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Outside passed pawn: endgame method and recognition — ChessMettle",
+      "description": "A passed pawn far from the main pawn mass can distract the enemy king and create a decisive entry on the opposite wing.",
+      "h1": "Outside passed pawn"
+    },
+    "endgames/concepts/connected-passed-pawns/index.html": {
+      "canonical": "https://chessmettle.com/endgames/concepts/connected-passed-pawns",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Connected passed pawns: endgame method and recognition — ChessMettle",
+      "description": "Adjacent passed pawns can protect each other and force a defending piece into awkward blockades, but their advance must remain coordinated.",
+      "h1": "Connected passed pawns"
+    },
+    "endgames/concepts/rook-behind-passed-pawn/index.html": {
+      "canonical": "https://chessmettle.com/endgames/concepts/rook-behind-passed-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook behind the passed pawn: endgame method and recognition — ChessMettle",
+      "description": "A recurring rook-ending principle: rooks are often most active behind passed pawns, whether supporting their own pawn or attacking the opponent's.",
+      "h1": "Rook behind the passed pawn"
+    },
+    "endgames/concepts/triangulation/index.html": {
+      "canonical": "https://chessmettle.com/endgames/concepts/triangulation",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Triangulation: endgame method and recognition — ChessMettle",
+      "description": "Triangulation is a king maneuver that returns to the same square after three moves while forcing the opponent to move and lose the corresponding position.",
+      "h1": "Triangulation"
+    },
+    "endgames/concepts/vancura-defense/index.html": {
+      "canonical": "https://chessmettle.com/endgames/concepts/vancura-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Vancura defense: endgame method and recognition — ChessMettle",
+      "description": "A key rook-ending defensive method against a rook pawn on the sixth rank, using lateral rook checks and distance from the attacking king.",
+      "h1": "Vancura defense"
+    },
+    "learn/tempo-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/tempo-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is a tempo in chess? — ChessMettle",
+      "description": "Understand a tempo as one move of time and why forcing the opponent to waste moves can decide an opening or attack.",
+      "h1": "What is a tempo in chess?"
+    },
+    "learn/pawn-promotion-rules/index.html": {
+      "canonical": "https://chessmettle.com/learn/pawn-promotion-rules",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pawn Promotion Rules in Chess: Choices, Underpromotion & Examples — ChessMettle",
+      "description": "A pawn that reaches the last rank must promote. Learn the legal choices, why underpromotion is sometimes best, and common tactical uses of promotion.",
+      "h1": "Pawn Promotion Rules in Chess: Choices, Underpromotion & Examples"
+    },
+    "learn/bishop-on-long-diagonal/index.html": {
+      "canonical": "https://chessmettle.com/learn/bishop-on-long-diagonal",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Bishops on long diagonals — ChessMettle",
+      "description": "Learn how bishops control long diagonals, when a fianchetto bishop becomes powerful, and how pawn breaks, exchanges and tactics change its influence.",
+      "h1": "Bishops on long diagonals"
+    },
+    "learn/what-is-en-passant/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-en-passant",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is en passant? — ChessMettle",
+      "description": "Understand the special pawn capture, exactly when it is legal, and why the right disappears after one move.",
+      "h1": "What is en passant?"
+    },
+    "learn/what-is-a-fork-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-a-fork-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is a fork in chess? — ChessMettle",
+      "description": "Learn how forks attack two or more targets at once and why knights are especially dangerous forking pieces.",
+      "h1": "What is a fork in chess?"
+    },
+    "learn/what-is-a-passed-pawn/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-a-passed-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is a passed pawn? — ChessMettle",
+      "description": "Learn what makes a pawn passed and why connected and protected passers can dominate an endgame.",
+      "h1": "What is a passed pawn?"
+    },
+    "learn/what-is-a-skewer-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-a-skewer-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is a skewer in chess? — ChessMettle",
+      "description": "Learn the line-piece tactic that attacks a valuable piece first and wins the piece behind it.",
+      "h1": "What is a skewer in chess?"
+    },
+    "learn/exchange-good-pieces/index.html": {
+      "canonical": "https://chessmettle.com/learn/exchange-good-pieces",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "When to exchange pieces — ChessMettle",
+      "description": "Use activity, king safety and endgame structure to decide whether a trade helps rather than following a slogan.",
+      "h1": "When to exchange pieces"
+    },
+    "learn/rook-lift/index.html": {
+      "canonical": "https://chessmettle.com/learn/rook-lift",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook Lift in Chess: How It Works and When to Use It — ChessMettle",
+      "description": "Learn what a rook lift is, why players use it to join an attack, and how to prepare the lift safely. Practical guide with common mistakes.",
+      "h1": "Rook Lift in Chess: How It Works and When to Use It"
+    },
+    "learn/check-vs-checkmate/index.html": {
+      "canonical": "https://chessmettle.com/learn/check-vs-checkmate",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Check vs Checkmate in Chess: Key Differences Explained — ChessMettle",
+      "description": "Clear explanation of check versus checkmate, why one is a threat and the other ends the game, with examples and rules.",
+      "h1": "Check vs Checkmate in Chess: Key Differences Explained"
+    },
+    "learn/chess-outpost/index.html": {
+      "canonical": "https://chessmettle.com/learn/chess-outpost",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is an outpost in chess? — ChessMettle",
+      "description": "Learn why a protected square that enemy pawns cannot challenge can become a permanent home for a piece.",
+      "h1": "What is an outpost in chess?"
+    },
+    "learn/bishop-pair/index.html": {
+      "canonical": "https://chessmettle.com/learn/bishop-pair",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "The bishop pair — ChessMettle",
+      "description": "Learn why two bishops can be a long-term advantage and when a knight can still outperform them.",
+      "h1": "The bishop pair"
+    },
+    "learn/loose-pieces/index.html": {
+      "canonical": "https://chessmettle.com/learn/loose-pieces",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Loose pieces drop off — ChessMettle",
+      "description": "Learn why undefended pieces create tactical opportunities even when they are not currently attacked.",
+      "h1": "Loose pieces drop off"
+    },
+    "learn/blunder-check/index.html": {
+      "canonical": "https://chessmettle.com/learn/blunder-check",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "The blunder check — ChessMettle",
+      "description": "Use a short safety scan before committing a move to reduce one-move tactical errors.",
+      "h1": "The blunder check"
+    },
+    "learn/king-safety/index.html": {
+      "canonical": "https://chessmettle.com/learn/king-safety",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "King safety in chess — ChessMettle",
+      "description": "Learn how pawn cover, open lines and piece activity determine whether a king is actually safe.",
+      "h1": "King safety in chess"
+    },
+    "learn/rook-on-seventh-rank/index.html": {
+      "canonical": "https://chessmettle.com/learn/rook-on-seventh-rank",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook on the seventh rank — ChessMettle",
+      "description": "Learn why a rook deep on the opponent's second rank can attack pawns and restrict the king at once.",
+      "h1": "Rook on the seventh rank"
+    },
+    "learn/back-rank-mate/index.html": {
+      "canonical": "https://chessmettle.com/learn/back-rank-mate",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Back-rank mate — ChessMettle",
+      "description": "Learn why trapped kings and unguarded back ranks create one of chess's most common mating patterns.",
+      "h1": "Back-rank mate"
+    },
+    "learn/rook-vs-minor-piece/index.html": {
+      "canonical": "https://chessmettle.com/learn/rook-vs-minor-piece",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook versus minor piece — ChessMettle",
+      "description": "Understand the material and positional factors when a rook faces a bishop or knight.",
+      "h1": "Rook versus minor piece"
+    },
+    "learn/threefold-repetition/index.html": {
+      "canonical": "https://chessmettle.com/learn/threefold-repetition",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Threefold repetition in chess — ChessMettle",
+      "description": "Learn the chess threefold repetition rule, what makes a position identical, how to claim a draw, and when repetition becomes automatic.",
+      "h1": "Threefold repetition in chess"
+    },
+    "learn/what-is-stalemate/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-stalemate",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What Is Stalemate in Chess? Rules, Examples & How to Avoid It — ChessMettle",
+      "description": "Stalemate is a draw when the player to move has no legal move and is not in check. Learn the exact rules, how it differs from checkmate, common endgame traps, and practical ways to avoid or force it.",
+      "h1": "What Is Stalemate in Chess? Rules, Examples & How to Avoid It"
+    },
+    "learn/what-is-a-pin-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-a-pin-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is a pin in chess? — ChessMettle",
+      "description": "Understand absolute and relative pins and how to exploit or break them.",
+      "h1": "What is a pin in chess?"
+    },
+    "learn/king-and-pawn-opposition/index.html": {
+      "canonical": "https://chessmettle.com/learn/king-and-pawn-opposition",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Opposition in king and pawn endings — ChessMettle",
+      "description": "Learn direct opposition and why one square of king placement can decide a pawn ending.",
+      "h1": "Opposition in king and pawn endings"
+    },
+    "learn/can-a-pawn-move-backwards/index.html": {
+      "canonical": "https://chessmettle.com/learn/can-a-pawn-move-backwards",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Can a pawn move backwards? — ChessMettle",
+      "description": "No. Learn exactly how pawns move, capture, promote and use en passant.",
+      "h1": "Can a pawn move backwards?"
+    },
+    "learn/how-castling-works/index.html": {
+      "canonical": "https://chessmettle.com/learn/how-castling-works",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "How Castling Works in Chess: Complete Rules & Common Mistakes — ChessMettle",
+      "description": "Complete guide to castling rules: kingside and queenside, the three attacked-square conditions, when it is illegal, and practical opening tips.",
+      "h1": "How Castling Works in Chess: Complete Rules & Common Mistakes"
+    },
+    "learn/piece-development/index.html": {
+      "canonical": "https://chessmettle.com/learn/piece-development",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess development principles — ChessMettle",
+      "description": "Understand why early moves usually bring pieces toward useful squares instead of moving the same piece repeatedly.",
+      "h1": "Chess development principles"
+    },
+    "learn/backward-pawn/index.html": {
+      "canonical": "https://chessmettle.com/learn/backward-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Backward Pawn in Chess: Definition, Weaknesses & How to Attack It — ChessMettle",
+      "description": "Learn to identify a backward pawn, understand the weak square in front of it, and build practical plans to attack or defend this common chess pawn structure.",
+      "h1": "Backward Pawn in Chess: Definition, Weaknesses & How to Attack It"
+    },
+    "learn/chess-board-setup/index.html": {
+      "canonical": "https://chessmettle.com/learn/chess-board-setup",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess board setup — ChessMettle",
+      "description": "Set up a chess board correctly: light square on the right, queens on their own colours, and pawns on the second and seventh ranks.",
+      "h1": "Chess board setup"
+    },
+    "learn/pawn-breaks/index.html": {
+      "canonical": "https://chessmettle.com/learn/pawn-breaks",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pawn breaks in chess — ChessMettle",
+      "description": "Learn how pawn advances challenge a structure, open lines and change which pieces are strong.",
+      "h1": "Pawn breaks in chess"
+    },
+    "learn/can-you-castle-out-of-check/index.html": {
+      "canonical": "https://chessmettle.com/learn/can-you-castle-out-of-check",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Can You Castle Out of Check? Rules & Common Mistakes — ChessMettle",
+      "description": "No. Learn why castling is illegal while in check, which squares are tested, and how the rule is applied in practice.",
+      "h1": "Can You Castle Out of Check? Rules & Common Mistakes"
+    },
+    "learn/fifty-move-rule/index.html": {
+      "canonical": "https://chessmettle.com/learn/fifty-move-rule",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "The fifty-move rule — ChessMettle",
+      "description": "Learn how the fifty-move draw counter works and which moves reset it.",
+      "h1": "The fifty-move rule"
+    },
+    "learn/space-advantage/index.html": {
+      "canonical": "https://chessmettle.com/learn/space-advantage",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Space advantage in chess — ChessMettle",
+      "description": "Understand how advanced pawns can give your pieces more room while restricting the opponent.",
+      "h1": "Space advantage in chess"
+    },
+    "learn/what-is-attraction-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-attraction-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Attraction in chess — ChessMettle",
+      "description": "Learn the tactic of drawing a piece onto a square where another combination works.",
+      "h1": "Attraction in chess"
+    },
+    "learn/what-is-zwischenzug/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-zwischenzug",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is zwischenzug? — ChessMettle",
+      "description": "Learn the in-between move: a forcing move inserted before an apparently automatic recapture or reply.",
+      "h1": "What is zwischenzug?"
+    },
+    "learn/what-is-a-discovered-attack/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-a-discovered-attack",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is a discovered attack? — ChessMettle",
+      "description": "Understand how moving one piece can uncover an attack from another piece behind it.",
+      "h1": "What is a discovered attack?"
+    },
+    "learn/weak-squares/index.html": {
+      "canonical": "https://chessmettle.com/learn/weak-squares",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Weak squares in chess — ChessMettle",
+      "description": "Understand what makes a square weak and why pawn moves can create permanent holes.",
+      "h1": "Weak squares in chess"
+    },
+    "learn/opposite-colored-bishops/index.html": {
+      "canonical": "https://chessmettle.com/learn/opposite-colored-bishops",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Opposite-coloured bishops — ChessMettle",
+      "description": "Learn why bishops on opposite colours can increase drawing chances in endings but strengthen attacks with queens present.",
+      "h1": "Opposite-coloured bishops"
+    },
+    "learn/can-you-castle-through-check/index.html": {
+      "canonical": "https://chessmettle.com/learn/can-you-castle-through-check",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Can you castle through check? — ChessMettle",
+      "description": "No. The king may not cross an attacked square while castling, even if the destination itself is safe.",
+      "h1": "Can you castle through check?"
+    },
+    "learn/removal-of-defender/index.html": {
+      "canonical": "https://chessmettle.com/learn/removal-of-defender",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Removal of the defender — ChessMettle",
+      "description": "Understand how to eliminate the piece holding a tactical position together.",
+      "h1": "Removal of the defender"
+    },
+    "learn/triangulation-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/triangulation-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Triangulation in chess — ChessMettle",
+      "description": "Learn how a king can use three moves to return to a related position while transferring the move to the opponent.",
+      "h1": "Triangulation in chess"
+    },
+    "learn/knight-vs-bishop/index.html": {
+      "canonical": "https://chessmettle.com/learn/knight-vs-bishop",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Knight versus bishop — ChessMettle",
+      "description": "Compare the strengths of knights and bishops through pawn structure, square colour and the number of targets on the board.",
+      "h1": "Knight versus bishop"
+    },
+    "learn/can-king-capture-a-piece/index.html": {
+      "canonical": "https://chessmettle.com/learn/can-king-capture-a-piece",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Can the King Capture Pieces in Chess? Rules & Examples — ChessMettle",
+      "description": "Yes. Learn exactly when a king can capture an enemy piece, the safety rules that apply, and common situations where the capture is illegal.",
+      "h1": "Can the King Capture Pieces in Chess? Rules & Examples"
+    },
+    "learn/chess-notation-basics/index.html": {
+      "canonical": "https://chessmettle.com/learn/chess-notation-basics",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess notation basics — ChessMettle",
+      "description": "Read algebraic chess notation: piece letters, captures, checks, castling and promotions.",
+      "h1": "Chess notation basics"
+    },
+    "learn/open-file/index.html": {
+      "canonical": "https://chessmettle.com/learn/open-file",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is an open file? — ChessMettle",
+      "description": "Learn how rooks use files with no pawns and why entry squares matter more than occupying the file alone.",
+      "h1": "What is an open file?"
+    },
+    "learn/doubled-pawns/index.html": {
+      "canonical": "https://chessmettle.com/learn/doubled-pawns",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Doubled pawns explained — ChessMettle",
+      "description": "Learn why doubled pawns can be weak, when they open useful files, and why structure matters more than appearance.",
+      "h1": "Doubled pawns explained"
+    },
+    "learn/center-control/index.html": {
+      "canonical": "https://chessmettle.com/learn/center-control",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Controlling the center — ChessMettle",
+      "description": "Learn the difference between occupying central squares with pawns and controlling them with pieces.",
+      "h1": "Controlling the center"
+    },
+    "learn/queen-endgame-basics/index.html": {
+      "canonical": "https://chessmettle.com/learn/queen-endgame-basics",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queen endgame basics — ChessMettle",
+      "description": "Learn the priorities of king safety, perpetual checks and passed pawns when queens remain on the board.",
+      "h1": "Queen endgame basics"
+    },
+    "learn/minor-piece-outside-pawn-chain/index.html": {
+      "canonical": "https://chessmettle.com/learn/minor-piece-outside-pawn-chain",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Developing bishops outside the pawn chain — ChessMettle",
+      "description": "Understand why a bishop is often developed before a central pawn move locks it behind its own structure.",
+      "h1": "Developing bishops outside the pawn chain"
+    },
+    "learn/semi-open-file/index.html": {
+      "canonical": "https://chessmettle.com/learn/semi-open-file",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is a semi-open file? — ChessMettle",
+      "description": "Understand files containing pawns of only one colour and how rooks use them to attack pawn weaknesses.",
+      "h1": "What is a semi-open file?"
+    },
+    "learn/rook-endgame-principles/index.html": {
+      "canonical": "https://chessmettle.com/learn/rook-endgame-principles",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook endgame principles — ChessMettle",
+      "description": "Use activity, king position and pawn structure to make better decisions in the most common technical endings.",
+      "h1": "Rook endgame principles"
+    },
+    "learn/candidate-moves/index.html": {
+      "canonical": "https://chessmettle.com/learn/candidate-moves",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "How to choose candidate moves — ChessMettle",
+      "description": "Build a calculation habit by identifying a small set of serious moves before calculating deeply.",
+      "h1": "How to choose candidate moves"
+    },
+    "learn/insufficient-material/index.html": {
+      "canonical": "https://chessmettle.com/learn/insufficient-material",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is insufficient material? — ChessMettle",
+      "description": "Learn the common positions where checkmate is impossible and the game is drawn.",
+      "h1": "What is insufficient material?"
+    },
+    "learn/zugzwang/index.html": {
+      "canonical": "https://chessmettle.com/learn/zugzwang",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Zugzwang in Chess: Meaning, Examples & How to Use It — ChessMettle",
+      "description": "Zugzwang is a position where any legal move worsens your situation. Learn why it appears so often in endgames, classic patterns, and how to force or escape it.",
+      "h1": "Zugzwang in Chess: Meaning, Examples & How to Use It"
+    },
+    "learn/when-to-trade-queens/index.html": {
+      "canonical": "https://chessmettle.com/learn/when-to-trade-queens",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "When should you trade queens? — ChessMettle",
+      "description": "Use king safety, material, initiative and the resulting endgame to decide whether a queen exchange helps.",
+      "h1": "When should you trade queens?"
+    },
+    "learn/what-is-deflection-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-deflection-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Deflection in chess — ChessMettle",
+      "description": "Learn how a defender can be forced away from the square, piece or line it must protect.",
+      "h1": "Deflection in chess"
+    },
+    "learn/isolated-pawn/index.html": {
+      "canonical": "https://chessmettle.com/learn/isolated-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "What is an isolated pawn? — ChessMettle",
+      "description": "Understand isolated pawns, the squares around them, and why they can be both a weakness and a source of activity.",
+      "h1": "What is an isolated pawn?"
+    },
+    "learn/initiative-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/initiative-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "The initiative in chess — ChessMettle",
+      "description": "Learn what it means to keep making threats that force the opponent to respond.",
+      "h1": "The initiative in chess"
+    },
+    "learn/what-is-overloading/index.html": {
+      "canonical": "https://chessmettle.com/learn/what-is-overloading",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Overloading in chess — ChessMettle",
+      "description": "Understand what happens when one defender is responsible for too many important jobs.",
+      "h1": "Overloading in chess"
+    },
+    "learn/prophylaxis-in-chess/index.html": {
+      "canonical": "https://chessmettle.com/learn/prophylaxis-in-chess",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Prophylaxis in chess — ChessMettle",
+      "description": "Learn to ask what your opponent wants before choosing your own improving move.",
+      "h1": "Prophylaxis in chess"
+    },
+    "learn/stalemate-vs-checkmate/index.html": {
+      "canonical": "https://chessmettle.com/learn/stalemate-vs-checkmate",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Stalemate versus checkmate — ChessMettle",
+      "description": "Compare the two no-move endings and learn the single question that separates a draw from a win.",
+      "h1": "Stalemate versus checkmate"
+    },
+    "ru/igrat/index.html": {
+      "canonical": "https://chessmettle.com/ru/igrat",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Сыграйте, разберите и потренируйте одну партию — ChessMettle",
+      "description": "Используйте русскоязычный обзор ChessMettle для маршрута игра-разбор-тренировка, затем откройте общий интерактивный стол против Stockfish.",
+      "h1": "Играйте и учитесь на партии"
+    },
+    "ru/funkcii/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Возможности ChessMettle",
+      "description": "Изучите системы диагностики, тренировки и подготовки, работающие на едином графе шахматных данных.",
+      "h1": "Возможности ChessMettle"
+    },
+    "ru/analiz/index.html": {
+      "canonical": "https://chessmettle.com/ru/analiz",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Анализ шахматных партий — ChessMettle",
+      "description": "Используйте Stockfish как объективную опору, а затем связывайте критические решения с объяснениями и тренировкой.",
+      "h1": "Анализ шахматных партий"
+    },
+    "ru/strategiya/index.html": {
+      "canonical": "https://chessmettle.com/ru/strategiya",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Шахматная стратегия — ChessMettle",
+      "description": "Понимайте структуры, планы, роль фигур и долгосрочные компромиссы в практических позициях.",
+      "h1": "Шахматная стратегия"
+    },
+    "ru/trenirovka/index.html": {
+      "canonical": "https://chessmettle.com/ru/trenirovka",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Шахматная тренировка — ChessMettle",
+      "description": "Стройте тренировочный цикл на своих данных, приоритетах, повторении и проверке в реальных партиях.",
+      "h1": "Шахматная тренировка"
+    },
+    "ru/taktika/index.html": {
+      "canonical": "https://chessmettle.com/ru/taktika",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Шахматная тактика — ChessMettle",
+      "description": "Распознавайте мотивы, считайте форсированные варианты и превращайте тактические ошибки в упражнения.",
+      "h1": "Шахматная тактика"
+    },
+    "ru/slovar/izolirovannaya-ferzevaya-peshka/index.html": {
+      "canonical": "https://chessmettle.com/ru/slovar/izolirovannaya-ferzevaya-peshka",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Изолированная ферзевая пешка: планы и тренировка — ChessMettle",
+      "description": "Разберите структуру с изолированной ферзевой пешкой, её динамические плюсы, слабости и типичные планы.",
+      "h1": "Изолированная ферзевая пешка"
+    },
+    "ru/funkcii/repertoire-intelligence/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/repertoire-intelligence",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Интеллект репертуара — ChessMettle",
+      "description": "Находите реальные пробелы в дебютном репертуаре и структуры, которые стоит повторять.",
+      "h1": "Интеллект репертуара"
+    },
+    "ru/funkcii/endgame-mastery/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/endgame-mastery",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Мастерство эндшпиля — ChessMettle",
+      "description": "Связывайте точные правила эндшпиля, расчёт и повторение с позициями из своих партий.",
+      "h1": "Мастерство эндшпиля"
+    },
+    "ru/funkcii/chess-mri/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/chess-mri",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess MRI — ChessMettle",
+      "description": "Диагностируйте повторяющиеся сильные и слабые стороны по данным ваших партий.",
+      "h1": "Chess MRI"
+    },
+    "ru/funkcii/why-not-analysis/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/why-not-analysis",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Почему не этот ход? — ChessMettle",
+      "description": "Проверяйте правдоподобные альтернативы и показывайте конкретное опровержение, а не только лучший ход.",
+      "h1": "Почему не этот ход?"
+    },
+    "ru/funkcii/personal-curriculum/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/personal-curriculum",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Personal Curriculum — ChessMettle",
+      "description": "Расставляйте тренировочные приоритеты по тяжести слабостей, удержанию навыка, переносу и ожидаемой пользе.",
+      "h1": "Personal Curriculum"
+    },
+    "ru/funkcii/advanced-thinking-lab/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/advanced-thinking-lab",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Лаборатория продвинутого мышления — ChessMettle",
+      "description": "Проверяйте выбор кандидатов, ширину расчёта, опровержение гипотез и дисциплину решений на сложных позициях.",
+      "h1": "Лаборатория продвинутого мышления"
+    },
+    "ru/funkcii/conversion-defense/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/conversion-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Реализация и защита — ChessMettle",
+      "description": "Тренируйте выигранные позиции, трудную защиту и решения, влияющие на реализацию преимущества.",
+      "h1": "Реализация и защита"
+    },
+    "ru/funkcii/position-dna/index.html": {
+      "canonical": "https://chessmettle.com/ru/funkcii/position-dna",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Position DNA — ChessMettle",
+      "description": "Группируйте позиции по структурным и тактическим признакам, чтобы видеть повторяющиеся проблемы.",
+      "h1": "Position DNA"
+    },
+    "ru/debyuty/sicilianskaya-zashchita/index.html": {
+      "canonical": "https://chessmettle.com/ru/debyuty/sicilianskaya-zashchita",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Сицилианская защита: идеи, структуры и тренировка — ChessMettle",
+      "description": "Изучайте сицилианскую защиту через планы, пешечные структуры, тактические мотивы и практические упражнения.",
+      "h1": "Сицилианская защита"
+    },
+    "zh-hans/gongneng/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "ChessMettle 功能",
+      "description": "了解共享同一棋局证据图谱的诊断、训练和备赛系统。",
+      "h1": "ChessMettle 功能"
+    },
+    "zh-hans/xunlian/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/xunlian",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "国际象棋训练 — ChessMettle",
+      "description": "根据自己的对局证据、优先级、记忆保持和实战验证建立训练闭环。",
+      "h1": "国际象棋训练"
+    },
+    "zh-hans/xiaqi/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/xiaqi",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "从一盘棋进入对局、复盘与训练 — ChessMettle",
+      "description": "通过 ChessMettle 中文页面了解从实战到复盘和训练的流程，再打开共享的 Stockfish 互动棋盘。",
+      "h1": "先下棋，再从实战中学习"
+    },
+    "zh-hans/canqi/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/canqi",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "国际象棋残局 — ChessMettle",
+      "description": "训练优势转化、防守、计算和规则准确的残局技术，并把关键残局直接连接到重复练习与实战验证。",
+      "h1": "国际象棋残局"
+    },
+    "zh-hans/fenxi/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/fenxi",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "国际象棋对局分析 — ChessMettle",
+      "description": "用 Stockfish 提供客观证据，再把关键决策连接到解释和训练。",
+      "h1": "国际象棋对局分析"
+    },
+    "zh-hans/zhanlue/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/zhanlue",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "国际象棋战略 — ChessMettle",
+      "description": "理解兵形、计划、子力职责以及实战中的长期取舍，并通过真实局面练习计划选择与结构判断。",
+      "h1": "国际象棋战略"
+    },
+    "zh-hans/zhanshu/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/zhanshu",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "国际象棋战术 — ChessMettle",
+      "description": "识别战术主题、计算强制变化，并把战术错误转化为可重复训练。",
+      "h1": "国际象棋战术"
+    },
+    "zh-hans/kaiju/xixili-fangyu/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/kaiju/xixili-fangyu",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "西西里防御：理念、结构与训练 — ChessMettle",
+      "description": "通过计划、兵形、战术主题和实战训练学习西西里防御，而不是只背变化。",
+      "h1": "西西里防御"
+    },
+    "zh-hans/shuyu/gu-houbing/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/shuyu/gu-houbing",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "孤后兵：计划与训练 — ChessMettle",
+      "description": "理解孤后兵结构的动态优势、长期弱点与典型实战计划。",
+      "h1": "孤后兵"
+    },
+    "zh-hans/gongneng/repertoire-intelligence/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/repertoire-intelligence",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "开局库智能 — ChessMettle",
+      "description": "找出你的开局知识真正失效的位置，以及值得重复训练的结构。",
+      "h1": "开局库智能"
+    },
+    "zh-hans/gongneng/endgame-mastery/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/endgame-mastery",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "残局精通 — ChessMettle",
+      "description": "把精确残局规则、计算与重复训练连接到真实对局证据。",
+      "h1": "残局精通"
+    },
+    "zh-hans/gongneng/chess-mri/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/chess-mri",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess MRI — ChessMettle",
+      "description": "根据多盘对局证据诊断反复出现的优势、弱点与习惯。",
+      "h1": "Chess MRI"
+    },
+    "zh-hans/gongneng/practical-chess-lab/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/practical-chess-lab",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "实战国际象棋实验室 — ChessMettle",
+      "description": "训练时间压力、不完整信息和真实决策取舍，而不是分析棋盘中的完美条件。",
+      "h1": "实战国际象棋实验室"
+    },
+    "zh-hans/gongneng/why-not-analysis/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/why-not-analysis",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "为什么不这样走？ — ChessMettle",
+      "description": "检验看似合理的替代着法，展示具体反驳，而不只是告诉你最佳着。",
+      "h1": "为什么不这样走？"
+    },
+    "zh-hans/gongneng/personal-curriculum/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/personal-curriculum",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Personal Curriculum — ChessMettle",
+      "description": "依据弱点严重度、记忆保持、迁移效果与预期收益安排训练优先级。",
+      "h1": "Personal Curriculum"
+    },
+    "zh-hans/gongneng/advanced-thinking-lab/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/advanced-thinking-lab",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "高级思维实验室 — ChessMettle",
+      "description": "在高难局面中压力测试候选着选择、计算广度、证伪能力和决策纪律。",
+      "h1": "高级思维实验室"
+    },
+    "zh-hans/gongneng/conversion-defense/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/conversion-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "优势转化与防守 — ChessMettle",
+      "description": "训练优势局面、困难防守以及影响胜势转化概率的关键决策。",
+      "h1": "优势转化与防守"
+    },
+    "zh-hans/gongneng/position-dna/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/position-dna",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Position DNA — ChessMettle",
+      "description": "按结构与战术指纹聚类局面，让重复问题变得可见，并把相似错误连接到统一的训练主题。",
+      "h1": "Position DNA"
+    },
+    "zh-hans/gongneng/meta-coach/index.html": {
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/meta-coach",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Meta-Coach — ChessMettle",
+      "description": "依据因果证据、训练回报和平台期检测决定下一项训练内容。",
+      "h1": "Meta-Coach"
+    },
+    "en/glossary/index.html": {
+      "canonical": "https://chessmettle.com/en/glossary",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess glossary — ChessMettle",
+      "description": "Use one semantic terminology registry across lessons, search, tooltips and training recommendations.",
+      "h1": "Chess glossary"
+    },
+    "en/tactics/index.html": {
+      "canonical": "https://chessmettle.com/en/tactics",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess tactics — ChessMettle",
+      "description": "Recognize motifs, calculate forcing lines and turn tactical errors into repeatable training.",
+      "h1": "Chess tactics"
+    },
+    "en/analysis/index.html": {
+      "canonical": "https://chessmettle.com/en/analysis",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess analysis — ChessMettle",
+      "description": "Use Stockfish as objective evidence, then connect critical decisions to explanations and training.",
+      "h1": "Chess analysis"
+    },
+    "en/training/index.html": {
+      "canonical": "https://chessmettle.com/en/training",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess training — ChessMettle",
+      "description": "Build a training loop from your own evidence, priorities, retention and real-game verification.",
+      "h1": "Chess training"
+    },
+    "en/play/index.html": {
+      "canonical": "https://chessmettle.com/en/play",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Play, review and train from one chess game — ChessMettle",
+      "description": "Use the localized ChessMettle play guide to understand the play-to-review workflow, then open the shared interactive board against Stockfish.",
+      "h1": "Play, then learn from the game"
+    },
+    "en/strategy/index.html": {
+      "canonical": "https://chessmettle.com/en/strategy",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess strategy — ChessMettle",
+      "description": "Understand structures, plans, piece roles and long-term tradeoffs in practical positions.",
+      "h1": "Chess strategy"
+    },
+    "en/endgames/index.html": {
+      "canonical": "https://chessmettle.com/en/endgames",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess endgames — ChessMettle",
+      "description": "Train conversion, defense, calculation and rule-aware endgame technique.",
+      "h1": "Chess endgames"
+    },
+    "en/features/human-calculation-profiler/index.html": {
+      "canonical": "https://chessmettle.com/en/features/human-calculation-profiler",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Human Calculation Profiler — ChessMettle",
+      "description": "Measure how you generate candidates, search variations and stop calculating under practical limits.",
+      "h1": "Human Calculation Profiler"
+    },
+    "en/features/repertoire-intelligence/index.html": {
+      "canonical": "https://chessmettle.com/en/features/repertoire-intelligence",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Repertoire Intelligence — ChessMettle",
+      "description": "Find where your opening knowledge actually breaks down and which structures deserve rehearsal.",
+      "h1": "Repertoire Intelligence"
+    },
+    "en/features/chess-mri/index.html": {
+      "canonical": "https://chessmettle.com/en/features/chess-mri",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess MRI — ChessMettle",
+      "description": "Diagnose recurring strengths, weaknesses and habits from evidence across your games.",
+      "h1": "Chess MRI"
+    },
+    "en/features/practical-chess-lab/index.html": {
+      "canonical": "https://chessmettle.com/en/features/practical-chess-lab",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Practical Chess Lab — ChessMettle",
+      "description": "Practice time pressure, imperfect information and realistic decision tradeoffs rather than analysis-board perfection.",
+      "h1": "Practical Chess Lab"
+    },
+    "en/features/why-not-analysis/index.html": {
+      "canonical": "https://chessmettle.com/en/features/why-not-analysis",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Why Not / Counterfactual Analysis — ChessMettle",
+      "description": "Test plausible alternatives and expose the concrete refutation instead of only naming the best move.",
+      "h1": "Why Not / Counterfactual Analysis"
+    },
+    "en/features/personal-curriculum/index.html": {
+      "canonical": "https://chessmettle.com/en/features/personal-curriculum",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Personal Curriculum — ChessMettle",
+      "description": "Prioritize training from weakness severity, retention, transfer and expected value.",
+      "h1": "Personal Curriculum"
+    },
+    "en/features/chess-digital-twin/index.html": {
+      "canonical": "https://chessmettle.com/en/features/chess-digital-twin",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess Digital Twin — ChessMettle",
+      "description": "Model how you are likely to decide in unseen positions and compare predictions with later evidence.",
+      "h1": "Chess Digital Twin"
+    },
+    "en/features/advanced-thinking-lab/index.html": {
+      "canonical": "https://chessmettle.com/en/features/advanced-thinking-lab",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Advanced Thinking Lab — ChessMettle",
+      "description": "Stress-test candidate selection, calculation breadth, falsification and decision discipline on hard positions.",
+      "h1": "Advanced Thinking Lab"
+    },
+    "en/features/conversion-defense/index.html": {
+      "canonical": "https://chessmettle.com/en/features/conversion-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Conversion & Defense — ChessMettle",
+      "description": "Train winning positions, difficult defenses and the decisions that change conversion probability.",
+      "h1": "Conversion & Defense"
+    },
+    "en/features/position-dna/index.html": {
+      "canonical": "https://chessmettle.com/en/features/position-dna",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Position DNA — ChessMettle",
+      "description": "Group positions by structural and tactical fingerprints so repeated problems become visible.",
+      "h1": "Position DNA"
+    },
+    "en/features/meta-coach/index.html": {
+      "canonical": "https://chessmettle.com/en/features/meta-coach",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Meta-Coach — ChessMettle",
+      "description": "Choose what to train next using causal evidence, learning return and plateau detection.",
+      "h1": "Meta-Coach"
+    },
+    "play/computer/index.html": {
+      "canonical": "https://chessmettle.com/play/computer",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Play Chess vs Computer — Local Stockfish, Private & Free — ChessMettle",
+      "description": "Play a full game against the browser-based Stockfish engine. No account required, games stay on your device, then send the finished game straight into analysis and personalized training.",
+      "h1": "Play the computer"
+    },
+    "puzzles/advanced/index.html": {
+      "canonical": "https://chessmettle.com/puzzles/advanced",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Advanced chess puzzles — ChessMettle",
+      "description": "Calculate sharper tactical positions with deeper forcing lines and less obvious first moves.",
+      "h1": "Advanced chess puzzles"
+    },
+    "puzzles/beginner/index.html": {
+      "canonical": "https://chessmettle.com/puzzles/beginner",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Beginner chess puzzles — ChessMettle",
+      "description": "Practice foundational checks, captures, forks and mating patterns with approachable tactical positions.",
+      "h1": "Beginner chess puzzles"
+    },
+    "puzzles/daily/index.html": {
+      "canonical": "https://chessmettle.com/puzzles/daily",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Daily chess puzzle — ChessMettle",
+      "description": "Solve the current ChessMettle daily tactical position and build a local training streak.",
+      "h1": "Daily chess puzzle"
+    },
+    "puzzles/intermediate/index.html": {
+      "canonical": "https://chessmettle.com/puzzles/intermediate",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Intermediate chess puzzles — ChessMettle",
+      "description": "Train multi-move tactical ideas, overloaded defenders and forcing sequences at an intermediate level.",
+      "h1": "Intermediate chess puzzles"
+    },
+    "training/mistakes/index.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "Personal mistake library — ChessMettle",
+      "description": "Private ChessMettle training workspace.",
+      "h1": "Mistake library"
+    },
+    "games/sicilian-najdorf-development-model/index.html": {
+      "canonical": "https://chessmettle.com/games/sicilian-najdorf-development-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Sicilian Najdorf development model — ChessMettle",
+      "description": "A compact Najdorf sequence showing the open c-file, flexible ...a6 and the fight over d5.",
+      "h1": "Sicilian Najdorf development model"
+    },
+    "games/queens-gambit-accepted-model/index.html": {
+      "canonical": "https://chessmettle.com/games/queens-gambit-accepted-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queen's Gambit Accepted development model — ChessMettle",
+      "description": "A short QGA model showing that the c4 pawn is usually temporary and development comes first.",
+      "h1": "Queen's Gambit Accepted development model"
+    },
+    "games/sicilian-dragon-development-model/index.html": {
+      "canonical": "https://chessmettle.com/games/sicilian-dragon-development-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Sicilian Dragon development model — ChessMettle",
+      "description": "A short Dragon setup highlighting the g7 bishop, d5 control and opposite-wing attacking ideas.",
+      "h1": "Sicilian Dragon development model"
+    },
+    "games/scandinavian-qa5-model/index.html": {
+      "canonical": "https://chessmettle.com/games/scandinavian-qa5-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Scandinavian ...Qa5 model — ChessMettle",
+      "description": "A model Scandinavian showing White developing with tempo while Black limits further queen moves.",
+      "h1": "Scandinavian ...Qa5 model"
+    },
+    "games/ruy-lopez-development-model/index.html": {
+      "canonical": "https://chessmettle.com/games/ruy-lopez-development-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Ruy Lopez development model — ChessMettle",
+      "description": "A compact Ruy Lopez sequence showing central pressure, castling and the slow preparation of d4.",
+      "h1": "Ruy Lopez development model"
+    },
+    "games/caro-kann-classical-model/index.html": {
+      "canonical": "https://chessmettle.com/games/caro-kann-classical-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Caro-Kann Classical development model — ChessMettle",
+      "description": "A compact Classical Caro-Kann line showing the light bishop leaving the pawn chain before ...e6.",
+      "h1": "Caro-Kann Classical development model"
+    },
+    "games/kings-indian-classical-model/index.html": {
+      "canonical": "https://chessmettle.com/games/kings-indian-classical-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "King's Indian Classical model — ChessMettle",
+      "description": "A compact Classical King's Indian showing White's space and Black's central ...e5 challenge.",
+      "h1": "King's Indian Classical model"
+    },
+    "games/nimzo-rubinstein-model/index.html": {
+      "canonical": "https://chessmettle.com/games/nimzo-rubinstein-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Nimzo-Indian Rubinstein model — ChessMettle",
+      "description": "A Rubinstein Nimzo model showing e3, Bd3 and the choice between structure and the bishop pair.",
+      "h1": "Nimzo-Indian Rubinstein model"
+    },
+    "games/scholars-mate-pattern/index.html": {
+      "canonical": "https://chessmettle.com/games/scholars-mate-pattern",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Scholar's mate pattern — ChessMettle",
+      "description": "A short mating pattern on f7 that teaches development, threat recognition and the cost of ignoring forcing moves.",
+      "h1": "Scholar's mate pattern"
+    },
+    "games/pirc-austrian-model/index.html": {
+      "canonical": "https://chessmettle.com/games/pirc-austrian-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pirc Austrian Attack model — ChessMettle",
+      "description": "A short Austrian Attack setup showing White's broad center and Black's plan to undermine it.",
+      "h1": "Pirc Austrian Attack model"
+    },
+    "games/queens-gambit-development-model/index.html": {
+      "canonical": "https://chessmettle.com/games/queens-gambit-development-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queen's Gambit development model — ChessMettle",
+      "description": "A short Queen's Gambit structure showing central tension, piece development and a calm king before tactical play.",
+      "h1": "Queen's Gambit development model"
+    },
+    "games/fools-mate-pattern/index.html": {
+      "canonical": "https://chessmettle.com/games/fools-mate-pattern",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Fool's mate pattern — ChessMettle",
+      "description": "A four-ply model showing how weakening the f- and g-pawns can expose the king before development begins.",
+      "h1": "Fool's mate pattern"
+    },
+    "games/english-four-knights-model/index.html": {
+      "canonical": "https://chessmettle.com/games/english-four-knights-model",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "English Four Knights model — ChessMettle",
+      "description": "A short English Four Knights sequence showing flexible development and control of d5.",
+      "h1": "English Four Knights model"
+    },
+    "openings/ruy-lopez/index.html": {
+      "canonical": "https://chessmettle.com/openings/ruy-lopez",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Ruy Lopez: moves, plans and trainer — ChessMettle",
+      "description": "White pressures the knight on c6 after 1.e4 e5 2.Nf3 Nc6 3.Bb5, building long-term pressure on the center.",
+      "h1": "Ruy Lopez"
+    },
+    "openings/caro-kann/index.html": {
+      "canonical": "https://chessmettle.com/openings/caro-kann",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Caro-Kann Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black supports ...d5 with ...c6, aiming for a sound center and a usable light-squared bishop.",
+      "h1": "Caro-Kann Defense"
+    },
+    "openings/nimzo-indian/index.html": {
+      "canonical": "https://chessmettle.com/openings/nimzo-indian",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Nimzo-Indian Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black pins the c3 knight with ...Bb4 and fights for the center through piece pressure rather than immediate occupation.",
+      "h1": "Nimzo-Indian Defense"
+    },
+    "openings/pirc-defense/index.html": {
+      "canonical": "https://chessmettle.com/openings/pirc-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pirc Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black lets White build a broad center and prepares to undermine it with piece pressure and pawn breaks.",
+      "h1": "Pirc Defense"
+    },
+    "openings/repertoire/index.html": {
+      "canonical": null,
+      "robots": "noindex,nofollow",
+      "title": "Opening repertoire builder — ChessMettle",
+      "description": "Private ChessMettle training workspace.",
+      "h1": "Your repertoire"
+    },
+    "openings/queens-gambit/index.html": {
+      "canonical": "https://chessmettle.com/openings/queens-gambit",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queen’s Gambit: moves, plans and trainer — ChessMettle",
+      "description": "With 1.d4 d5 2.c4, White challenges Black's central pawn and seeks lasting space.",
+      "h1": "Queen’s Gambit"
+    },
+    "openings/italian-game/index.html": {
+      "canonical": "https://chessmettle.com/openings/italian-game",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Italian Game: moves, plans and trainer — ChessMettle",
+      "description": "White develops rapidly with Bc4 and targets f7 while keeping flexible central options.",
+      "h1": "Italian Game"
+    },
+    "openings/scandinavian-defense/index.html": {
+      "canonical": "https://chessmettle.com/openings/scandinavian-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Scandinavian Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black immediately challenges e4 with 1...d5, accepting early queen activity in exchange for a direct central confrontation.",
+      "h1": "Scandinavian Defense"
+    },
+    "openings/french-defense/index.html": {
+      "canonical": "https://chessmettle.com/openings/french-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "French Defense: moves, plans and trainer — ChessMettle",
+      "description": "After 1.e4 e6, Black builds a resilient center and prepares ...d5.",
+      "h1": "French Defense"
+    },
+    "openings/english-opening/index.html": {
+      "canonical": "https://chessmettle.com/openings/english-opening",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "English Opening: moves, plans and trainer — ChessMettle",
+      "description": "White begins with 1.c4, controlling d5 from the flank and keeping several central structures available.",
+      "h1": "English Opening"
+    },
+    "openings/dutch-defense/index.html": {
+      "canonical": "https://chessmettle.com/openings/dutch-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Dutch Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black answers 1.d4 with ...f5, claiming e4 and accepting kingside looseness for active play.",
+      "h1": "Dutch Defense"
+    },
+    "openings/london-system/index.html": {
+      "canonical": "https://chessmettle.com/openings/london-system",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "London System: moves, plans and trainer — ChessMettle",
+      "description": "White develops the dark-squared bishop early and builds a stable d4-e3-c3 structure.",
+      "h1": "London System"
+    },
+    "openings/kings-indian-defense/index.html": {
+      "canonical": "https://chessmettle.com/openings/kings-indian-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "King’s Indian Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black allows White space in the center, then attacks it with ...e5 or ...c5 and dynamic piece play.",
+      "h1": "King’s Indian Defense"
+    },
+    "openings/sicilian-defense/index.html": {
+      "canonical": "https://chessmettle.com/openings/sicilian-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Sicilian Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black answers 1.e4 with ...c5, fighting for d4 from the flank and creating an asymmetrical game.",
+      "h1": "Sicilian Defense"
+    },
+    "openings/sicilian-defense/najdorf/index.html": {
+      "canonical": "https://chessmettle.com/openings/sicilian-defense/najdorf",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Najdorf Variation: moves, plans and trainer — ChessMettle",
+      "description": "Black uses ...a6 to control b5 and prepare flexible queenside expansion.",
+      "h1": "Najdorf Variation"
+    },
+    "openings/sicilian-defense/dragon/index.html": {
+      "canonical": "https://chessmettle.com/openings/sicilian-defense/dragon",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Dragon Variation: moves, plans and trainer — ChessMettle",
+      "description": "Black fianchettos the dark-squared bishop and aims it at the long diagonal.",
+      "h1": "Dragon Variation"
+    },
+    "openings/kings-indian-defense/samisch/index.html": {
+      "canonical": "https://chessmettle.com/openings/kings-indian-defense/samisch",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Sämisch Variation: moves, plans and trainer — ChessMettle",
+      "description": "White supports e4 with f3, building a large center and flexible kingside structure.",
+      "h1": "Sämisch Variation"
+    },
+    "openings/kings-indian-defense/classical/index.html": {
+      "canonical": "https://chessmettle.com/openings/kings-indian-defense/classical",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "King’s Indian Classical: moves, plans and trainer — ChessMettle",
+      "description": "Both sides complete development before Black challenges White’s broad center with ...e5.",
+      "h1": "King’s Indian Classical"
+    },
+    "openings/london-system/classical-setup/index.html": {
+      "canonical": "https://chessmettle.com/openings/london-system/classical-setup",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "London Classical Setup: moves, plans and trainer — ChessMettle",
+      "description": "White establishes Bf4, Nf3 and e3 before deciding on c4 or e4.",
+      "h1": "London Classical Setup"
+    },
+    "openings/london-system/early-c5/index.html": {
+      "canonical": "https://chessmettle.com/openings/london-system/early-c5",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "London versus early ...c5: moves, plans and trainer — ChessMettle",
+      "description": "Black challenges the London center with ...c5 before White completes the usual setup.",
+      "h1": "London versus early ...c5"
+    },
+    "openings/dutch-defense/stonewall/index.html": {
+      "canonical": "https://chessmettle.com/openings/dutch-defense/stonewall",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Dutch Stonewall: moves, plans and trainer — ChessMettle",
+      "description": "Black builds pawns on f5, e6 and d5, accepting dark-square weaknesses for a strong e4 outpost.",
+      "h1": "Dutch Stonewall"
+    },
+    "openings/dutch-defense/leningrad/index.html": {
+      "canonical": "https://chessmettle.com/openings/dutch-defense/leningrad",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Dutch Leningrad: moves, plans and trainer — ChessMettle",
+      "description": "Black combines ...f5 with a kingside fianchetto for dynamic control of e4.",
+      "h1": "Dutch Leningrad"
+    },
+    "openings/english-opening/symmetrical/index.html": {
+      "canonical": "https://chessmettle.com/openings/english-opening/symmetrical",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Symmetrical English: moves, plans and trainer — ChessMettle",
+      "description": "Black mirrors c4 with ...c5, producing a flexible battle over d4 and d5.",
+      "h1": "Symmetrical English"
+    },
+    "openings/english-opening/four-knights/index.html": {
+      "canonical": "https://chessmettle.com/openings/english-opening/four-knights",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "English Four Knights: moves, plans and trainer — ChessMettle",
+      "description": "Both sides develop knights naturally while keeping several pawn structures available.",
+      "h1": "English Four Knights"
+    },
+    "openings/french-defense/exchange/index.html": {
+      "canonical": "https://chessmettle.com/openings/french-defense/exchange",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "French Exchange: moves, plans and trainer — ChessMettle",
+      "description": "White exchanges on d5, producing a symmetrical structure where development and piece activity matter.",
+      "h1": "French Exchange"
+    },
+    "openings/french-defense/advance/index.html": {
+      "canonical": "https://chessmettle.com/openings/french-defense/advance",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "French Advance: moves, plans and trainer — ChessMettle",
+      "description": "White closes the center with e5 and gains space while Black attacks the pawn chain.",
+      "h1": "French Advance"
+    },
+    "openings/scandinavian-defense/modern-nf6/index.html": {
+      "canonical": "https://chessmettle.com/openings/scandinavian-defense/modern-nf6",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Modern Scandinavian: moves, plans and trainer — ChessMettle",
+      "description": "Black delays queen recapture and develops ...Nf6 against the d5 pawn.",
+      "h1": "Modern Scandinavian"
+    },
+    "openings/scandinavian-defense/qa5/index.html": {
+      "canonical": "https://chessmettle.com/openings/scandinavian-defense/qa5",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Scandinavian ...Qa5: moves, plans and trainer — ChessMettle",
+      "description": "Black recaptures on d5 with the queen and retreats to a5 after Nc3 gains tempo.",
+      "h1": "Scandinavian ...Qa5"
+    },
+    "openings/italian-game/giuoco-piano/index.html": {
+      "canonical": "https://chessmettle.com/openings/italian-game/giuoco-piano",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Giuoco Piano: moves, plans and trainer — ChessMettle",
+      "description": "Both sides develop bishops actively while White prepares c3 and d4.",
+      "h1": "Giuoco Piano"
+    },
+    "openings/italian-game/two-knights/index.html": {
+      "canonical": "https://chessmettle.com/openings/italian-game/two-knights",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Two Knights Defense: moves, plans and trainer — ChessMettle",
+      "description": "Black develops ...Nf6 and invites sharper play against f7 and the center.",
+      "h1": "Two Knights Defense"
+    },
+    "openings/queens-gambit/declined/index.html": {
+      "canonical": "https://chessmettle.com/openings/queens-gambit/declined",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queen’s Gambit Declined: moves, plans and trainer — ChessMettle",
+      "description": "Black supports d5 with ...e6 and develops into a resilient central structure.",
+      "h1": "Queen’s Gambit Declined"
+    },
+    "openings/queens-gambit/accepted/index.html": {
+      "canonical": "https://chessmettle.com/openings/queens-gambit/accepted",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queen’s Gambit Accepted: moves, plans and trainer — ChessMettle",
+      "description": "Black accepts the c4 pawn but usually returns it to complete development.",
+      "h1": "Queen’s Gambit Accepted"
+    },
+    "openings/pirc-defense/austrian-attack/index.html": {
+      "canonical": "https://chessmettle.com/openings/pirc-defense/austrian-attack",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pirc Austrian Attack: moves, plans and trainer — ChessMettle",
+      "description": "White supports e5 with f4 and claims more central and kingside space.",
+      "h1": "Pirc Austrian Attack"
+    },
+    "openings/pirc-defense/classical/index.html": {
+      "canonical": "https://chessmettle.com/openings/pirc-defense/classical",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pirc Classical: moves, plans and trainer — ChessMettle",
+      "description": "White develops Nf3 while Black fianchettos and waits to challenge the center.",
+      "h1": "Pirc Classical"
+    },
+    "openings/nimzo-indian/rubinstein/index.html": {
+      "canonical": "https://chessmettle.com/openings/nimzo-indian/rubinstein",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Nimzo-Indian Rubinstein: moves, plans and trainer — ChessMettle",
+      "description": "White builds with e3 and Bd3, accepting that Black may exchange on c3.",
+      "h1": "Nimzo-Indian Rubinstein"
+    },
+    "openings/nimzo-indian/classical/index.html": {
+      "canonical": "https://chessmettle.com/openings/nimzo-indian/classical",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Nimzo-Indian Classical: moves, plans and trainer — ChessMettle",
+      "description": "White uses Qc2 to support e4 and avoid immediate structural damage on c3.",
+      "h1": "Nimzo-Indian Classical"
+    },
+    "openings/caro-kann/advance/index.html": {
+      "canonical": "https://chessmettle.com/openings/caro-kann/advance",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Caro-Kann Advance: moves, plans and trainer — ChessMettle",
+      "description": "White gains space with e5; Black challenges the center while keeping a healthy structure.",
+      "h1": "Caro-Kann Advance"
+    },
+    "openings/caro-kann/classical/index.html": {
+      "canonical": "https://chessmettle.com/openings/caro-kann/classical",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Caro-Kann Classical: moves, plans and trainer — ChessMettle",
+      "description": "Black develops the light bishop before ...e6 after exchanging the e4 pawn.",
+      "h1": "Caro-Kann Classical"
+    },
+    "openings/ruy-lopez/exchange/index.html": {
+      "canonical": "https://chessmettle.com/openings/ruy-lopez/exchange",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Ruy Lopez Exchange: moves, plans and trainer — ChessMettle",
+      "description": "White exchanges bishop for knight on c6 and accepts the bishop pair trade to damage Black’s pawn structure.",
+      "h1": "Ruy Lopez Exchange"
+    },
+    "openings/ruy-lopez/berlin/index.html": {
+      "canonical": "https://chessmettle.com/openings/ruy-lopez/berlin",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Ruy Lopez Berlin: moves, plans and trainer — ChessMettle",
+      "description": "Black develops ...Nf6 immediately and challenges White’s e4 pawn before committing the d-pawn.",
+      "h1": "Ruy Lopez Berlin"
+    },
+    "pawn-structures/symmetrical-isolated-pawns/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/symmetrical-isolated-pawns",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Symmetrical isolated pawns: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A balanced-looking structure in which matching isolated pawns can still create different piece activity and favorable transformation opportunities.",
+      "h1": "Symmetrical isolated pawns"
+    },
+    "pawn-structures/hedgehog-structure/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/hedgehog-structure",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Hedgehog structure: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A compact setup with pawns commonly on a6, b6, d6 and e6 that concedes space but preserves flexible breaks and counterplay.",
+      "h1": "Hedgehog structure"
+    },
+    "pawn-structures/scheveningen-structure/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/scheveningen-structure",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Scheveningen structure: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A flexible Sicilian center with Black pawns on d6 and e6, balancing central control against White's space and attacking chances.",
+      "h1": "Scheveningen structure"
+    },
+    "pawn-structures/french-chain/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/french-chain",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "French pawn chain: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A closed central chain in which each side usually attacks the base of the opponent's pawn chain rather than its strongest point.",
+      "h1": "French pawn chain"
+    },
+    "pawn-structures/benoni-structure/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/benoni-structure",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Benoni structure: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "An asymmetric center where White owns central space and Black seeks queenside activity and dynamic counterplay.",
+      "h1": "Benoni structure"
+    },
+    "pawn-structures/hanging-pawns/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/hanging-pawns",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Hanging pawns: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "Adjacent pawns, usually on c4 and d4, with no neighboring b- or e-pawns. They control space and can advance, but may become targets if immobilized.",
+      "h1": "Hanging pawns"
+    },
+    "pawn-structures/isolated-queen-pawn/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/isolated-queen-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Isolated queen pawn: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A central d-pawn without friendly c- or e-pawns. It can provide space and activity, but it also becomes a fixed target when pieces are exchanged.",
+      "h1": "Isolated queen pawn"
+    },
+    "pawn-structures/stonewall-structure/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/stonewall-structure",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Stonewall structure: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A locked dark-square chain that grants space and attacking chances while leaving predictable light-square weaknesses.",
+      "h1": "Stonewall structure"
+    },
+    "pawn-structures/carlsbad-structure/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/carlsbad-structure",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Carlsbad pawn structure: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A classic queenside structure in which one side often uses a minority attack while the other seeks central or kingside play.",
+      "h1": "Carlsbad pawn structure"
+    },
+    "pawn-structures/kings-indian-locked-center/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/kings-indian-locked-center",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "King's Indian locked center: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A closed center where White usually gains queenside space while Black seeks kingside counterplay and a timed pawn storm.",
+      "h1": "King's Indian locked center"
+    },
+    "pawn-structures/pawn-majority-endgame/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/pawn-majority-endgame",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Queenside and kingside pawn majorities: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "Endgame structures in which each side owns a pawn majority on one wing and the race between creating passed pawns drives the plan.",
+      "h1": "Queenside and kingside pawn majorities"
+    },
+    "pawn-structures/maroczy-bind/index.html": {
+      "canonical": "https://chessmettle.com/pawn-structures/maroczy-bind",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Maroczy Bind: plans, pawn breaks and piece placement — ChessMettle",
+      "description": "A space-gaining structure with pawns commonly on c4 and e4 that restrains ...d5 and limits central counterplay.",
+      "h1": "Maroczy Bind"
+    },
+    "fr/finales/index.html": {
+      "canonical": "https://chessmettle.com/fr/finales",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Finales d’échecs — ChessMettle",
+      "description": "Travaillez la conversion, la défense, le calcul et la technique de finale.",
+      "h1": "Finales d’échecs"
+    },
+    "fr/entrainement/index.html": {
+      "canonical": "https://chessmettle.com/fr/entrainement",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Entraînement aux échecs — ChessMettle",
+      "description": "Construisez une boucle d’entraînement à partir de vos propres preuves, priorités et résultats en partie.",
+      "h1": "Entraînement aux échecs"
+    },
+    "fr/ouvertures/index.html": {
+      "canonical": "https://chessmettle.com/fr/ouvertures",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Ouvertures d’échecs — ChessMettle",
+      "description": "Étudiez les idées, structures et décisions d’ouverture plutôt que de mémoriser des listes de coups.",
+      "h1": "Ouvertures d’échecs"
+    },
+    "fr/ouvertures/defense-sicilienne/index.html": {
+      "canonical": "https://chessmettle.com/fr/ouvertures/defense-sicilienne",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Défense sicilienne : idées, structures et entraînement — ChessMettle",
+      "description": "Étudiez la Défense sicilienne par les plans, structures de pions, thèmes tactiques et exercices pratiques.",
+      "h1": "Défense sicilienne"
+    },
+    "fr/glossaire/pion-dame-isole/index.html": {
+      "canonical": "https://chessmettle.com/fr/glossaire/pion-dame-isole",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pion dame isolé : plans et entraînement — ChessMettle",
+      "description": "Comprenez le pion dame isolé, ses atouts dynamiques, ses faiblesses à long terme et les plans pratiques.",
+      "h1": "Pion dame isolé"
+    },
+    "fr/fonctionnalites/human-calculation-profiler/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/human-calculation-profiler",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Profil de calcul humain — ChessMettle",
+      "description": "Mesurez comment vous générez les coups candidats, explorez les variantes et arrêtez le calcul sous contrainte.",
+      "h1": "Profil de calcul humain"
+    },
+    "fr/fonctionnalites/chess-mri/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/chess-mri",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess MRI — ChessMettle",
+      "description": "Diagnostiquez les forces, faiblesses et habitudes récurrentes à partir de vos parties.",
+      "h1": "Chess MRI"
+    },
+    "fr/fonctionnalites/practical-chess-lab/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/practical-chess-lab",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Laboratoire d’échecs pratiques — ChessMettle",
+      "description": "Travaillez la pression du temps, l’information imparfaite et les compromis réalistes plutôt que la perfection du mode analyse.",
+      "h1": "Laboratoire d’échecs pratiques"
+    },
+    "fr/fonctionnalites/why-not-analysis/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/why-not-analysis",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Analyse « Pourquoi pas ? » — ChessMettle",
+      "description": "Testez les alternatives plausibles et montrez la réfutation concrète au lieu de donner seulement le meilleur coup.",
+      "h1": "Analyse « Pourquoi pas ? »"
+    },
+    "fr/fonctionnalites/personal-curriculum/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/personal-curriculum",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Programme personnel — ChessMettle",
+      "description": "Priorisez l’entraînement selon la gravité des faiblesses, la rétention, le transfert et la valeur attendue.",
+      "h1": "Programme personnel"
+    },
+    "fr/fonctionnalites/chess-digital-twin/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/chess-digital-twin",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Jumeau numérique échiquéen — ChessMettle",
+      "description": "Modélisez vos décisions probables dans des positions inédites et comparez les prédictions aux nouvelles preuves.",
+      "h1": "Jumeau numérique échiquéen"
+    },
+    "fr/fonctionnalites/conversion-defense/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/conversion-defense",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Conversion et défense — ChessMettle",
+      "description": "Entraînez les positions gagnantes, les défenses difficiles et les décisions qui changent les chances de conversion.",
+      "h1": "Conversion et défense"
+    },
+    "fr/fonctionnalites/position-dna/index.html": {
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/position-dna",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Position DNA — ChessMettle",
+      "description": "Regroupez les positions par empreintes structurelles et tactiques pour faire apparaître les problèmes récurrents.",
+      "h1": "Position DNA"
+    },
+    "chess-terms/gambit/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/gambit",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Gambit: chess definition and practical use — ChessMettle",
+      "description": "A gambit deliberately offers material, usually a pawn, in exchange for development, central control, open lines or initiative.",
+      "h1": "Gambit"
+    },
+    "chess-terms/underpromotion/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/underpromotion",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Underpromotion: chess definition and practical use — ChessMettle",
+      "description": "Underpromotion means promoting a pawn to a rook, bishop or knight instead of a queen.",
+      "h1": "Underpromotion"
+    },
+    "chess-terms/fianchetto/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/fianchetto",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Fianchetto: chess definition and practical use — ChessMettle",
+      "description": "A fianchetto develops a bishop to g2 or b2 for White, or g7 or b7 for Black, usually after moving the adjacent knight pawn one square.",
+      "h1": "Fianchetto"
+    },
+    "chess-terms/perpetual-check/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/perpetual-check",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Perpetual check: chess definition and practical use — ChessMettle",
+      "description": "Perpetual check is a practical description for a sequence of repeated checks from which the king cannot escape without allowing repetition.",
+      "h1": "Perpetual check"
+    },
+    "chess-terms/pawn-chain/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/pawn-chain",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Pawn chain: chess definition and practical use — ChessMettle",
+      "description": "A pawn chain is a connected diagonal line of pawns in which each pawn supports the one in front of it.",
+      "h1": "Pawn chain"
+    },
+    "chess-terms/rook-behind-passed-pawn/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/rook-behind-passed-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook behind the passed pawn: chess definition and practical use — ChessMettle",
+      "description": "A classic rook-endgame rule is to place a rook behind a passed pawn, whether the pawn is yours or your opponent’s.",
+      "h1": "Rook behind the passed pawn"
+    },
+    "chess-terms/clearance-sacrifice/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/clearance-sacrifice",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Clearance sacrifice: chess definition and practical use — ChessMettle",
+      "description": "A clearance sacrifice gives material to vacate a square, file, rank or diagonal for another piece.",
+      "h1": "Clearance sacrifice"
+    },
+    "chess-terms/exchange-sacrifice/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/exchange-sacrifice",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Exchange sacrifice: chess definition and practical use — ChessMettle",
+      "description": "An exchange sacrifice gives up a rook for a bishop or knight to obtain positional or tactical compensation.",
+      "h1": "Exchange sacrifice"
+    },
+    "chess-terms/fortress/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/fortress",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Fortress: chess definition and practical use — ChessMettle",
+      "description": "A fortress is a defensive setup that cannot be broken by normal progress despite a material disadvantage.",
+      "h1": "Fortress"
+    },
+    "chess-terms/battery/index.html": {
+      "canonical": "https://chessmettle.com/chess-terms/battery",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Battery: chess definition and practical use — ChessMettle",
+      "description": "A battery places two long-range pieces on the same line so one supports or amplifies the pressure of the other.",
+      "h1": "Battery"
+    },
+    "tactics/overloading/index.html": {
+      "canonical": "https://chessmettle.com/tactics/overloading",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Overloading: pattern, example and training — ChessMettle",
+      "description": "A piece is overloaded when it must defend two important things and cannot maintain both duties after a forcing move.",
+      "h1": "Overloading"
+    },
+    "tactics/attraction/index.html": {
+      "canonical": "https://chessmettle.com/tactics/attraction",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Attraction tactics: pattern, example and training — ChessMettle",
+      "description": "Attraction draws a piece, often the king, onto a square where another tactic becomes possible.",
+      "h1": "Attraction tactics"
+    },
+    "tactics/pins/index.html": {
+      "canonical": "https://chessmettle.com/tactics/pins",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess pins: pattern, example and training — ChessMettle",
+      "description": "A pin restricts a piece because moving it would expose a more valuable piece or the king behind it.",
+      "h1": "Chess pins"
+    },
+    "tactics/stalemate-trick/index.html": {
+      "canonical": "https://chessmettle.com/tactics/stalemate-trick",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Stalemate tricks: pattern, example and training — ChessMettle",
+      "description": "A stalemate trick deliberately removes a losing side's legal moves so that the game ends in a draw instead of a loss.",
+      "h1": "Stalemate tricks"
+    },
+    "tactics/interference/index.html": {
+      "canonical": "https://chessmettle.com/tactics/interference",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Interference tactics: pattern, example and training — ChessMettle",
+      "description": "Interference inserts a piece onto a line between a defender and the object it protects.",
+      "h1": "Interference tactics"
+    },
+    "tactics/trapped-piece/index.html": {
+      "canonical": "https://chessmettle.com/tactics/trapped-piece",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Trapped piece tactics: pattern, example and training — ChessMettle",
+      "description": "A trapped-piece tactic wins material by taking away every safe retreat square from an enemy piece.",
+      "h1": "Trapped piece tactics"
+    },
+    "tactics/clearance/index.html": {
+      "canonical": "https://chessmettle.com/tactics/clearance",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Clearance tactics: pattern, example and training — ChessMettle",
+      "description": "Clearance moves vacate a square, file, rank or diagonal so another piece can use it immediately.",
+      "h1": "Clearance tactics"
+    },
+    "tactics/forks/index.html": {
+      "canonical": "https://chessmettle.com/tactics/forks",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Chess forks: pattern, example and training — ChessMettle",
+      "description": "A fork attacks two or more targets at once. Knights are famous for it, but pawns, queens and even kings can fork pieces.",
+      "h1": "Chess forks"
+    },
+    "tactics/discovered-check/index.html": {
+      "canonical": "https://chessmettle.com/tactics/discovered-check",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Discovered check: pattern, example and training — ChessMettle",
+      "description": "A discovered check happens when one piece moves away and uncovers a line attack on the king from a rook, bishop or queen behind it.",
+      "h1": "Discovered check"
+    },
+    "tactics/perpetual-check/index.html": {
+      "canonical": "https://chessmettle.com/tactics/perpetual-check",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Perpetual check: pattern, example and training — ChessMettle",
+      "description": "Perpetual check is a repeating sequence of checks that prevents the opponent from escaping and commonly secures a draw from a worse position.",
+      "h1": "Perpetual check"
+    },
+    "tactics/windmill/index.html": {
+      "canonical": "https://chessmettle.com/tactics/windmill",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Windmill tactics: pattern, example and training — ChessMettle",
+      "description": "A windmill is a repeated discovered-check mechanism that lets the attacking piece collect material while the enemy king is forced back and forth.",
+      "h1": "Windmill tactics"
+    },
+    "tactics/deflection/index.html": {
+      "canonical": "https://chessmettle.com/tactics/deflection",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Deflection tactics: pattern, example and training — ChessMettle",
+      "description": "Deflection forces a defender away from the square, line or piece it must protect.",
+      "h1": "Deflection tactics"
+    },
+    "tactics/double-attacks/index.html": {
+      "canonical": "https://chessmettle.com/tactics/double-attacks",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Double attacks: pattern, example and training — ChessMettle",
+      "description": "A double attack creates two threats with one move. A fork is one form, but discovered attacks and simultaneous mating threats also qualify.",
+      "h1": "Double attacks"
+    },
+    "tactics/mating-nets/index.html": {
+      "canonical": "https://chessmettle.com/tactics/mating-nets",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Mating nets: pattern, example and training — ChessMettle",
+      "description": "A mating net is a coordinated set of threats that steadily removes the king’s safe squares even if mate is not immediate.",
+      "h1": "Mating nets"
+    },
+    "tactics/x-ray-attacks/index.html": {
+      "canonical": "https://chessmettle.com/tactics/x-ray-attacks",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "X-ray attacks: pattern, example and training — ChessMettle",
+      "description": "An x-ray attack is pressure through an intervening piece toward a target farther along the same line.",
+      "h1": "X-ray attacks"
+    },
+    "tactics/exchange-sacrifice/index.html": {
+      "canonical": "https://chessmettle.com/tactics/exchange-sacrifice",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Exchange sacrifice: pattern, example and training — ChessMettle",
+      "description": "An exchange sacrifice gives a rook for a bishop or knight when activity, king safety, structure or a concrete tactic provides sufficient compensation.",
+      "h1": "Exchange sacrifice"
+    },
+    "tactics/back-rank-mates/index.html": {
+      "canonical": "https://chessmettle.com/tactics/back-rank-mates",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Back-rank mates: pattern, example and training — ChessMettle",
+      "description": "A back-rank mate occurs when a rook or queen gives mate along the last rank while the king is boxed in by its own pawns.",
+      "h1": "Back-rank mates"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "phase": 47,
+  "revision": "phase47-multilingual-seo-2026-10-03",
+  "base": {
+    "name": "chessanvil-phase33-extreme-validation-ready(1).zip",
+    "sha256": "a17abecf107b89b8c12dd74bed5439843b1d177cea111e7a1b7306dd1f96f6e8",
+    "note": "Latest complete source bytes accessible in this execution; Phase45 reports/checksum existed but the Phase45 ZIP bytes did not."
+  },
+  "phase45_documented_checksum": "ecb972b7cf47590f24dc779b539fa9e1e5d7e74d8245cd07249bec20bc8ac44c",
+  "added_files": [
+    "PHASE47_BUILT_AUDIT.json",
+    "PHASE47_MULTILINGUAL_SEO_HANDOFF.md",
+    "PHASE47_PROTECTED_HASHES.sha256",
+    "PHASE47_SOURCE_AUDIT.json",
+    "PHASE47_SOURCE_MANIFEST.json",
+    "PHASE47_SOURCE_VERIFICATION.md",
+    "PHASE47_STATUS.json",
+    "PHASE47_VALIDATE_USERLAND.sh",
+    "src/frontend/public/phase47-route-manifest.json",
+    "src/frontend/public/sitemaps/sitemap-en.xml",
+    "src/frontend/public/sitemaps/sitemap-fr.xml",
+    "src/frontend/public/sitemaps/sitemap-ru.xml",
+    "src/frontend/public/sitemaps/sitemap-zh-hans.xml",
+    "src/frontend/scripts/phase47-prerender-locales.mjs",
+    "src/frontend/scripts/phase47-seo-audit.mjs",
+    "src/frontend/src/components/i18n/LanguageSuggestionBanner.tsx",
+    "src/frontend/src/components/i18n/LanguageSwitcher.tsx",
+    "src/frontend/src/data/i18n/phase47-pages.json",
+    "src/frontend/src/data/i18n/phase47-terms.json",
+    "src/frontend/src/i18n/locales.ts",
+    "src/frontend/src/i18n/page-registry.ts",
+    "src/frontend/src/i18n/terminology.ts",
+    "src/frontend/src/pages/LocalizedSeoPage.tsx"
+  ],
+  "modified_files": [
+    "src/frontend/package.json",
+    "src/frontend/public/sitemap.xml",
+    "src/frontend/scripts/final-release-audit.mjs",
+    "src/frontend/scripts/phase28-32-seo-audit.mjs",
+    "src/frontend/src/components/layout/AppShell.tsx",
+    "src/frontend/src/components/layout/MobileNav.tsx",
+    "src/frontend/src/components/layout/SiteFooter.tsx",
+    "src/frontend/src/components/layout/SiteHeader.tsx",
+    "src/frontend/src/hooks/use-seo.ts",
+    "src/frontend/src/lib/seo.ts",
+    "src/frontend/src/lib/structured-data.ts",
+    "src/frontend/src/routes/route-tree.tsx"
+  ],
+  "removed_files": [],
+  "counts": {
+    "added": 23,
+    "modified": 12,
+    "removed": 0,
+    "semantic_page_ids": 24,
+    "localized_routes": 96,
+    "locales": 4,
+    "aggregate_sitemap_urls": 336
+  },
+  "critical_artifact_hashes": {
+    "src/frontend/src/data/i18n/phase47-pages.json": "a9ef4e824ef8fae3fb5c318139f070e8af5c6c1c14f11230b015a092c83b0abf",
+    "src/frontend/src/data/i18n/phase47-terms.json": "fa06f005381483d7c77be3fe42640d981f884a162c804088cf859785e730a02e",
+    "src/frontend/src/i18n/page-registry.ts": "33aca1c1f16be35e8042b97b5d6ef8cdad05e4d9b5930a2112a5fcdc5c30013f",
+    "src/frontend/scripts/phase47-prerender-locales.mjs": "91956d2fd8226bba0ffd65cdb9c64f68efd8f2458214287877864b0dc231941c",
+    "src/frontend/scripts/phase47-seo-audit.mjs": "5f2a4252196caa613bf773929bff728f8348206996944c3cfeaa94fd3a38cefb",
+    "PHASE47_VALIDATE_USERLAND.sh": "ae4ec450fe4026f4cdf7891a2eb543a1078e84a6eb6a6fe35f005eeb1671f881"
+  }
+}

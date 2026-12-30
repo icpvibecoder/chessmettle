@@ -1,0 +1,31 @@
+CHESSANVIL PHASE 6 — 100M CORPUS + ENGINE PRODUCTION QUALIFICATION
+
+SOURCE IMPLEMENTATION: PASS
+PRODUCTION CORPUS CERTIFICATION: REVIEW
+
+PASS
+- Phase 6 production-qualification source audit: 14 checks
+- Honest corpus tier ladder: NONE / 10M / 25M / 50M / 100M_PLUS
+- Source artifact publishes NONE and does not claim a live production corpus or 100M release
+- Phase 48H source architecture: PASS
+- Phase 48H runtime failure-isolation suite: PASS
+- Repository cache, version invalidation, outage containment, migration failover and ICP-sharded adapter preserved
+- Stockfish 19 Lite asset integrity: PASS
+- Heavy corpus ingestion/deep qualification remains outside normal frontend build
+- Data Sources page distinguishes planned capacity from verified deployed state
+- TypeScript syntax/transpile scan: 310 implementation TS/TSX files, 0 syntax errors
+- Bulk corpus bytes remain excluded from application source
+
+REVIEW
+- No real CHESSANVIL_CORPUS_ROOT / EVIDENCE_ROOT / PUZZLE_ROOT / EVALUATION_ROOT supplied here
+- No exact 10M/25M/50M/100M production release is certified by this package alone
+- Full Stockfish 19 single/multithread assets absent in this source environment
+- Deep/Maximum live browser UCI, cross-origin isolation and device benchmarks unproven
+- Lc0, Maia and Syzygy operational qualification remains unproven
+- Operating cost evidence remains unmeasured unless explicit storage/transfer/query/operations cost inputs are supplied
+- pnpm/Biome/Vitest/Vite dependency-backed gates unavailable here
+- Caffeine CLI unavailable here
+
+LOCAL VALIDATOR: 4 PASS / 4 REVIEW / 0 BLOCK
+
+A 100M claim becomes eligible only when a real active release proves >=100,000,000 exact accessible games, all active files pass deep checksum/provenance validation, matching Phase48F evidence and Phase48E puzzle/evaluation corpora validate, representative indexed queries pass, and the Phase 6 source audit accepts the generated qualification manifest.

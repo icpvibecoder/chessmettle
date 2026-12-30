@@ -1,0 +1,23 @@
+{
+  "schema": "chessmettle.bundle-performance.v2",
+  "generatedAt": "2026-11-19T12:56:06.450Z",
+  "sourceIdentity": "b27ff2cf3dfbbe4d726d1c7fe2f7a994d84e4249bf5626fec09fec9333919411",
+  "appJavaScriptBytes": 375929,
+  "appJavaScriptGzipBytes": 122452,
+  "largestJavaScript": {
+    "file": "assets/index-CSBgkmsu.js",
+    "bytes": 373575,
+    "gzipBytes": 121509
+  },
+  "cssBytes": 15,
+  "cssGzipBytes": 35,
+  "sourceMapCount": 0,
+  "thresholds": {
+    "appJavaScriptBytes": 3500000,
+    "largestJavaScriptBytes": 1250000,
+    "largestJavaScriptGzipBytes": 400000,
+    "cssBytes": 500000
+  },
+  "deviceEvidenceRequiredForLaunch": true,
+  "note": "Bundle budgets are build hygiene, not Core Web Vitals certification. R5 launch qualification separately requires real-device LCP, INP, CLS, first useful task and engine-start evidence."
+}

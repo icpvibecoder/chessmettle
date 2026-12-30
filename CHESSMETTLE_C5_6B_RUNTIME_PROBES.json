@@ -1,0 +1,69 @@
+{
+  "schema": "chessmettle.c5.6b.evidence-assessment-probes.v1",
+  "generatedAt": "2026-10-31T22:24:27.402Z",
+  "pass": true,
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "R05 reveal survives bounded detail-log truncation",
+      "pass": true,
+      "detail": "{\"attemptCount\":0,\"revealed\":true,\"assisted\":true}"
+    },
+    {
+      "name": "R05 version/solution identity change cannot restore novelty",
+      "pass": true,
+      "detail": "{\"attemptCount\":0,\"revealed\":true,\"assisted\":true}"
+    },
+    {
+      "name": "R05 import of 500 events cannot hide existing reveal",
+      "pass": true,
+      "detail": "{\"attemptCount\":0,\"revealed\":true,\"assisted\":true}"
+    },
+    {
+      "name": "R06 g1c1 accepted by objective force-mate predicate",
+      "pass": true,
+      "detail": "nodes=21"
+    },
+    {
+      "name": "R06 g1d1 accepted by objective force-mate predicate",
+      "pass": true,
+      "detail": "nodes=21"
+    },
+    {
+      "name": "R06 g1e1 accepted by objective force-mate predicate",
+      "pass": true,
+      "detail": "nodes=21"
+    },
+    {
+      "name": "R07 same-color bishop promotion budget is rejected",
+      "pass": true,
+      "detail": "White has 1 extra promoted piece(s) but only 0 pawn(s) are missing to account for them."
+    },
+    {
+      "name": "R07 shared real-game evidence gate rejects composed PGN",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R08 rejects moves after termination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R08 rejects multiple/conflicting results",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R08 rejects invalid Result tag",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R09 already-forced mate is not attributed to the only/best move",
+      "pass": true,
+      "detail": "Kg1 did not create the forced mate: the moving side was already in a forced mating sequence before the move."
+    }
+  ]
+}

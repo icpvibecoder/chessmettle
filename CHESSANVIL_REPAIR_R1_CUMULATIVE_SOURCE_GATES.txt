@@ -1,0 +1,2007 @@
+===== repair-r1-source =====
+PASS  terminal mate evaluation is non-neutral
+PASS  repetition uses effective legal en-passant
+PASS  initial dead/50-move positions adjudicate draw
+PASS  draw threshold precedes ordinary check status
+PASS  game review supports player-side scope
+PASS  analysis personal summary is selected-side only
+PASS  import review filters selected player
+PASS  ledger recomputes player-only summary
+PASS  coaching evidence stores are versioned past contaminated v1
+PASS  opening recognition rejects ambiguous families
+PASS  unsound seed removed: center-fork-01
+PASS  unsound seed removed: pin-the-knight-01
+PASS  unsound seed removed: rook-file-01
+PASS  queen-vs-king teaching FEN corrected
+PASS  fork illustration corrected
+PASS  empty skill scores are null
+PASS  empty mastery is null
+PASS  player intelligence UI suppresses unmeasured numbers
+PASS  Chess MRI excludes zero-evidence capability scores
+PASS  Meta-Coach excludes zero-evidence capability scores
+PASS  unified player representation excludes zero-evidence estimates
+PASS  PlayerOS does not surface zero-evidence dimensions
+PASS  closed-loop UI suppresses zero-evidence capability and calculation numbers
+PASS  behavioral regression suite exists
+PASS  regression covers terminal mate/stalemate
+PASS  regression covers effective en-passant repetition
+PASS  regression covers 50-move check threshold
+PASS  regression covers selected-player evidence isolation
+PASS  regression covers opening ambiguity
+PASS  Phase 5 corpus/product audit retained
+PASS  real .old backend baseline retained
+PASS  .old backend baseline hash unchanged — 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+
+Repair R1 chess-truth audit: 32/32 PASS
+PASS repair-r1-source
+===== repair-r1-behavior =====
+{
+  "schema": "chessanvil.repair-r1.behavioral-validation.v1",
+  "generatedAt": "2026-10-05T22:20:55.353Z",
+  "methodology": "Pure-source runtime smoke using the available TypeScript compiler; no browser or external engine download required. Official locked dependency gates remain separate.",
+  "checks": [
+    {
+      "name": "terminal checkmate keeps decisive utility",
+      "pass": true,
+      "detail": {
+        "scoreCp": -100000,
+        "mateIn": -1,
+        "depth": 0,
+        "bestMove": null,
+        "pv": []
+      }
+    },
+    {
+      "name": "terminal stalemate remains neutral",
+      "pass": true,
+      "detail": {
+        "scoreCp": 0,
+        "mateIn": null,
+        "depth": 0,
+        "bestMove": null,
+        "pv": []
+      }
+    },
+    {
+      "name": "Fool's Mate Qh4# is not a blunder or missed mate",
+      "pass": true,
+      "detail": {
+        "san": "Qh4#",
+        "mateLoss": 0,
+        "mateQuality": "best",
+        "pattern": "calculation",
+        "afterMate": {
+          "scoreCp": -100000,
+          "mateIn": -1,
+          "depth": 0,
+          "bestMove": null,
+          "pv": []
+        }
+      }
+    },
+    {
+      "name": "uncapturable en-passant no longer blocks threefold",
+      "pass": true,
+      "detail": {
+        "status": "draw",
+        "result": "draw"
+      }
+    },
+    {
+      "name": "pinned en-passant target is excluded from repetition identity",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "legally capturable en-passant target remains in repetition identity",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "50-move threshold draw survives non-mating check",
+      "pass": true,
+      "detail": {
+        "status": "draw",
+        "result": "draw"
+      }
+    },
+    {
+      "name": "loaded insufficient-material position is immediately drawn",
+      "pass": true,
+      "detail": {
+        "status": "draw",
+        "result": "draw"
+      }
+    },
+    {
+      "name": "1.e4 remains ambiguous",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "1.e4 e5 remains ambiguous",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "Ruy Lopez is identified once distinguishable",
+      "pass": true,
+      "detail": {
+        "observed": "ruy-lopez"
+      }
+    },
+    {
+      "name": "selected-player review excludes opponent blunder",
+      "pass": true,
+      "detail": {
+        "wholeBlunders": 1,
+        "whiteBlunders": 0,
+        "ledgerBlunders": 0,
+        "critical": 0
+      }
+    },
+    {
+      "name": "mistake library active key is v2",
+      "pass": true,
+      "detail": {
+        "key": "chessanvil.mistakes.v2"
+      }
+    },
+    {
+      "name": "review ledger active key is v2",
+      "pass": true,
+      "detail": {
+        "key": "chessanvil.review-ledger.v2"
+      }
+    },
+    {
+      "name": "empty profile has no measured mastery or skill scores",
+      "pass": true,
+      "detail": {
+        "mastery": null,
+        "scores": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "priorities": 0
+      }
+    },
+    {
+      "name": "audited unsound seed exercises are out of rotation",
+      "pass": true,
+      "detail": {
+        "activePuzzleIds": [
+          "develop-with-tempo-01",
+          "castle-safety-01",
+          "central-break-01"
+        ]
+      }
+    },
+    {
+      "name": "queen-vs-king diagram does not start with side-not-to-move in check",
+      "pass": true,
+      "detail": {
+        "fen": "8/8/8/4k3/8/8/Q3K3/8 w - - 0 1"
+      }
+    },
+    {
+      "name": "forks diagram does not start with side-not-to-move in check",
+      "pass": true,
+      "detail": {
+        "fen": "1k6/2r5/5q2/3N4/8/8/8/4K3 w - - 0 1"
+      }
+    },
+    {
+      "name": "active teaching datasets have legal starts and solution moves",
+      "pass": true,
+      "detail": {
+        "invalid": []
+      }
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "pass": true
+}
+PASS repair-r1-behavior
+===== phase1-mobile =====
+PASS  shared responsive disclosure exists
+PASS  thumb-reachable mobile task bar exists
+PASS  compact language menu exists
+PASS  PageLayout enables site-wide mobile density
+PASS  AppShell mounts mobile task bar
+PASS  SiteHeader exposes compact locale control
+PASS  Footer uses mobile progressive disclosure
+PASS  Breadcrumbs protect narrow viewports
+PASS  global mobile compression rules exist
+PASS  analysis input becomes progressive disclosure
+PASS  analysis advanced engine is lazy on mobile
+PASS  analysis move evidence is compactable
+PASS  training keeps advanced intelligence behind disclosure
+PASS  intelligence center progressively discloses lower systems
+PASS  localized pages retain content with mobile compression
+PASS  HomePage.tsx uses mobile card rail
+PASS  LearnPage.tsx uses mobile card rail
+PASS  ToolsPage.tsx uses mobile card rail
+PASS  GamesPage.tsx uses mobile card rail
+PASS  OpeningsPage.tsx uses mobile card rail
+PASS  TacticsPage.tsx uses mobile card rail
+PASS  EndgamesPage.tsx uses mobile card rail
+PASS  ResourcesPage.tsx uses mobile card rail
+PASS  ResearchPage.tsx uses mobile card rail
+PASS  PawnStructuresPage.tsx uses mobile card rail
+PASS  ChessTermsPage.tsx uses mobile card rail
+PASS  shared PageLayout remains broad site primitive — 38/38 page modules use PageLayout; remaining special routes inherit AppShell mobile chrome
+PASS  fake chessanvil.local origin remains removed
+PASS  superseded extra migration remains removed
+PASS  folded migration remains present
+PASS  real .old stable baseline preserved — 1899 bytes · 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved analysis-controller.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 1 site-wide mobile UX audit: 38/38 PASS
+PASS phase1-mobile
+===== phase2-intelligence =====
+PASS  intelligence system registry exists
+PASS  registry exposes broad existing capability set — 27 directory systems
+PASS  registry includes flagship diagnosis systems
+PASS  registry includes coaching and curriculum systems
+PASS  registry includes training systems
+PASS  registry includes preparation and evidence systems
+PASS  counterfactual Why Not is discoverable
+PASS  dedicated intelligence directory component exists
+PASS  global feature search exists
+PASS  global header mounts feature search
+PASS  desktop header exposes intelligence
+PASS  mobile menu exposes intelligence
+PASS  thumb navigation still exposes Intelligence
+PASS  shared product locale includes Intelligence
+PASS  Intelligence Center renders searchable directory
+PASS  progress overview distinguishes evidence from activity
+PASS  home links directly to Intelligence Center
+PASS  tools separates utilities from intelligence
+PASS  analysis header links to intelligence
+PASS  training header links to intelligence
+PASS  responsive disclosure understands deep-link hashes
+PASS  Intelligence Center sections have stable anchors
+PASS  advanced training systems have stable deep links — 14 anchor targets
+PASS  lazy advanced workspace scrolls after deep-link mount
+PASS  desktop advanced workspace is no longer state-gated
+PASS  training auto-opens deep-linked advanced systems
+PASS  analysis specialist panels have deep-link anchors
+PASS  Deep Analysis can open requested specialist tab
+PASS  Phase 1 mobile audit remains present
+PASS  fake chessanvil.local origin remains removed
+PASS  superseded extra backend migration remains removed
+PASS  folded product metrics migration remains present
+PASS  real .old stable baseline preserved — 1899 bytes · 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 2 intelligence discovery audit: 39/39 PASS
+PASS phase2-intelligence
+===== phase3-polish =====
+PASS  analysis starts without pretending sample PGN is user data
+PASS  explicit demo analysis exists
+PASS  demo activation is instrumented
+PASS  analysis loading/error states are explicit
+PASS  analysis empty input states are explicit
+PASS  starter completion persists locally
+PASS  starter activation is instrumented
+PASS  play engine startup/fallback states are explicit
+PASS  compact language menu is persistent on all routes
+PASS  full language switcher is persistent on all routes
+PASS  header always exposes language access
+PASS  mobile drawer always exposes language access
+PASS  localized analysis copy en:demoEyebrow
+PASS  localized analysis copy en:demoTitle
+PASS  localized analysis copy en:demoBody
+PASS  localized analysis copy en:demoButton
+PASS  localized analysis copy en:engineStarting
+PASS  localized analysis copy en:analysisErrorTitle
+PASS  localized analysis copy en:retryDemo
+PASS  localized analysis copy en:clearInput
+PASS  localized analysis copy en:emptyInput
+PASS  localized analysis copy en:emptyFen
+PASS  localized analysis copy en:intelligence
+PASS  localized play copy en:engineStartingBody
+PASS  localized play copy en:engineFallbackBody
+PASS  localized play copy en:intelligence
+PASS  localized training intelligence copy en
+PASS  localized analysis copy fr:demoEyebrow
+PASS  localized analysis copy fr:demoTitle
+PASS  localized analysis copy fr:demoBody
+PASS  localized analysis copy fr:demoButton
+PASS  localized analysis copy fr:engineStarting
+PASS  localized analysis copy fr:analysisErrorTitle
+PASS  localized analysis copy fr:retryDemo
+PASS  localized analysis copy fr:clearInput
+PASS  localized analysis copy fr:emptyInput
+PASS  localized analysis copy fr:emptyFen
+PASS  localized analysis copy fr:intelligence
+PASS  localized play copy fr:engineStartingBody
+PASS  localized play copy fr:engineFallbackBody
+PASS  localized play copy fr:intelligence
+PASS  localized training intelligence copy fr
+PASS  localized analysis copy ru:demoEyebrow
+PASS  localized analysis copy ru:demoTitle
+PASS  localized analysis copy ru:demoBody
+PASS  localized analysis copy ru:demoButton
+PASS  localized analysis copy ru:engineStarting
+PASS  localized analysis copy ru:analysisErrorTitle
+PASS  localized analysis copy ru:retryDemo
+PASS  localized analysis copy ru:clearInput
+PASS  localized analysis copy ru:emptyInput
+PASS  localized analysis copy ru:emptyFen
+PASS  localized analysis copy ru:intelligence
+PASS  localized play copy ru:engineStartingBody
+PASS  localized play copy ru:engineFallbackBody
+PASS  localized play copy ru:intelligence
+PASS  localized training intelligence copy ru
+PASS  localized analysis copy zh-hans:demoEyebrow
+PASS  localized analysis copy zh-hans:demoTitle
+PASS  localized analysis copy zh-hans:demoBody
+PASS  localized analysis copy zh-hans:demoButton
+PASS  localized analysis copy zh-hans:engineStarting
+PASS  localized analysis copy zh-hans:analysisErrorTitle
+PASS  localized analysis copy zh-hans:retryDemo
+PASS  localized analysis copy zh-hans:clearInput
+PASS  localized analysis copy zh-hans:emptyInput
+PASS  localized analysis copy zh-hans:emptyFen
+PASS  localized analysis copy zh-hans:intelligence
+PASS  localized play copy zh-hans:engineStartingBody
+PASS  localized play copy zh-hans:engineFallbackBody
+PASS  localized play copy zh-hans:intelligence
+PASS  localized training intelligence copy zh-hans
+PASS  PWA/offline status is mounted globally
+PASS  PWA component exposes install/update/offline states
+PASS  service-worker update handoff targets waiting worker
+PASS  service worker supports safe version activation
+PASS  PWA manifest provides four core task shortcuts
+PASS  PWA shortcuts cover Play/Analyze/Train/Intelligence
+PASS  offline page stays non-indexable
+PASS  private/core workflows stay outside navigation cache
+PASS  coming-soon entitlement does not unlock unshipped future features
+PASS  premium availability has an explicit launch notice
+PASS  account plan card explains current launch access
+PASS  aggregate funnel separates analysis starts
+PASS  aggregate funnel separates training starts
+PASS  aggregate funnel separates play starts
+PASS  aggregate funnel reports completion ratios by task
+PASS  real .old backend baseline preserved
+PASS  superseded extra migration remains removed
+PASS  folded migration remains present
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 3 activation/native polish audit: 96/96 PASS
+PASS phase3-polish
+===== phase4-engine =====
+[PASS] Quick/Deep/Maximum remain separate engine identities — No Lite-as-full relabelling.
+[PASS] Deep explicitly falls back to Quick — Deep remains usable without misrepresenting the provider.
+[PASS] Maximum has full fallback chain — Maximum → Deep → Quick is explicit in provenance.
+[PASS] Requested mode preserved in fallback provenance — UI/analytics can distinguish requested vs actual tier.
+[PASS] Readiness preflight validates local full-asset manifest — Large WASM is not downloaded merely to paint readiness.
+[PASS] Maximum checks browser isolation/threading — Maximum cannot claim readiness on unsupported browsers/devices.
+[PASS] Engine readiness UI is wired into real deep analysis — Status is user-visible in the actual analysis surface.
+[PASS] Full Stockfish vendor script remains pinned — Acquisition is deterministic/pinned.
+[PASS] Static full-engine integrity verifier remains present — Production promotion requires local hash evidence.
+[PASS] Optional Lc0/Maia remain same-origin/checksum gated — No frontend secrets or unqualified checkpoint activation.
+[PASS] Optional models cannot override Stockfish authority — Lc0/Maia remain supplementary.
+[PASS] Phase 4 package scripts are available — UserLAnd can acquire, verify and audit explicitly.
+[PASS] Real .old upgrade baseline preserved — Deployment repair baseline is still present.
+[PASS] Phase 48 production architecture preserved — Engine work did not overwrite corpus architecture.
+[PASS] Phase 1/2/3 handoffs preserved — Cumulative package provenance remains intact.
+
+Phase 4 source audit: 15/15 PASS.
+[RUNTIME-ASSETS REVIEW] Full Stockfish binaries are not bundled in this source environment. Quick is operational; Deep/Maximum use explicit fallback until UserLAnd vendoring + verification completes.
+PASS phase4-engine
+===== phase5-reference =====
+PASS Reference Explorer page exists
+PASS Reference position panel exists
+PASS Runtime corpus repository exists
+PASS HTTP corpus query gateway exists
+PASS Reference route registered
+PASS Analysis exposes reference evidence
+PASS Intelligence directory exposes Reference Explorer
+PASS Runtime requires storage and query endpoints
+PASS Runtime hashes normalized FEN
+PASS 10m production config exists
+PASS 25m production config exists
+PASS 50m production config exists
+PASS 100m production config exists
+PASS No fabricated production corpus claim
+PASS Bulk corpus remains outside app package
+PASS .old stable backend baseline preserved
+PASS Phase labels removed from player UI
+PASS Implementation jargon removed from normal player UI
+PASS Engine status is player-facing
+PASS Directory copy is player-facing
+
+Phase 5 corpus/reference audit: 20 PASS / 0 BLOCK
+PASS phase5-reference
+===== release-integrity =====
+[phase1] PASS stable-baseline: 1899 bytes; protected SHA-256 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+[phase1] PASS migration-config: real .old baseline path retained with check-limit=1
+[phase1] PASS typed-navigation: route/hash navigation uses explicit discriminated entries
+[phase1] PASS breadcrumb-type: localized breadcrumbs use an actual two-element tuple
+[phase1] PASS analyzed-move-fixtures: all three audited AnalyzedMove fixtures carry required UCI evidence
+[phase1] PASS sitemap-tests: nested locale sitemaps and authoritative legacy+localized inventory are tested
+[phase1] PASS sitemap-inventory: 336 unique leaf URLs = 240 legacy + 96 localized
+[phase1] PASS invalid-fen-test: copy expectation matches current localized UI while board-preservation assertion remains
+[phase1] PASS training-title-test: training route assertion accepts current typographic localized title
+[phase1] PASS phase45-history-test: e3/c6 en-passant rule state and reconstructed FEN are asserted
+{
+  "status": "PASS",
+  "phase": 1,
+  "checks": 10,
+  "urlInventory": 336
+}
+PASS release-integrity
+===== native-activation =====
+{
+  "status": "PASS",
+  "phase": 3,
+  "publishedLocales": 4,
+  "passedChecks": 241,
+  "failedChecks": 0,
+  "failures": []
+}
+PASS native-activation
+===== product-metrics =====
+{
+  "status": "PASS",
+  "phase": 4,
+  "checks": 28,
+  "passed": 28,
+  "failures": [],
+  "details": [
+    {
+      "name": "backend-event-enum",
+      "ok": true,
+      "detail": "fixed aggregate metric variants present in backend type contract"
+    },
+    {
+      "name": "backend-state-migration",
+      "ok": true,
+      "detail": "20261004_125500.mo"
+    },
+    {
+      "name": "historical-migrations-preserved",
+      "ok": true,
+      "detail": "00000000_000000.mo, 20260930_071500.mo, 20261004_125500.mo"
+    },
+    {
+      "name": "actor-stable-fields-type-only",
+      "ok": true,
+      "detail": "new durable fields are declared type-only in actor"
+    },
+    {
+      "name": "anonymous-aggregate-write",
+      "ok": true,
+      "detail": "collector does not persist or branch on caller identity"
+    },
+    {
+      "name": "bounded-aggregate-storage",
+      "ok": true,
+      "detail": "rolling retention plus unique-row cap"
+    },
+    {
+      "name": "admin-read-protection",
+      "ok": true,
+      "detail": "aggregate reporting is admin-only"
+    },
+    {
+      "name": "server-day-derived",
+      "ok": true,
+      "detail": "server derives observation day; metric contract contains no path/principal field"
+    },
+    {
+      "name": "candid-bindings",
+      "ok": true,
+      "detail": "frontend bindings include additive metrics API"
+    },
+    {
+      "name": "aggregate-payload-minimal",
+      "ok": true,
+      "detail": "browser aggregate payload exposes only event/locale/entry/cohortDay"
+    },
+    {
+      "name": "query-stripped-local",
+      "ok": true,
+      "detail": "local diagnostic path strips query/hash"
+    },
+    {
+      "name": "semantic-entry-sanitized",
+      "ok": true,
+      "detail": "semantic entries are bounded/sanitized before queueing"
+    },
+    {
+      "name": "offline-queue",
+      "ok": true,
+      "detail": "bounded best-effort queue survives temporary offline state"
+    },
+    {
+      "name": "bridge-mounted",
+      "ok": true,
+      "detail": "site-wide first-party aggregate bridge mounted"
+    },
+    {
+      "name": "session-denominator",
+      "ok": true,
+      "detail": "one aggregate session start per browser session"
+    },
+    {
+      "name": "activation-cohort",
+      "ok": true,
+      "detail": "first usable analysis/training completion establishes local activation cohort"
+    },
+    {
+      "name": "honest-retention-windows",
+      "ok": true,
+      "detail": "D7/D30 labels match explicit observation windows"
+    },
+    {
+      "name": "sign-in-attempts-separated",
+      "ok": true,
+      "detail": "navigation records attempts, not premature successes"
+    },
+    {
+      "name": "sign-in-success-confirmed",
+      "ok": true,
+      "detail": "success only follows authenticated state after an attempt"
+    },
+    {
+      "name": "valid-import-only",
+      "ok": true,
+      "detail": "paste and remote imports count only when valid games exist"
+    },
+    {
+      "name": "analysis-start-result-separated",
+      "ok": true,
+      "detail": "analysis start and usable completion are separate"
+    },
+    {
+      "name": "mistake-save-explicit",
+      "ok": true,
+      "detail": "mistake save counts only after stored positions exist"
+    },
+    {
+      "name": "trainer-lifecycle-hooks",
+      "ok": true,
+      "detail": "trainer exposes reveal/abandon lifecycle without chess payload"
+    },
+    {
+      "name": "training-outcomes-separated",
+      "ok": true,
+      "detail": "failed/revealed/abandoned/completed drill outcomes are distinct"
+    },
+    {
+      "name": "localized-landing-attribution",
+      "ok": true,
+      "detail": "localized SEO landings carry safe semantic page ID and locale"
+    },
+    {
+      "name": "admin-dashboard",
+      "ok": true,
+      "detail": "noindex account surface exposes admin-only aggregate funnel"
+    },
+    {
+      "name": "privacy-disclosure",
+      "ok": true,
+      "detail": "privacy page describes aggregate scope and windows"
+    },
+    {
+      "name": "no-new-public-route",
+      "ok": true,
+      "detail": "reporting reuses noindex account surface; no indexable analytics route added"
+    }
+  ]
+}
+PASS product-metrics
+===== monetization =====
+[phase5-audit] PASS: Free/Premium entitlement gate remains authoritative
+[phase5-audit] PASS: provider request is consent/config/path gated
+[phase5-audit] PASS: real AdSense request surface exists
+[phase5-audit] PASS: approved provider origin and explicit CMP gate are present
+[phase5-audit] PASS: source does not fabricate or commit a publisher id
+[phase5-audit] PASS: private/core product path denylist is present
+[phase5-audit] PASS: privacy disclosure explains advertising boundary
+[phase5-audit] PASS: learn articles have an editorial placement
+[phase5-audit] PASS: research notes have an editorial placement
+[phase5-audit] PASS: localized editorial pages have selective placements
+[phase5-audit] PASS: admin funnel exposes aggregate ad eligibility/request counters
+[phase5-audit] PASS: historical Phase 36 placeholder-only guardrail is narrowly superseded by explicit Phase 5 integration
+[phase5-audit] PASS: play/analyze/train remain ad-slot free
+[phase5-audit] PASS: frontend analytics includes ad_slot_eligible
+[phase5-audit] PASS: backend aggregate metric includes ad_slot_eligible
+[phase5-audit] PASS: frontend analytics includes ad_request_started
+[phase5-audit] PASS: backend aggregate metric includes ad_request_started
+[phase5-audit] PASS: frontend analytics includes ad_request_failed
+[phase5-audit] PASS: backend aggregate metric includes ad_request_failed
+[phase5-audit] PASS: folded metrics migration initializes the current aggregate schema within Caffeine check-limit=1
+[phase5-audit] PASS: package exposes Phase 5 source audit
+[phase5-audit] PASS: production build contains config, seller-record and Phase 5 gates
+[phase5-audit] PASS: ad configuration example exists
+[phase5-audit] PASS: ads.txt generator emits the Google seller-record shape from the configured publisher id
+[phase5-audit] PASS — 24/24 monetization checks passed.
+PASS monetization
+===== search-mobile =====
+{
+  "phase": 7,
+  "checks": 143,
+  "passed": 143,
+  "failed": 0,
+  "failures": []
+}
+PASS search-mobile
+===== multilingual-source =====
+[multilingual] PASS 4 published locales / 96 localized URLs / 24 semantic clusters dynamically discovered
+[multilingual] PASS locale metadata, BCP-47, prefixes and directions valid
+[multilingual] PASS published records complete, uniquely localized and approval-gated
+[multilingual] PASS terminology registry covers every published locale
+[multilingual] PASS canonical + reciprocal hreflang graph consistent
+[multilingual] PASS dynamic locale sitemaps + robots consistent
+[multilingual] PASS routing/generation locale-count independent
+[multilingual] PASS — source registry-driven SEO audit
+PASS multilingual-source
+===== phase48h-source =====
+{
+  "status": "PASS",
+  "phase": "48H",
+  "checks": 18,
+  "abstractions": [
+    "CorpusRepository",
+    "CorpusIndex",
+    "CorpusStorageAdapter",
+    "CorpusRuntimeCache",
+    "CorpusManifest"
+  ],
+  "storageBackends": [
+    "HTTP_OBJECT",
+    "ICP_SHARDED",
+    "MIGRATING"
+  ],
+  "failureIsolation": true,
+  "versionAwareCaching": true,
+  "heavyCorpusInNormalBuild": false,
+  "bulkCorpusBundled": false,
+  "largestAllowedSourceFileBytes": 26214400,
+  "scannedApplicationAndToolingBytes": 8099415
+}
+PASS phase48h-source
+===== phase8-final-source =====
+[phase8-final] PASS release-runner: strict Caffeine/build/live/device evidence chain is present
+[phase8-final] PASS stable-baseline: 1899 byte predecessor baseline retained
+[phase8-final] PASS migration-history: October 5 folded metrics migration retained for real upgrade check
+[phase8-final] PASS url-inventory: 336 unique public URLs preserved
+[phase8-final] PASS capability-honesty: corpus tier NONE; 100M claim=false
+[phase8-final] PASS pwa-boundary: private product routes excluded from runtime cache
+[phase8-final] PASS ads-honesty: no fabricated publisher id committed
+[phase8-final] PASS evidence-template: manual/runtime fields default to unproven
+[phase8-final] PASS 8/8
+PASS phase8-final-source
+===== deployment-baseline =====
+[deployment-baseline] PASS — real .old stable baseline present, check-limit=1, backend has no pre-upgrade or await boundary.
+PASS deployment-baseline
+===== security-source =====
+REVIEW security-final-output — source-side security checks previously pass, but the script requires dist/ to finish; rerun after pnpm build in UserLAnd.
+===== lite-engine-assets =====
+Stockfish vendor assets verified.
+PASS lite-engine-assets
+===== phase48d-scale =====
+[phase48b] rules runtime built from existing ChessAnvil code at /mnt/data/chessanvil_r1_build/chessanvil_p5_build/training/phase48b/.runtime/chess
+[phase48b] finalized shard 000001: 2 games
+[phase48b] COMPLETE: processed=5 accepted=2 rejected=3
+[phase48b] output=/tmp/chessanvil-phase48d-test-dtCIHS/seed
+{"ECO":"B20","blackBot":false,"blackRating":1688,"corpusVersion":"phase48b-fixture-v1","date":"2025.01.02","gameHash":"ff0bbc33cd9fa39759754ecc317017d4035fe9f2fb2505987207f0732ec3aa59","license":"cc0-1.0","moves":["e2e4","c7c5","g1f3","d7d6","d2d4","c5d4","f3d4","g8f6","b1c3","a7a6","c1e3","e7e5","d4f3","f8e7","f1c4","e8g8","e1g1","c8e6","c4b3"],"opening":"Sicilian Defense","positionHashes":["05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c","7c53dea8af10e728bbf57edf7ebc8275f0a29735bb0c9c852ee96533064271dc","404b39863de3b89ba1275a7e75077d548d00c5bb56b0c5956ba9de216f8f3022","9c51e3518a95da58094aca42d510d326285f67a6927e844cf2f73eb5c8dbda0f","3c39fd6df26326cca800b154bca5fb7751613ddc52cff61f0ca8a7b8ce6f2670","fcaacf211d5ace0b0367d5e902b6bcea1ace73dc870631b63f4629faf098df24","cbf03f260e5dc9c71ae5e7d17545192c04ace86826c4d67b4bcaec28da689562","956199cfdc6382def2130f43f85f2588efd3b895aa336ec67ace0f1277923a79","354619fc01bdd7ffaf32803b05997ef1a94fe8f64f25252d8b5db481b464e696","b056ddaecc910fff304b5a55cd9d7b6b32faf3baf865ac433abe9d53c5b67294","c0194a71a3c27ab2d003a40a9965f8fef5eb5e0ec716f9c1460e8e55df106b41","4fed1e671e5f486e48ac51525363d2e6ccbfa5416afc3525a29b12315e189829","c9e7ba11d75e66c1c0f609205427ceb942eef7867ce1338c766c9524ffbefee9","06e807483e94bfbab59414899df3ab28e275785dc908bb7630edcfbd42512325","829394ab5f0ed0c696e4dd21cb3b272ffc2939c9acafbd761a5b1fdad51a90c5","fdab31c7b92fd4fdeef5a6123783d448306fc97faa5e11403b028b9f841ff563","bc6e83c9799bd0f29371c3136b36499cb6d9477496765ba15b42f645185ae110","80cd1005d5f9fef7f0769a7ceb6534284a0a04fa3407b354e613e4990c1c40a2","d243967c577640c2ea88a13c1c5c21840a66225ed64b20f47e8d7aa0afa87c3d","2922a850479bb5231a68c75cad9f7098b14c648617bf9fdf52e96e15ad64a7b1"],"result":"1-0","sourceGameId":"fixtureA1","sourceId":"lichess-standard-games","termination":"Normal","timeControl":"600+5","timeControlBucket":"rapid","whiteBot":false,"whiteRating":1712}
+{"ECO":"C50","blackBot":false,"blackRating":1988,"corpusVersion":"phase48b-fixture-v1","date":"2024.06.12","gameHash":"b82110274d4e82d75599c4ab0544440531870f2876b2cfe8239d5f4a92f54892","license":"cc0-1.0","moves":["e2e4","e7e5","g1f3","b8c6","f1c4","f8c5","e1g1","g8f6","d2d3","d7d6","c2c3","e8g8","f1e1","a7a6","c4b3","c5a7","b1d2","f8e8","d2f1"],"opening":"Italian Game","positionHashes":["05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c","7c53dea8af10e728bbf57edf7ebc8275f0a29735bb0c9c852ee96533064271dc","d2345603f23672266091c618744f164774727e6ad5c34885cf5c28490ce6edd6","a8d5998865a9743f0e1b90e78e602a005c5e964363ff0ebb83bf35d33f4c6bd3","3b994defadf48bfb8f463ab02c4587b0e05332a7afeffc79903cea58d27b90b2","3f14009766c2959c45a4f33c2564efa614fc53ac7b1ec77e6908a6919b1fcca2","b7e4f4d1a15b3950507cb0bcd781d7e45a03a64e67bda89575546fec96bebce9","635875fa57a692f2247861421d0c78b8f6597cd583c08991dea4840b80d9a182","a4f113d792e04dacd69fadd0e7c815d2cf4974cdec8000c15cd6b79d16e907f6","e135e1f3c04b88b72b8a59ba17b4b109aae2c67ee51b12b645b672300238f974","03a5ac46a0e1f6853919be40b416bf8dc5e3b0c9d42c6231f6ce48242d2db993","ebb626df16e216c5f5fe30a04cbb91d375adb35db8172addf03c84aacf6997c3","a2d1507573498e5e9573e3d7a45c86f1ee72fa2eeed4edb517776a7023913354","b36403fb877fd7ab3e96fa24dc697fbd431e8e287d4ee61fe5ac2083e5adfbba","ae98ca55ac36767a4f94f5404b182b5f3691472cda35f7f2149a24c03405344d","93bf391834a9e9787bfac9c0794b2b47a92b4b85d59a3cf8c257ab56c193c9ad","2efeb8a161c2344b8101e1a4d64dfbe099af55502121bb0125c608e079b882ed","c5e66ed5e04bbf39c22c90cf5673f1651fbb9ae41a54e0c38a443624581b4e5e","7c0830685f5e2c4aece0f5f6da99fb71691da6abda455758a885be4184635242","deb653314f28054da1982dbc039e55765acd654980b9c61f394f55f95720d064"],"result":"1/2-1/2","sourceGameId":"fixtureB2","sourceId":"lichess-standard-games","termination":"Normal","timeControl":"180+2","timeControlBucket":"blitz","whiteBot":false,"whiteRating":2021}
+[phase48d] BUILT release=v1 total=120 new=120 segments=3 status=TEST_ONLY
+[phase48d] PASS_TEST release=v1 exactGames=120 segments=3 duplicates=0
+[phase48d] PUBLISHED catalog activeRelease=v1 status=PASS_TEST
+[phase48d] BUILT release=v1 total=120 new=120 segments=3 status=TEST_ONLY
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "positionHash": "05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c",
+  "summary": {
+    "games": 120,
+    "whiteWins": 45,
+    "draws": 42,
+    "blackWins": 33
+  },
+  "commonContinuations": [
+    {
+      "move": "e2e4",
+      "games": 120,
+      "whiteWins": 45,
+      "draws": 42,
+      "blackWins": 33
+    }
+  ],
+  "ratingPopularity": [
+    {
+      "bucket": "1600–1899",
+      "games": 53
+    },
+    {
+      "bucket": "2400+",
+      "games": 40
+    },
+    {
+      "bucket": "1200–1599",
+      "games": 15
+    },
+    {
+      "bucket": "1900–2199",
+      "games": 12
+    }
+  ],
+  "timeControlPopularity": [
+    {
+      "bucket": "classical",
+      "games": 84
+    },
+    {
+      "bucket": "blitz",
+      "games": 20
+    },
+    {
+      "bucket": "rapid",
+      "games": 16
+    }
+  ],
+  "yearUsage": [
+    {
+      "year": 2015,
+      "games": 18
+    },
+    {
+      "year": 2016,
+      "games": 14
+    },
+    {
+      "year": 2017,
+      "games": 14
+    },
+    {
+      "year": 2018,
+      "games": 17
+    },
+    {
+      "year": 2019,
+      "games": 8
+    },
+    {
+      "year": 2020,
+      "games": 11
+    },
+    {
+      "year": 2021,
+      "games": 14
+    },
+    {
+      "year": 2022,
+      "games": 12
+    },
+    {
+      "year": 2024,
+      "games": 5
+    },
+    {
+      "year": 2025,
+      "games": 4
+    },
+    {
+      "year": 2026,
+      "games": 3
+    }
+  ],
+  "gamesContainingPosition": {
+    "limit": 15,
+    "results": [
+      {
+        "gameNum": 1,
+        "gameHash": "16ab7df72f7ef9849ce28f5047296eeabd5dff04f0f38ef5b11a8751f992f291",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-0",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 2,
+        "gameHash": "68eca46106405cb24b0817223e0f12856cbb5c73e4bc7e38fd94fc9485c6e5da",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-4",
+        "date": "2019.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 3,
+        "gameHash": "057720c1d83d980f2806f48b3fe05efed32d63035514b0a154258f07e3f81bc1",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-5",
+        "date": "2020.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 4,
+        "gameHash": "1747cd50b511fe24a753379d3d8a4f7ca25cc3b9a2ff97c328f9e23c6c756116",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-8",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 5,
+        "gameHash": "9ff699d03cdee0ffb2ae17833209f2cc8e5f8e1c1dbccefe803132249e4a524b",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-9",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 6,
+        "gameHash": "c4c1b64545e8495d99ba4d878d4f4ac0437ae160f6b457754058861ce66ad74e",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-11",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 7,
+        "gameHash": "667b713ca29db195af3059ddffe8582346ac0de7e609be31bcbd337aa7a58b91",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-14",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 8,
+        "gameHash": "5bde1b3e402a0b95342d954fd18bc7c716ebbd6f2f61984001ccc9338f16559e",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-15",
+        "date": "2022.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 9,
+        "gameHash": "c4707d4604a61baf5b03a1ea47a6c31855c55474174d4da4cb7636160a8d453b",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-16",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 10,
+        "gameHash": "b8312d77d1257cd11e3c972f235376ab86e3e787baf88d57248510d5dc97c595",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-17",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 11,
+        "gameHash": "9bf259dcd9edb1420e0bc6831601de00555d2f6f33a5e46149b7b05a44c98dd9",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-19",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 12,
+        "gameHash": "f3396652027c7d56fed8770eefd61a7ea166d9dec9cf1b00e33f59bdb9f70371",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-22",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 13,
+        "gameHash": "361b39078df70f1852fd7478381133e82f3d358f8ea73f539cdfe40271b2bb27",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-24",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 14,
+        "gameHash": "682a7e31972e4d7267b7ee20c67646e14627bae4c73f944ab58c2f2c42fdbf36",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-25",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 15,
+        "gameHash": "8d89916c1fc58e59c88e3f2701bf1081b25f66298887f169c4b75b609088892c",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-26",
+        "date": "2017.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      }
+    ],
+    "nextCursor": "eyJzZWdtZW50IjowLCJvZmZzZXQiOjE1fQ"
+  },
+  "representativeGames": [
+    {
+      "gameNum": 1,
+      "gameHash": "16ab7df72f7ef9849ce28f5047296eeabd5dff04f0f38ef5b11a8751f992f291",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-0",
+      "date": "2015.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 2,
+      "gameHash": "68eca46106405cb24b0817223e0f12856cbb5c73e4bc7e38fd94fc9485c6e5da",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-4",
+      "date": "2019.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "0-1",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 3,
+      "gameHash": "057720c1d83d980f2806f48b3fe05efed32d63035514b0a154258f07e3f81bc1",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-5",
+      "date": "2020.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 4,
+      "gameHash": "1747cd50b511fe24a753379d3d8a4f7ca25cc3b9a2ff97c328f9e23c6c756116",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-8",
+      "date": "2015.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "D30",
+      "opening": "Queen’s Gambit",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 5,
+      "gameHash": "9ff699d03cdee0ffb2ae17833209f2cc8e5f8e1c1dbccefe803132249e4a524b",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-9",
+      "date": "2016.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 6,
+      "gameHash": "c4c1b64545e8495d99ba4d878d4f4ac0437ae160f6b457754058861ce66ad74e",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-11",
+      "date": "2018.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 7,
+      "gameHash": "667b713ca29db195af3059ddffe8582346ac0de7e609be31bcbd337aa7a58b91",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-14",
+      "date": "2021.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 8,
+      "gameHash": "5bde1b3e402a0b95342d954fd18bc7c716ebbd6f2f61984001ccc9338f16559e",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-15",
+      "date": "2022.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    }
+  ],
+  "segmentCoverage": [
+    {
+      "segmentId": "v1-s0001-479d4912d65d",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0002-8e7fba7782bb",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0003-4c984d7000c7",
+      "games": 40
+    }
+  ],
+  "cache": "MISS"
+}
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "positionHash": "05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c",
+  "summary": {
+    "games": 120,
+    "whiteWins": 45,
+    "draws": 42,
+    "blackWins": 33
+  },
+  "commonContinuations": [
+    {
+      "move": "e2e4",
+      "games": 120,
+      "whiteWins": 45,
+      "draws": 42,
+      "blackWins": 33
+    }
+  ],
+  "ratingPopularity": [
+    {
+      "bucket": "1600–1899",
+      "games": 53
+    },
+    {
+      "bucket": "2400+",
+      "games": 40
+    },
+    {
+      "bucket": "1200–1599",
+      "games": 15
+    },
+    {
+      "bucket": "1900–2199",
+      "games": 12
+    }
+  ],
+  "timeControlPopularity": [
+    {
+      "bucket": "classical",
+      "games": 84
+    },
+    {
+      "bucket": "blitz",
+      "games": 20
+    },
+    {
+      "bucket": "rapid",
+      "games": 16
+    }
+  ],
+  "yearUsage": [
+    {
+      "year": 2015,
+      "games": 18
+    },
+    {
+      "year": 2016,
+      "games": 14
+    },
+    {
+      "year": 2017,
+      "games": 14
+    },
+    {
+      "year": 2018,
+      "games": 17
+    },
+    {
+      "year": 2019,
+      "games": 8
+    },
+    {
+      "year": 2020,
+      "games": 11
+    },
+    {
+      "year": 2021,
+      "games": 14
+    },
+    {
+      "year": 2022,
+      "games": 12
+    },
+    {
+      "year": 2024,
+      "games": 5
+    },
+    {
+      "year": 2025,
+      "games": 4
+    },
+    {
+      "year": 2026,
+      "games": 3
+    }
+  ],
+  "gamesContainingPosition": {
+    "limit": 15,
+    "results": [
+      {
+        "gameNum": 16,
+        "gameHash": "a1fb70aa47f925c5c5aaa1d729a99bf2c6f3521aad6c24bc624d40e13cf3afcb",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-27",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 17,
+        "gameHash": "8c61e00f672a88663505b8ad2a364cee7d8ce3a88ed3e89e5f222a153c7f7bd1",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-30",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 18,
+        "gameHash": "b3de8e6647401ef97463e1cb23f3d55ec86d2f222c9a2870d6a6d61258910ea8",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-32",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 19,
+        "gameHash": "c7daec2789f90e7e17254a6eebc357a0f95a61b14290f813b6db766154494459",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-34",
+        "date": "2017.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 20,
+        "gameHash": "4a219766925a0927aabbc82e1fc64a329e4e1a70652688705d559ae57074e229",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-36",
+        "date": "2019.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 21,
+        "gameHash": "f49fc8c297510e173c8b55752a6488977041c1f5b1b678fbb8f4075ac3126323",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-39",
+        "date": "2022.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 22,
+        "gameHash": "ca0b8289b3f7d5f43a498ca2fd0fdd7a5615c496948aa00269b61bec18b885cd",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-41",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 23,
+        "gameHash": "f4be23e32cec8b67e515bd96d09740ac9f01c833ccac5cf207b8c261115b913e",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-42",
+        "date": "2017.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 24,
+        "gameHash": "d292b19c1045713e386ff2afec1ba3b82b6574518f96ce33a80a153b7b9df6ca",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-43",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 25,
+        "gameHash": "a5b97f0c6780f975f6100fc7567f99598bae62f0deb87bf09a1348e66f4e7ec2",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-44",
+        "date": "2019.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 26,
+        "gameHash": "60e5b405e79318993b79f6e63df7510a2460d3e93fc7a8fff026031e8699a584",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-47",
+        "date": "2022.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 27,
+        "gameHash": "c01da698254344e3feebc30336b583c404f972098acd8eb61e4a569bd96d65ef",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-48",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 28,
+        "gameHash": "8edae50ff581ab4d552ed7b48c9c2b56f921b5eae6d4d85cf513c2cc15aade34",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-51",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 29,
+        "gameHash": "97de4ca98c7cf46fdca3b997ad927c1381d35e6d1667b29f206b1a3fb02c76a3",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-53",
+        "date": "2020.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 30,
+        "gameHash": "04c3fb254cb100987983566de84208f8c99e3956363127fd907c592e3aec8b05",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-54",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      }
+    ],
+    "nextCursor": "eyJzZWdtZW50IjowLCJvZmZzZXQiOjMwfQ"
+  },
+  "representativeGames": [
+    {
+      "gameNum": 16,
+      "gameHash": "a1fb70aa47f925c5c5aaa1d729a99bf2c6f3521aad6c24bc624d40e13cf3afcb",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-27",
+      "date": "2018.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "C50",
+      "opening": "Italian Game",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 17,
+      "gameHash": "8c61e00f672a88663505b8ad2a364cee7d8ce3a88ed3e89e5f222a153c7f7bd1",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-30",
+      "date": "2021.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 18,
+      "gameHash": "b3de8e6647401ef97463e1cb23f3d55ec86d2f222c9a2870d6a6d61258910ea8",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-32",
+      "date": "2015.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "C50",
+      "opening": "Italian Game",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 19,
+      "gameHash": "c7daec2789f90e7e17254a6eebc357a0f95a61b14290f813b6db766154494459",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-34",
+      "date": "2017.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "0-1",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 20,
+      "gameHash": "4a219766925a0927aabbc82e1fc64a329e4e1a70652688705d559ae57074e229",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-36",
+      "date": "2019.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 21,
+      "gameHash": "f49fc8c297510e173c8b55752a6488977041c1f5b1b678fbb8f4075ac3126323",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-39",
+      "date": "2022.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 22,
+      "gameHash": "ca0b8289b3f7d5f43a498ca2fd0fdd7a5615c496948aa00269b61bec18b885cd",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-41",
+      "date": "2016.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 23,
+      "gameHash": "f4be23e32cec8b67e515bd96d09740ac9f01c833ccac5cf207b8c261115b913e",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-42",
+      "date": "2017.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "C50",
+      "opening": "Italian Game",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    }
+  ],
+  "segmentCoverage": [
+    {
+      "segmentId": "v1-s0001-479d4912d65d",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0002-8e7fba7782bb",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0003-4c984d7000c7",
+      "games": 40
+    }
+  ],
+  "cache": "MISS"
+}
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "results": [
+    {
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "games": 27,
+      "whiteWins": 10,
+      "draws": 11,
+      "blackWins": 6,
+      "ratingPopularity": [
+        {
+          "bucket": "1600–1899",
+          "games": 14
+        },
+        {
+          "bucket": "2400+",
+          "games": 7
+        },
+        {
+          "bucket": "1900–2199",
+          "games": 5
+        },
+        {
+          "bucket": "1200–1599",
+          "games": 1
+        }
+      ],
+      "timeControlPopularity": [
+        {
+          "bucket": "classical",
+          "games": 18
+        },
+        {
+          "bucket": "blitz",
+          "games": 6
+        },
+        {
+          "bucket": "rapid",
+          "games": 3
+        }
+      ],
+      "yearUsage": [
+        {
+          "year": 2015,
+          "games": 4
+        },
+        {
+          "year": 2016,
+          "games": 3
+        },
+        {
+          "year": 2017,
+          "games": 3
+        },
+        {
+          "year": 2018,
+          "games": 5
+        },
+        {
+          "year": 2019,
+          "games": 2
+        },
+        {
+          "year": 2020,
+          "games": 1
+        },
+        {
+          "year": 2021,
+          "games": 3
+        },
+        {
+          "year": 2022,
+          "games": 1
+        },
+        {
+          "year": 2024,
+          "games": 1
+        },
+        {
+          "year": 2025,
+          "games": 1
+        },
+        {
+          "year": 2026,
+          "games": 3
+        }
+      ]
+    }
+  ]
+}
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "queries": 100,
+  "p50Ms": 1.0628290000000078,
+  "p95Ms": 1.6233919999999955,
+  "maxMs": 8.037957999999996
+}
+{
+  "status": "OK",
+  "copied": 65,
+  "skipped": 0,
+  "statePath": "/tmp/chessanvil-phase48d-test-dtCIHS/corpus/.phase48d-upload-state/v1.json",
+  "total": 65
+}
+{
+  "status": "OK",
+  "copied": 0,
+  "skipped": 65,
+  "statePath": "/tmp/chessanvil-phase48d-test-dtCIHS/corpus/.phase48d-upload-state/v1.json",
+  "total": 65
+}
+[phase48d] BUILT release=v1.1 total=160 new=40 segments=4 status=TEST_ONLY
+[phase48d] PASS_TEST release=v1.1 exactGames=160 segments=4 duplicates=0
+[phase48d] PUBLISHED catalog activeRelease=v1.1 status=PASS_TEST
+[phase48d] BUILT release=v1.2 total=160 new=40 segments=4 status=TEST_ONLY
+[phase48d] PASS_TEST release=v1.2 exactGames=160 segments=4 duplicates=0
+[phase48d] PASS scale fixture v1=120 v1.1=160 v1.2=160 segments=4 queryP95Ms=1.623
+PASS phase48d-scale
+===== phase48e-evidence =====
+(node:8628) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"read":2,"accepted":1,"rejectedIllegal":1,"rejectedMalformed":0}
+(node:8639) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"read":3,"accepted":2,"rejectedLowDepth":1,"rejectedBackground":0,"rejectedMalformed":0}
+(node:8672) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "PASS": true,
+  "puzzles": {
+    "read": 2,
+    "accepted": 1,
+    "rejectedIllegal": 1,
+    "rejectedMalformed": 0
+  },
+  "evaluations": {
+    "read": 3,
+    "accepted": 2,
+    "rejectedLowDepth": 1,
+    "rejectedBackground": 0,
+    "rejectedMalformed": 0
+  },
+  "collision": "HASH_COLLISION",
+  "liveAuthority": "LIVE",
+  "engineVersionDifference": true,
+  "cacheInvalidation": true
+}
+PASS phase48e-evidence
+===== phase48f-position-evidence =====
+(node:8705) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8716) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8727) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8738) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8749) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8760) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8771) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8782) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8793) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8804) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:8815) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "PASS": true,
+  "games": 8,
+  "topMove": {
+    "move": "e2e4",
+    "nextPositionHash": "449777124b1466a8ed667d0dd4c0620993f59e20fb27b3fa8894e957f8762353",
+    "games": 5,
+    "whiteWins": 4,
+    "draws": 0,
+    "blackWins": 1,
+    "frequency": 0.625
+  },
+  "strongGames": 3,
+  "rapidGames": 3,
+  "recentGames": 3,
+  "transpositionAware": true,
+  "engineSeparated": "ENGINE_EVALUATION",
+  "benchmarkP95Ms": 1.1729940000000028
+}
+(node:8694) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS phase48f-position-evidence
+===== phase48g-personal =====
+(node:8845) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./.phase48g-test-build/alias-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "status": "PASS",
+  "assessments": 3,
+  "trainingItems": 2,
+  "targetIntegrations": 14,
+  "a2a3Classifications": [
+    "UNCOMMON_MOVE",
+    "STATISTICALLY_UNDERPERFORMING_MOVE",
+    "ENGINE_INFERIOR_MOVE",
+    "PERSONALLY_UNSUCCESSFUL_MOVE",
+    "MISUNDERSTOOD_POSITION"
+  ],
+  "smallSampleGate": "PASS",
+  "privacy": {
+    "userDataScope": "LOCAL_ONLY",
+    "corpusDataScope": "GLOBAL_AGGREGATE",
+    "uploadedPlayerData": false,
+    "crossUserProfileSharing": false
+  }
+}
+PASS phase48g-personal
+===== phase48h-storage =====
+{
+  "status": "PASS",
+  "phase": "48H",
+  "checks": {
+    "repositoryCache": true,
+    "versionInvalidation": true,
+    "corpusOutageContained": true,
+    "degradedMessage": true,
+    "migrationFailover": true,
+    "icpShardedAdapter": true
+  }
+}
+PASS phase48h-storage
+===== SUMMARY =====
+PASS repair-r1-source
+PASS repair-r1-behavior
+PASS phase1-mobile
+PASS phase2-intelligence
+PASS phase3-polish
+PASS phase4-engine
+PASS phase5-reference
+PASS release-integrity
+PASS native-activation
+PASS product-metrics
+PASS monetization
+PASS search-mobile
+PASS multilingual-source
+PASS phase48h-source
+PASS phase8-final-source
+PASS deployment-baseline
+REVIEW security-final-output — source-side security checks previously pass, but the script requires dist/ to finish; rerun after pnpm build in UserLAnd.
+PASS lite-engine-assets
+PASS phase48d-scale
+PASS phase48e-evidence
+PASS phase48f-position-evidence
+PASS phase48g-personal
+PASS phase48h-storage

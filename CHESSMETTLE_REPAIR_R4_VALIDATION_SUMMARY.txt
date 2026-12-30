@@ -1,0 +1,54 @@
+CHESSMETTLE REPAIR R4 — VALIDATION SUMMARY
+==========================================
+Status: R4_SOURCE_REPAIRED / CONNECTED_DEPLOYMENT_GATES_PENDING / PRODUCTION_BLOCKED
+
+Rebrand
+- Public product name: ChessMettle
+- Tagline: Strategic. Resilient. Precise.
+- Approved generated knight logo/lockups embedded in runtime, PWA, favicon, social and II metadata
+- Graphite/steel/electric-blue/cyan identity applied
+- No player-facing "ChessAnvil" brand string remains in runtime/public text
+- Legacy chessanvil.* browser/internal namespaces retained for backwards compatibility
+- Existing production origin retained; no unverified ChessMettle domain invented
+
+Deployment repairs
+- /intelligence direct-load private noindex shell: PASS
+- /reference direct-load private noindex shell: PASS
+- II metadata + CORS asset rules: PASS at source
+- Built-output copy step for .well-known and .ic-assets.json5: PASS at source
+- Service-worker old-cache migration: PASS at source
+
+Cumulative source/behavior evidence
+- R4 source audit: 54/54 PASS
+- R3 source audit: 42/42 PASS
+- R2 source audit: 48/48 PASS
+- R1 source audit: 32/32 PASS
+- R1 behavior: 19/19 PASS
+- Phase 2 intelligence: 39/39 PASS
+- Phase 3 activation polish: 96/96 PASS
+- Phase 4 engine source: 15/15 PASS
+- Phase 5 corpus/reference: 20/20 PASS
+- Phase 7 search/mobile: 143/143 PASS
+- Phase 47 multilingual SEO: PASS
+- Phase 48H architecture: 18 PASS
+- Phase 3 native activation: 241 PASS
+- Phase 5 monetization: 24/24 PASS
+- Public URL inventory: 336 unchanged
+- TypeScript/TSX parser: 396 files / 0 parse errors
+
+Preservation
+- R3 -> R4 backend diff: empty
+- R3 -> R4 .old backend diff: empty
+- .old backend.most SHA-256:
+  4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+
+Still required in connected UserLAnd / deployed preview
+- dependency refresh/triage
+- official Biome, TypeScript and full Vitest
+- caffeine build
+- caffeine check --fix
+- generated Candid parity
+- stable-state upgrade rehearsal
+- live direct-route/header/CORS/PWA audit
+- Internet Identity principal continuity
+- real-device mobile smoke

@@ -1,0 +1,267 @@
+{
+  "schema": "chessmettle.repair-c2.runtime-probes.v1",
+  "generatedAt": "2026-10-31T22:24:24.746Z",
+  "methodology": "Pure-source TypeScript execution against the C2 chess controller, strict FEN validator, trainer validator, and active curriculum. No browser or network required.",
+  "checks": [
+    {
+      "name": "strict FEN rejects missing kings",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "White must have exactly one king.",
+          "Black must have exactly one king."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects adjacent kings",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Kings may not occupy adjacent squares.",
+          "Both kings cannot be in check in a legal position.",
+          "The side that just moved cannot have left its own king in check."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects nine-file rank",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Rank 8 contains an invalid FEN character."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects invalid side",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Side to move must be 'w' or 'b'."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects phantom en-passant",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "En-passant target has no matching pawn that just advanced two squares."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects nonmoving side in check",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "The side that just moved cannot have left its own king in check."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects back-rank pawn",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Pawn on a1 is illegal because pawns cannot remain on the first or eighth rank."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects impossible castling",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Castling right K is inconsistent with the king/rook placement."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN accepts standard start",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "strict FEN accepts legal en-passant state",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "king capture is never a legal generated move",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "same-complex bishops owned by one side are dead position",
+      "pass": true,
+      "detail": {
+        "fen": "7k/8/8/8/8/4B3/8/2B1K3 w - - 0 1",
+        "board": {
+          "h8": {
+            "color": "black",
+            "type": "k"
+          },
+          "e3": {
+            "color": "white",
+            "type": "b"
+          },
+          "c1": {
+            "color": "white",
+            "type": "b"
+          },
+          "e1": {
+            "color": "white",
+            "type": "k"
+          }
+        },
+        "turn": "white",
+        "status": "draw",
+        "result": "draw",
+        "drawReason": "dead-position",
+        "drawClaims": [],
+        "history": [],
+        "halfmoveClock": 0,
+        "fullmoveNumber": 1,
+        "checkSquare": null,
+        "lastMove": null,
+        "positionCounts": {
+          "7k/8/8/8/8/4B3/8/2B1K3 w - -": 1
+        }
+      }
+    },
+    {
+      "name": "threefold is claimable not automatic",
+      "pass": true,
+      "detail": {
+        "result": "ongoing",
+        "claims": [
+          "threefold-repetition"
+        ]
+      }
+    },
+    {
+      "name": "threefold claim records typed terminal reason",
+      "pass": true,
+      "detail": {
+        "reason": "claimed-threefold"
+      }
+    },
+    {
+      "name": "fivefold is automatic",
+      "pass": true,
+      "detail": {
+        "reason": "fivefold-repetition"
+      }
+    },
+    {
+      "name": "fifty-move condition is claimable",
+      "pass": true,
+      "detail": {
+        "result": "ongoing",
+        "claims": [
+          "fifty-move"
+        ]
+      }
+    },
+    {
+      "name": "seventy-five-move condition is automatic",
+      "pass": true,
+      "detail": {
+        "reason": "seventy-five-move"
+      }
+    },
+    {
+      "name": "verified equivalent solution lines validate together",
+      "pass": true,
+      "detail": {
+        "valid": true,
+        "reason": null
+      }
+    },
+    {
+      "name": "first audited puzzle now rewards Nxe5",
+      "pass": true,
+      "detail": {
+        "id": "loose-center-01",
+        "title": "Punish the loose center",
+        "theme": "Tactical awareness",
+        "difficulty": "beginner",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 1 2",
+        "solution": [
+          "f3e5"
+        ],
+        "intent": "practice-only",
+        "lesson": "Black's e5 pawn is undefended in this artificial spare-tempo position. Take it with Nxe5 rather than following a memorized development move. Training must reward the concrete position, not a preferred opening script.",
+        "source": "ChessMettle curated training position"
+      }
+    },
+    {
+      "name": "all active puzzle/endgame positions are strict-valid and solution-complete",
+      "pass": true,
+      "detail": {
+        "invalidCurriculum": []
+      }
+    },
+    {
+      "name": "Lucena uses bridge-building structure instead of immediate promotion",
+      "pass": true,
+      "detail": {
+        "slug": "lucena-position",
+        "name": "Lucena Position",
+        "summary": "The Lucena is the essential winning rook-and-pawn technique: build a bridge to shield the king from checks.",
+        "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+        "goal": "Drive the defending king away, then lift the rook to the fourth rank to prepare the bridge.",
+        "solution": [
+          "c1c8",
+          "d8e7",
+          "c8c4"
+        ],
+        "intent": "demonstrate-technique",
+        "principles": [
+          "Place the rook on the fourth rank to block checks later.",
+          "Keep the enemy king cut off from the pawn."
+        ]
+      }
+    },
+    {
+      "name": "Philidor uses third-rank defensive structure",
+      "pass": true,
+      "detail": {
+        "slug": "philidor-position",
+        "name": "Philidor Position",
+        "summary": "The Philidor is a core defensive rook-ending setup that keeps the attacking king off the sixth rank.",
+        "fen": "8/4k3/r7/4PK2/8/8/8/4R3 b - - 0 1",
+        "goal": "Hold the third rank from the defender's side; do not abandon the barrier before the pawn advances.",
+        "solution": [
+          "a6c6"
+        ],
+        "intent": "demonstrate-technique",
+        "principles": [
+          "Hold the third rank while the enemy king has not advanced.",
+          "Once the pawn moves, check from behind when possible."
+        ]
+      }
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "pass": true
+}

@@ -1,0 +1,17 @@
+{
+  "phase": "Repair R5",
+  "product": "ChessMettle",
+  "status": "R5_SOURCE_REPAIRED_FINAL_CONNECTED_AND_DEVICE_EVIDENCE_PENDING_PRODUCTION_BLOCKED",
+  "publicUrls": 336,
+  "publishedLocales": 4,
+  "localizedUrls": 96,
+  "contentTrust": { "passed": 272, "total": 272 },
+  "sourceAudit": { "passed": 21, "total": 21 },
+  "typescriptParse": { "files": 398, "errors": 0 },
+  "backendChangedFromR4": false,
+  "oldBackendChangedFromR4": false,
+  "productionCorpusQualified": false,
+  "requiresConnectedReleaseGates": true,
+  "requiresConfiguredSupportDestination": true,
+  "requiresPhysicalDeviceEvidence": true
+}

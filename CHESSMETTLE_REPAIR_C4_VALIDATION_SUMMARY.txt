@@ -1,0 +1,17 @@
+ChessMettle Repair C4 validation
+C4 source-contract audit: 24/24 PASS
+C4 executable learning-science probes: 8/8 PASS
+C1: 22/22 PASS
+C2 source/runtime: 22/22 / 22/22 PASS
+C3 source/runtime: 30/30 / 29/29 PASS
+R1-R5 inherited source/behavior gates: PASS
+Phase 8 source-only: 8/8 PASS
+Engine activation: 15/15 PASS
+Corpus/reference: 20/20 PASS
+Search/mobile: 143/143 PASS
+Ads config: PASS
+Stockfish assets: PASS
+TS/TSX syntax sweep: 406 files / 0 syntax failures
+Dependency-backed pnpm/Vitest/Biome/Vite production gate: pending connected C5 qualification.
+
+Connected dependency gate attempt: BLOCKED — Corepack/pnpm could not resolve registry.npmjs.org (getaddrinfo EAI_AGAIN).

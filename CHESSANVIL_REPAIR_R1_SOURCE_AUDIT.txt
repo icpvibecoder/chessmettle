@@ -1,0 +1,34 @@
+PASS  terminal mate evaluation is non-neutral
+PASS  repetition uses effective legal en-passant
+PASS  initial dead/50-move positions adjudicate draw
+PASS  draw threshold precedes ordinary check status
+PASS  game review supports player-side scope
+PASS  analysis personal summary is selected-side only
+PASS  import review filters selected player
+PASS  ledger recomputes player-only summary
+PASS  coaching evidence stores are versioned past contaminated v1
+PASS  opening recognition rejects ambiguous families
+PASS  unsound seed removed: center-fork-01
+PASS  unsound seed removed: pin-the-knight-01
+PASS  unsound seed removed: rook-file-01
+PASS  queen-vs-king teaching FEN corrected
+PASS  fork illustration corrected
+PASS  empty skill scores are null
+PASS  empty mastery is null
+PASS  player intelligence UI suppresses unmeasured numbers
+PASS  Chess MRI excludes zero-evidence capability scores
+PASS  Meta-Coach excludes zero-evidence capability scores
+PASS  unified player representation excludes zero-evidence estimates
+PASS  PlayerOS does not surface zero-evidence dimensions
+PASS  closed-loop UI suppresses zero-evidence capability and calculation numbers
+PASS  behavioral regression suite exists
+PASS  regression covers terminal mate/stalemate
+PASS  regression covers effective en-passant repetition
+PASS  regression covers 50-move check threshold
+PASS  regression covers selected-player evidence isolation
+PASS  regression covers opening ambiguity
+PASS  Phase 5 corpus/product audit retained
+PASS  real .old backend baseline retained
+PASS  .old backend baseline hash unchanged — 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+
+Repair R1 chess-truth audit: 32/32 PASS

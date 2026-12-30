@@ -1,0 +1,160 @@
+{
+  "schema": "chessmettle.repair-c3.source-audit.v1",
+  "generatedAt": "2026-10-31T22:24:24.788Z",
+  "phase": "C3 — Engine Semantics",
+  "checks": [
+    {
+      "name": "canonical score union distinguishes cp/mate/terminal/unavailable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical score carries exact/lower/upper bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical provenance distinguishes Stockfish/rules/fallback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 evaluation requires canonical typed score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 parser retains bound and WDL semantics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy conversion refuses unavailable scores rather than fabricating 0cp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "bounded Phase45 scores cannot masquerade as exact legacy evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stockfish UCI parser retains typed score bounds and WDL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "heuristic fallback is explicitly unavailable as an objective score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective adapter rejects heuristic/untyped output",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective adapter rejects non-exact score bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "derived comparison consumers require comparable exact engine evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shared engine scheduler exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stockfish adapter uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 session uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "MultiPV uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate verification uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "incomplete repetition history is cache-ineligible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cache identity still includes move/repetition history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 MultiPV requires one complete depth snapshot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy MultiPV requires one complete depth snapshot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal outcomes are resolved by chess rules before UCI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fivefold history can produce an explicit terminal draw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective hook uses fail-closed Lite evaluation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective hook preserves Phase45 terminal semantics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deep Analysis reports explicit terminal states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal results do not request unnecessary deep verification",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C3 adversarial regression suite is present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C3 executable runtime probe is present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "normal build gate executes both C3 source and runtime audits",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 30,
+  "total": 30,
+  "pass": true
+}

@@ -1,0 +1,28 @@
+ChessMettle Repair C2 — Validation Summary
+Date: 2026-10-06
+Baseline: Repair C1 Evidence Integrity
+Baseline SHA-256: 88d471fa43e68de09f8f23ce8f4a997bd3077f74d2170de08f5bfd20d9b015a6
+
+C2 source audit                         22/22 PASS
+C2 executable runtime probes            22/22 PASS
+C1 source audit                         22/22 PASS
+R1 behavioral smoke                     19/19 PASS
+R1 chess-truth source audit             32/32 PASS
+R2 access/UX source audit               48/48 PASS
+R3 release-integrity source audit       42/42 PASS
+R4 brand/deployment source audit        54/54 PASS
+R5 content-trust audit                 276/276 PASS
+R5 launch source audit                  21/21 PASS
+Phase 8 source-only audit                8/8 PASS
+Phase 4 engine source audit             15/15 PASS
+Phase 5 corpus/reference audit          20/20 PASS
+Phase 7 search/mobile audit            143/143 PASS
+Ads configuration                       PASS
+Stockfish asset verification            PASS
+C2 pure semantic TypeScript graph       PASS
+TS/TSX syntax transpilation             401 / 0 failures
+Runtime i18n generation                 PASS (4 published locales)
+
+Dependency-backed project typecheck/test/Biome/Vite build:
+NOT EXECUTED. No local pnpm/node_modules; Corepack DNS request to registry.npmjs.org failed with EAI_AGAIN.
+This is a validation-environment limitation, not represented as a production PASS.

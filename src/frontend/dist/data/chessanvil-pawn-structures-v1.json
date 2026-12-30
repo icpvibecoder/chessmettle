@@ -1,0 +1,69 @@
+{
+  "name": "chessanvil-pawn-structures-v1",
+  "version": "1.0.0",
+  "generated_from": "ChessMettle curated public reference data",
+  "license_note": "Educational reference; see https://chessmettle.com/methodology",
+  "record_count": 12,
+  "records": [
+    {
+      "slug": "isolated-queen-pawn",
+      "name": "Isolated queen pawn",
+      "summary": "A central d-pawn without friendly c- or e-pawns. It can provide space and activity, but it also becomes a fixed target when pieces are exchanged."
+    },
+    {
+      "slug": "carlsbad-structure",
+      "name": "Carlsbad pawn structure",
+      "summary": "A classic queenside structure in which one side often uses a minority attack while the other seeks central or kingside play."
+    },
+    {
+      "slug": "hanging-pawns",
+      "name": "Hanging pawns",
+      "summary": "Adjacent pawns, usually on c4 and d4, with no neighboring b- or e-pawns. They control space and can advance, but may become targets if immobilized."
+    },
+    {
+      "slug": "maroczy-bind",
+      "name": "Maroczy Bind",
+      "summary": "A space-gaining structure with pawns commonly on c4 and e4 that restrains ...d5 and limits central counterplay."
+    },
+    {
+      "slug": "stonewall-structure",
+      "name": "Stonewall structure",
+      "summary": "A locked dark-square chain that grants space and attacking chances while leaving predictable light-square weaknesses."
+    },
+    {
+      "slug": "french-chain",
+      "name": "French pawn chain",
+      "summary": "A closed central chain in which each side usually attacks the base of the opponent's pawn chain rather than its strongest point."
+    },
+    {
+      "slug": "kings-indian-locked-center",
+      "name": "King's Indian locked center",
+      "summary": "A closed center where White usually gains queenside space while Black seeks kingside counterplay and a timed pawn storm."
+    },
+    {
+      "slug": "hedgehog-structure",
+      "name": "Hedgehog structure",
+      "summary": "A compact setup with pawns commonly on a6, b6, d6 and e6 that concedes space but preserves flexible breaks and counterplay."
+    },
+    {
+      "slug": "benoni-structure",
+      "name": "Benoni structure",
+      "summary": "An asymmetric center where White owns central space and Black seeks queenside activity and dynamic counterplay."
+    },
+    {
+      "slug": "scheveningen-structure",
+      "name": "Scheveningen structure",
+      "summary": "A flexible Sicilian center with Black pawns on d6 and e6, balancing central control against White's space and attacking chances."
+    },
+    {
+      "slug": "symmetrical-isolated-pawns",
+      "name": "Symmetrical isolated pawns",
+      "summary": "A balanced-looking structure in which matching isolated pawns can still create different piece activity and favorable transformation opportunities."
+    },
+    {
+      "slug": "pawn-majority-endgame",
+      "name": "Queenside and kingside pawn majorities",
+      "summary": "Endgame structures in which each side owns a pawn majority on one wing and the race between creating passed pawns drives the plan."
+    }
+  ]
+}

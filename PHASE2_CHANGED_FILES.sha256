@@ -1,0 +1,7 @@
+c529f160a44c15af742bbbcda7025caa9889aa6bc8e035d90946814e29afa86d  src/frontend/scripts/static-html-shell.mjs
+5dcd17f8ce4978d23da0dcba675d7fdbf9a71c394101725c42f529dd5a45f557  src/frontend/scripts/phase47-prerender-locales.mjs
+09c0ae686ae60b353db054b37422e98cdf2d862203922b1984ea4592542f2320  src/frontend/scripts/phase47-seo-audit.mjs
+6dabee628c37a3240923b02788f9436ea316a683d431b17181cb7e09459998a0  src/frontend/scripts/phase2-localized-output-audit.mjs
+9c527a9edc1303dc283928ec303d05e3ba782bf3c7259ba88b9cd9d1730ff5de  src/frontend/scripts/seo-activation-retention-repair-audit.mjs
+4d8ad8f31e1b6679368360d780e0f39c2ef628986478e0ac155929f528eb4616  src/frontend/vite.config.js
+27ef7dff870aecab384742104e0cbdfce815feafc3bbc0a66751b1b705a77154  src/frontend/package.json

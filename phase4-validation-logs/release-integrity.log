@@ -1,0 +1,16 @@
+[phase1] PASS stable-baseline: 1899 bytes; protected SHA-256 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+[phase1] PASS migration-config: real .old baseline path retained with check-limit=1
+[phase1] PASS typed-navigation: route/hash navigation uses explicit discriminated entries
+[phase1] PASS breadcrumb-type: localized breadcrumbs use an actual two-element tuple
+[phase1] PASS analyzed-move-fixtures: all three audited AnalyzedMove fixtures carry required UCI evidence
+[phase1] PASS sitemap-tests: nested locale sitemaps and authoritative legacy+localized inventory are tested
+[phase1] PASS sitemap-inventory: 336 unique leaf URLs = 240 legacy + 96 localized
+[phase1] PASS invalid-fen-test: copy expectation matches current localized UI while board-preservation assertion remains
+[phase1] PASS training-title-test: training route assertion accepts current typographic localized title
+[phase1] PASS phase45-history-test: e3/c6 en-passant rule state and reconstructed FEN are asserted
+{
+  "status": "PASS",
+  "phase": 1,
+  "checks": 10,
+  "urlInventory": 336
+}

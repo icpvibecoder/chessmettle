@@ -1,0 +1,24 @@
+{
+  "schema": "chessmettle.repair-c5-release-status.v2",
+  "generatedAt": "2026-10-06T16:56:33.712Z",
+  "status": "BLOCK",
+  "productionPass": false,
+  "sourcePass": false,
+  "adversarialPass": true,
+  "officialPass": false,
+  "builtPass": false,
+  "devicePass": false,
+  "r5OperatorStatus": "REVIEW",
+  "c5OperatorStatus": "BLOCK",
+  "liveStatus": "MISSING",
+  "blockers": [
+    "official typecheck/test/check/build gates have not all passed on this source revision"
+  ],
+  "review": [
+    "fresh dependency-backed Vite build/built-output audit not demonstrated",
+    "required physical-device performance evidence not demonstrated",
+    "R5 operator/runtime evidence is not PASS",
+    "C5 deployed browser/account/accessibility/PWA evidence is not PASS",
+    "final deployed-origin PWA/404 audit is not PASS"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "skipLibCheck": true, "noEmit": true },
+  "include": [
+    "src/data/pawn-structures.ts",
+    "src/data/endgame-concepts.ts",
+    "src/data/research.ts",
+    "src/pages/PawnStructuresPage.tsx",
+    "src/pages/PawnStructureDetailPage.tsx",
+    "src/pages/EndgameConceptPage.tsx",
+    "src/pages/ResearchPage.tsx",
+    "src/pages/ResearchDetailPage.tsx"
+  ]
+}

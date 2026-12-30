@@ -1,0 +1,142 @@
+{
+  "schema": "chessmettle.c5-45.source-audit.v1",
+  "generatedAt": "2026-10-31T22:24:25.607Z",
+  "pass": true,
+  "passCount": 33,
+  "total": 33,
+  "checks": [
+    {
+      "name": "C5.4 PGN parser is bounded",
+      "pass": true
+    },
+    {
+      "name": "C5.4 PGN parser handles nested RAV structurally",
+      "pass": true
+    },
+    {
+      "name": "C5.4 PGN tag parser supports escaped values",
+      "pass": true
+    },
+    {
+      "name": "C5.4 PGN parser preserves and validates movetext result",
+      "pass": true
+    },
+    {
+      "name": "C5.4 PGN parser handles attached NAGs",
+      "pass": true
+    },
+    {
+      "name": "C5.4 replay enforces SetUp/FEN consistency",
+      "pass": true
+    },
+    {
+      "name": "C5.4 replay reports malformed PGN cleanly",
+      "pass": true
+    },
+    {
+      "name": "C5.4 legacy engine request accepts exact history context",
+      "pass": true
+    },
+    {
+      "name": "C5.4 legacy adapter reuses Phase45 history validator",
+      "pass": true
+    },
+    {
+      "name": "C5.4 legacy adapter sends reconstructed position command",
+      "pass": true
+    },
+    {
+      "name": "C5.4 ordinary play supplies start/base and UCI history",
+      "pass": true
+    },
+    {
+      "name": "C5.4 objective Lite fallback preserves position context",
+      "pass": true
+    },
+    {
+      "name": "C5.4 standalone history remains unqualified",
+      "pass": true
+    },
+    {
+      "name": "C5.4 FEN validation exposes a separate reachability boundary",
+      "pass": true
+    },
+    {
+      "name": "C5.4 promotion budget is used for real-game reachability",
+      "pass": true
+    },
+    {
+      "name": "C5.4 composed/unreachable setup stays analyzable but evidence-ineligible",
+      "pass": true
+    },
+    {
+      "name": "C5.4 automated review rejects unreachable real-game evidence",
+      "pass": true
+    },
+    {
+      "name": "C5.4 Quick readiness uses real UCI/search verification",
+      "pass": true
+    },
+    {
+      "name": "C5.4 provider readiness distinguishes verification scope",
+      "pass": true
+    },
+    {
+      "name": "C5.4 network-online no longer certifies Syzygy",
+      "pass": true
+    },
+    {
+      "name": "C5.4 readiness UI renders provider-specific reason",
+      "pass": true
+    },
+    {
+      "name": "C5.5 hydrated x-default homepage uses registry alternates",
+      "pass": true
+    },
+    {
+      "name": "C5.5 prerender injects reciprocal root alternates",
+      "pass": true
+    },
+    {
+      "name": "C5.5 built SEO audit verifies root x-default reciprocity",
+      "pass": true
+    },
+    {
+      "name": "C5.5 core initial HTML includes substantive homepage sections",
+      "pass": true
+    },
+    {
+      "name": "C5.5 analysis shell explains fail-closed engine evidence",
+      "pass": true
+    },
+    {
+      "name": "C5.5 openings shell has topic-specific content",
+      "pass": true
+    },
+    {
+      "name": "C5.5 endgames shell distinguishes mastery from repetition",
+      "pass": true
+    },
+    {
+      "name": "C5.5 rules shell explains claimable vs automatic draws",
+      "pass": true
+    },
+    {
+      "name": "C5.5 all published localized hub bodies are substantively distinct within each locale",
+      "pass": true,
+      "detail": "32 hub-locales inspected"
+    },
+    {
+      "name": "C5.5 registry remains registry-driven rather than hard-coded locale count",
+      "pass": true
+    },
+    {
+      "name": "C5.5 no indexable URL expansion was introduced",
+      "pass": true
+    },
+    {
+      "name": "C5.5 service-worker cache namespace advances with crawler/content repair",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+\n===== node scripts/corpus-reference-phase5-audit.mjs =====
+PASS Reference Explorer page exists
+PASS Reference position panel exists
+PASS Runtime corpus repository exists
+PASS HTTP corpus query gateway exists
+PASS Reference route registered
+PASS Analysis exposes reference evidence
+PASS Intelligence directory exposes Reference Explorer
+PASS Runtime requires storage and query endpoints
+PASS Runtime hashes normalized FEN
+PASS 10m production config exists
+PASS 25m production config exists
+PASS 50m production config exists
+PASS 100m production config exists
+PASS No fabricated production corpus claim
+PASS Bulk corpus remains outside app package
+PASS .old stable backend baseline preserved
+PASS Phase labels removed from player UI
+PASS Implementation jargon removed from normal player UI
+PASS Engine status is player-facing
+PASS Directory copy is player-facing
+
+Phase 5 corpus/reference audit: 20 PASS / 0 BLOCK
+\n===== node scripts/engine-activation-phase4-audit.mjs =====
+[PASS] Quick/Deep/Maximum remain separate engine identities — No Lite-as-full relabelling.
+[PASS] Deep explicitly falls back to Quick — Deep remains usable without misrepresenting the provider.
+[PASS] Maximum has full fallback chain — Maximum → Deep → Quick is explicit in provenance.
+[PASS] Requested mode preserved in fallback provenance — UI/analytics can distinguish requested vs actual tier.
+[PASS] Readiness preflight validates local full-asset manifest — Large WASM is not downloaded merely to paint readiness.
+[PASS] Maximum checks browser isolation/threading — Maximum cannot claim readiness on unsupported browsers/devices.
+[PASS] Engine readiness UI is wired into real deep analysis — Status is user-visible in the actual analysis surface.
+[PASS] Full Stockfish vendor script remains pinned — Acquisition is deterministic/pinned.
+[PASS] Static full-engine integrity verifier remains present — Production promotion requires local hash evidence.
+[PASS] Optional Lc0/Maia remain same-origin/checksum gated — No frontend secrets or unqualified checkpoint activation.
+[PASS] Optional models cannot override Stockfish authority — Lc0/Maia remain supplementary.
+[PASS] Phase 4 package scripts are available — UserLAnd can acquire, verify and audit explicitly.
+[PASS] Real .old upgrade baseline preserved — Deployment repair baseline is still present.
+[PASS] Phase 48 production architecture preserved — Engine work did not overwrite corpus architecture.
+[PASS] Phase 1/2/3 handoffs preserved — Cumulative package provenance remains intact.
+
+Phase 4 source audit: 15/15 PASS.
+[RUNTIME-ASSETS REVIEW] Full Stockfish binaries are not bundled in this source environment. Quick is operational; Deep/Maximum use explicit fallback until UserLAnd vendoring + verification completes.
+\n===== node scripts/activation-polish-phase3-audit.mjs =====
+PASS  analysis starts without pretending sample PGN is user data
+PASS  explicit demo analysis exists
+PASS  demo activation is instrumented
+PASS  analysis loading/error states are explicit
+PASS  analysis empty input states are explicit
+PASS  starter completion persists locally
+PASS  starter activation is instrumented
+PASS  play engine startup/fallback states are explicit
+PASS  compact language menu is persistent on all routes
+PASS  full language switcher is persistent on all routes
+PASS  header always exposes language access
+PASS  mobile drawer always exposes language access
+PASS  localized analysis copy en:demoEyebrow
+PASS  localized analysis copy en:demoTitle
+PASS  localized analysis copy en:demoBody
+PASS  localized analysis copy en:demoButton
+PASS  localized analysis copy en:engineStarting
+PASS  localized analysis copy en:analysisErrorTitle
+PASS  localized analysis copy en:retryDemo
+PASS  localized analysis copy en:clearInput
+PASS  localized analysis copy en:emptyInput
+PASS  localized analysis copy en:emptyFen
+PASS  localized analysis copy en:intelligence
+PASS  localized play copy en:engineStartingBody
+PASS  localized play copy en:engineFallbackBody
+PASS  localized play copy en:intelligence
+PASS  localized training intelligence copy en
+PASS  localized analysis copy fr:demoEyebrow
+PASS  localized analysis copy fr:demoTitle
+PASS  localized analysis copy fr:demoBody
+PASS  localized analysis copy fr:demoButton
+PASS  localized analysis copy fr:engineStarting
+PASS  localized analysis copy fr:analysisErrorTitle
+PASS  localized analysis copy fr:retryDemo
+PASS  localized analysis copy fr:clearInput
+PASS  localized analysis copy fr:emptyInput
+PASS  localized analysis copy fr:emptyFen
+PASS  localized analysis copy fr:intelligence
+PASS  localized play copy fr:engineStartingBody
+PASS  localized play copy fr:engineFallbackBody
+PASS  localized play copy fr:intelligence
+PASS  localized training intelligence copy fr
+PASS  localized analysis copy ru:demoEyebrow
+PASS  localized analysis copy ru:demoTitle
+PASS  localized analysis copy ru:demoBody
+PASS  localized analysis copy ru:demoButton
+PASS  localized analysis copy ru:engineStarting
+PASS  localized analysis copy ru:analysisErrorTitle
+PASS  localized analysis copy ru:retryDemo
+PASS  localized analysis copy ru:clearInput
+PASS  localized analysis copy ru:emptyInput
+PASS  localized analysis copy ru:emptyFen
+PASS  localized analysis copy ru:intelligence
+PASS  localized play copy ru:engineStartingBody
+PASS  localized play copy ru:engineFallbackBody
+PASS  localized play copy ru:intelligence
+PASS  localized training intelligence copy ru
+PASS  localized analysis copy zh-hans:demoEyebrow
+PASS  localized analysis copy zh-hans:demoTitle
+PASS  localized analysis copy zh-hans:demoBody
+PASS  localized analysis copy zh-hans:demoButton
+PASS  localized analysis copy zh-hans:engineStarting
+PASS  localized analysis copy zh-hans:analysisErrorTitle
+PASS  localized analysis copy zh-hans:retryDemo
+PASS  localized analysis copy zh-hans:clearInput
+PASS  localized analysis copy zh-hans:emptyInput
+PASS  localized analysis copy zh-hans:emptyFen
+PASS  localized analysis copy zh-hans:intelligence
+PASS  localized play copy zh-hans:engineStartingBody
+PASS  localized play copy zh-hans:engineFallbackBody
+PASS  localized play copy zh-hans:intelligence
+PASS  localized training intelligence copy zh-hans
+PASS  PWA/offline status is mounted globally
+PASS  PWA component exposes install/update/offline states
+PASS  service-worker update handoff targets waiting worker
+PASS  service worker supports safe version activation
+PASS  PWA manifest provides four core task shortcuts
+PASS  PWA shortcuts cover Play/Analyze/Train/Intelligence
+PASS  offline page stays non-indexable
+PASS  private/core workflows stay outside navigation cache
+PASS  coming-soon entitlement does not unlock unshipped future features
+PASS  premium availability has an explicit launch notice
+PASS  account plan card explains current launch access
+PASS  aggregate funnel separates analysis starts
+PASS  aggregate funnel separates training starts
+PASS  aggregate funnel separates play starts
+PASS  aggregate funnel reports completion ratios by task
+PASS  real .old backend baseline preserved
+PASS  superseded extra migration remains removed
+PASS  folded migration remains present
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 3 activation/native polish audit: 96/96 PASS
+\n===== node scripts/intelligence-discovery-phase2-audit.mjs =====
+PASS  intelligence system registry exists
+PASS  registry exposes broad existing capability set — 27 directory systems
+PASS  registry includes flagship diagnosis systems
+PASS  registry includes coaching and curriculum systems
+PASS  registry includes training systems
+PASS  registry includes preparation and evidence systems
+PASS  counterfactual Why Not is discoverable
+PASS  dedicated intelligence directory component exists
+PASS  global feature search exists
+PASS  global header mounts feature search
+PASS  desktop header exposes intelligence
+PASS  mobile menu exposes intelligence
+PASS  thumb navigation still exposes Intelligence
+PASS  shared product locale includes Intelligence
+PASS  Intelligence Center renders searchable directory
+PASS  progress overview distinguishes evidence from activity
+PASS  home links directly to Intelligence Center
+PASS  tools separates utilities from intelligence
+PASS  analysis header links to intelligence
+PASS  training header links to intelligence
+PASS  responsive disclosure understands deep-link hashes
+PASS  Intelligence Center sections have stable anchors
+PASS  advanced training systems have stable deep links — 14 anchor targets
+PASS  lazy advanced workspace scrolls after deep-link mount
+PASS  desktop advanced workspace is no longer state-gated
+PASS  training auto-opens deep-linked advanced systems
+PASS  analysis specialist panels have deep-link anchors
+PASS  Deep Analysis can open requested specialist tab
+PASS  Phase 1 mobile audit remains present
+PASS  fake chessanvil.local origin remains removed
+PASS  superseded extra backend migration remains removed
+PASS  folded product metrics migration remains present
+PASS  real .old stable baseline preserved — 1899 bytes · 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 2 intelligence discovery audit: 39/39 PASS
+\n===== node scripts/mobile-ux-phase1-audit.mjs =====
+PASS  shared responsive disclosure exists
+PASS  thumb-reachable mobile task bar exists
+PASS  compact language menu exists
+PASS  PageLayout enables site-wide mobile density
+PASS  AppShell mounts mobile task bar
+PASS  SiteHeader exposes compact locale control
+PASS  Footer uses mobile progressive disclosure
+PASS  Breadcrumbs protect narrow viewports
+PASS  global mobile compression rules exist
+PASS  analysis input becomes progressive disclosure
+PASS  analysis advanced engine is lazy on mobile
+PASS  analysis move evidence is compactable
+PASS  training keeps advanced intelligence behind disclosure
+PASS  intelligence center progressively discloses lower systems
+PASS  localized pages retain content with mobile compression
+PASS  HomePage.tsx uses mobile card rail
+PASS  LearnPage.tsx uses mobile card rail
+PASS  ToolsPage.tsx uses mobile card rail
+PASS  GamesPage.tsx uses mobile card rail
+PASS  OpeningsPage.tsx uses mobile card rail
+PASS  TacticsPage.tsx uses mobile card rail
+PASS  EndgamesPage.tsx uses mobile card rail
+PASS  ResourcesPage.tsx uses mobile card rail
+PASS  ResearchPage.tsx uses mobile card rail
+PASS  PawnStructuresPage.tsx uses mobile card rail
+PASS  ChessTermsPage.tsx uses mobile card rail
+PASS  shared PageLayout remains broad site primitive — 38/38 page modules use PageLayout; remaining special routes inherit AppShell mobile chrome
+PASS  fake chessanvil.local origin remains removed
+PASS  superseded extra migration remains removed
+PASS  folded migration remains present
+PASS  real .old stable baseline preserved — 1899 bytes · 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved analysis-controller.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 1 site-wide mobile UX audit: 38/38 PASS
+\n===== node scripts/phase1-release-integrity-audit.mjs =====
+[phase1] PASS stable-baseline: 1899 bytes; protected SHA-256 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+[phase1] PASS migration-config: real .old baseline path retained with check-limit=1
+[phase1] PASS typed-navigation: route/hash navigation uses explicit discriminated entries
+[phase1] PASS breadcrumb-type: localized breadcrumbs use an actual two-element tuple
+[phase1] PASS analyzed-move-fixtures: all three audited AnalyzedMove fixtures carry required UCI evidence
+[phase1] PASS sitemap-tests: nested locale sitemaps and authoritative legacy+localized inventory are tested
+[phase1] PASS sitemap-inventory: 336 unique leaf URLs = 240 legacy + 96 localized
+[phase1] PASS invalid-fen-test: copy expectation matches current localized UI while board-preservation assertion remains
+[phase1] PASS training-title-test: training route assertion accepts current typographic localized title
+[phase1] PASS phase45-history-test: e3/c6 en-passant rule state and reconstructed FEN are asserted
+{
+  "status": "PASS",
+  "phase": 1,
+  "checks": 10,
+  "urlInventory": 336
+}
+\n===== node scripts/phase3-native-activation-audit.mjs =====
+{
+  "status": "PASS",
+  "phase": 3,
+  "publishedLocales": 4,
+  "passedChecks": 241,
+  "failedChecks": 0,
+  "failures": []
+}
+\n===== node scripts/phase4-product-metrics-audit.mjs =====
+{
+  "status": "PASS",
+  "phase": 4,
+  "checks": 28,
+  "passed": 28,
+  "failures": [],
+  "details": [
+    {
+      "name": "backend-event-enum",
+      "ok": true,
+      "detail": "fixed aggregate metric variants present in backend type contract"
+    },
+    {
+      "name": "backend-state-migration",
+      "ok": true,
+      "detail": "20261004_125500.mo"
+    },
+    {
+      "name": "historical-migrations-preserved",
+      "ok": true,
+      "detail": "00000000_000000.mo, 20260930_071500.mo, 20261004_125500.mo"
+    },
+    {
+      "name": "actor-stable-fields-type-only",
+      "ok": true,
+      "detail": "new durable fields are declared type-only in actor"
+    },
+    {
+      "name": "anonymous-aggregate-write",
+      "ok": true,
+      "detail": "collector does not persist or branch on caller identity"
+    },
+    {
+      "name": "bounded-aggregate-storage",
+      "ok": true,
+      "detail": "rolling retention plus unique-row cap"
+    },
+    {
+      "name": "admin-read-protection",
+      "ok": true,
+      "detail": "aggregate reporting is admin-only"
+    },
+    {
+      "name": "server-day-derived",
+      "ok": true,
+      "detail": "server derives observation day; metric contract contains no path/principal field"
+    },
+    {
+      "name": "candid-bindings",
+      "ok": true,
+      "detail": "frontend bindings include additive metrics API"
+    },
+    {
+      "name": "aggregate-payload-minimal",
+      "ok": true,
+      "detail": "browser aggregate payload exposes only event/locale/entry/cohortDay"
+    },
+    {
+      "name": "query-stripped-local",
+      "ok": true,
+      "detail": "local diagnostic path strips query/hash"
+    },
+    {
+      "name": "semantic-entry-sanitized",
+      "ok": true,
+      "detail": "semantic entries are bounded/sanitized before queueing"
+    },
+    {
+      "name": "offline-queue",
+      "ok": true,
+      "detail": "bounded best-effort queue survives temporary offline state"
+    },
+    {
+      "name": "bridge-mounted",
+      "ok": true,
+      "detail": "site-wide first-party aggregate bridge mounted"
+    },
+    {
+      "name": "session-denominator",
+      "ok": true,
+      "detail": "one aggregate session start per browser session"
+    },
+    {
+      "name": "activation-cohort",
+      "ok": true,
+      "detail": "first usable analysis/training completion establishes local activation cohort"
+    },
+    {
+      "name": "honest-retention-windows",
+      "ok": true,
+      "detail": "D7/D30 labels match explicit observation windows"
+    },
+    {
+      "name": "sign-in-attempts-separated",
+      "ok": true,
+      "detail": "navigation records attempts, not premature successes"
+    },
+    {
+      "name": "sign-in-success-confirmed",
+      "ok": true,
+      "detail": "success only follows authenticated state after an attempt"
+    },
+    {
+      "name": "valid-import-only",
+      "ok": true,
+      "detail": "paste and remote imports count only when valid games exist"
+    },
+    {
+      "name": "analysis-start-result-separated",
+      "ok": true,
+      "detail": "analysis start and usable completion are separate"
+    },
+    {
+      "name": "mistake-save-explicit",
+      "ok": true,
+      "detail": "mistake save counts only after stored positions exist"
+    },
+    {
+      "name": "trainer-lifecycle-hooks",
+      "ok": true,
+      "detail": "trainer exposes reveal/abandon lifecycle without chess payload"
+    },
+    {
+      "name": "training-outcomes-separated",
+      "ok": true,
+      "detail": "failed/revealed/abandoned/completed drill outcomes are distinct"
+    },
+    {
+      "name": "localized-landing-attribution",
+      "ok": true,
+      "detail": "localized SEO landings carry safe semantic page ID and locale"
+    },
+    {
+      "name": "admin-dashboard",
+      "ok": true,
+      "detail": "noindex account surface exposes admin-only aggregate funnel"
+    },
+    {
+      "name": "privacy-disclosure",
+      "ok": true,
+      "detail": "privacy page describes aggregate scope and windows"
+    },
+    {
+      "name": "no-new-public-route",
+      "ok": true,
+      "detail": "reporting reuses noindex account surface; no indexable analytics route added"
+    }
+  ]
+}
+\n===== node scripts/phase5-monetization-audit.mjs =====
+[phase5-audit] PASS: Free/Premium entitlement gate remains authoritative
+[phase5-audit] PASS: provider request is consent/config/path gated
+[phase5-audit] PASS: real AdSense request surface exists
+[phase5-audit] PASS: approved provider origin and explicit CMP gate are present
+[phase5-audit] PASS: source does not fabricate or commit a publisher id
+[phase5-audit] PASS: private/core product path denylist is present
+[phase5-audit] PASS: privacy disclosure explains advertising boundary
+[phase5-audit] PASS: learn articles have an editorial placement
+[phase5-audit] PASS: research notes have an editorial placement
+[phase5-audit] PASS: localized editorial pages have selective placements
+[phase5-audit] PASS: admin funnel exposes aggregate ad eligibility/request counters
+[phase5-audit] PASS: historical Phase 36 placeholder-only guardrail is narrowly superseded by explicit Phase 5 integration
+[phase5-audit] PASS: play/analyze/train remain ad-slot free
+[phase5-audit] PASS: frontend analytics includes ad_slot_eligible
+[phase5-audit] PASS: backend aggregate metric includes ad_slot_eligible
+[phase5-audit] PASS: frontend analytics includes ad_request_started
+[phase5-audit] PASS: backend aggregate metric includes ad_request_started
+[phase5-audit] PASS: frontend analytics includes ad_request_failed
+[phase5-audit] PASS: backend aggregate metric includes ad_request_failed
+[phase5-audit] PASS: folded metrics migration initializes the current aggregate schema within Caffeine check-limit=1
+[phase5-audit] PASS: package exposes Phase 5 source audit
+[phase5-audit] PASS: production build contains config, seller-record and Phase 5 gates
+[phase5-audit] PASS: ad configuration example exists
+[phase5-audit] PASS: ads.txt generator emits the Google seller-record shape from the configured publisher id
+[phase5-audit] PASS — 24/24 monetization checks passed.
+\n===== node scripts/phase7-search-mobile-audit.mjs =====
+{
+  "phase": 7,
+  "checks": 143,
+  "passed": 143,
+  "failed": 0,
+  "failures": []
+}
+\n===== node scripts/phase47-seo-audit.mjs --source-only =====
+[multilingual] PASS 4 published locales / 96 localized URLs / 24 semantic clusters dynamically discovered
+[multilingual] PASS locale metadata, BCP-47, prefixes and directions valid
+[multilingual] PASS published records complete, uniquely localized and approval-gated
+[multilingual] PASS terminology registry covers every published locale
+[multilingual] PASS canonical + reciprocal hreflang graph consistent
+[multilingual] PASS dynamic locale sitemaps + robots consistent
+[multilingual] PASS routing/generation locale-count independent
+[multilingual] PASS — source registry-driven SEO audit
+\n===== node scripts/phase48h-production-audit.mjs =====
+{
+  "status": "PASS",
+  "phase": "48H",
+  "checks": 18,
+  "abstractions": [
+    "CorpusRepository",
+    "CorpusIndex",
+    "CorpusStorageAdapter",
+    "CorpusRuntimeCache",
+    "CorpusManifest"
+  ],
+  "storageBackends": [
+    "HTTP_OBJECT",
+    "ICP_SHARDED",
+    "MIGRATING"
+  ],
+  "failureIsolation": true,
+  "versionAwareCaching": true,
+  "heavyCorpusInNormalBuild": false,
+  "bulkCorpusBundled": false,
+  "largestAllowedSourceFileBytes": 26214400,
+  "scannedApplicationAndToolingBytes": 8052708
+}
+\n===== node scripts/phase8-final-production-audit.mjs --source-only =====
+[phase8-final] PASS release-runner: strict Caffeine/build/live/device evidence chain is present
+[phase8-final] PASS stable-baseline: 1899 byte predecessor baseline retained
+[phase8-final] PASS migration-history: October 5 folded metrics migration retained for real upgrade check
+[phase8-final] PASS url-inventory: 336 unique public URLs preserved
+[phase8-final] PASS capability-honesty: corpus tier NONE; 100M claim=false
+[phase8-final] PASS pwa-boundary: private product routes excluded from runtime cache
+[phase8-final] PASS ads-honesty: no fabricated publisher id committed
+[phase8-final] PASS evidence-template: manual/runtime fields default to unproven
+[phase8-final] PASS 8/8
+
+FINAL: source audit suite PASS

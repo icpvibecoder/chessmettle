@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "phase": "48B",
+  "revision": "phase48b-offline-corpus-ingestion-2026-10-03",
+  "scope": "offline corpus ingestion architecture and tooling only",
+  "bulkCorpusBundled": false,
+  "full10mIngestionRun": false,
+  "productionShardTargetGames": 75000,
+  "productionShardRangeGames": [50000, 100000],
+  "pipeline": {
+    "streamZstd": true,
+    "streamPgn": true,
+    "legalityValidation": "existing ChessAnvil game-controller rules",
+    "filtering": true,
+    "normalization": true,
+    "contentDeduplication": true,
+    "positionHash": "SHA256(normalized four-field FEN)",
+    "ecoOpeningTags": "PGN headers with optional external prefix map",
+    "positionStatistics": true,
+    "openingStatistics": true,
+    "sqliteCheckpointing": true,
+    "resume": true,
+    "deterministicShardOutput": true,
+    "perShardChecksums": "SHA256",
+    "externalOutputRequired": true
+  },
+  "ratingBuckets": ["<1200", "1200–1599", "1600–1899", "1900–2199", "2200–2399", "2400+"],
+  "timeControlBuckets": ["classical", "rapid", "blitz", "bullet", "other"],
+  "output": ["manifest.json", "upload-manifest.json", "games/", "positions/", "openings/", "evaluations/", "puzzles/"],
+  "fixtureEvidence": {
+    "sourceGames": 5,
+    "accepted": 2,
+    "rejected": 3,
+    "rejections": {
+      "bot_filtered": 1,
+      "duplicate": 1,
+      "illegal_or_unparseable_move": 1
+    },
+    "plainPgnPass": true,
+    "zstdStreamingPass": true,
+    "resumePass": true,
+    "deterministicCleanRerunPass": true,
+    "resumedHashesEqualUninterruptedHashes": true
+  },
+  "preservation": {
+    "phase48aSourceAudit": "PASS",
+    "phase47SourceAudit": "PASS",
+    "phase47ProtectedHashes": "PASS",
+    "stockfishIntegrity": "PASS",
+    "deploymentBaseline": "PASS",
+    "finalReleaseSourceAudit": "PASS"
+  },
+  "validation": {
+    "pass": 15,
+    "review": 5,
+    "block": 0,
+    "reviewReasons": [
+      "pnpm unavailable for full workspace typecheck",
+      "pnpm unavailable for Biome",
+      "pnpm unavailable for full Vitest suite",
+      "pnpm unavailable for Vite production build",
+      "Caffeine CLI unavailable"
+    ]
+  }
+}

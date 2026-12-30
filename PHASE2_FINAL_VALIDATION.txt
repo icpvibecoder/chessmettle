@@ -1,0 +1,38 @@
+CHESSANVIL PHASE 2 — MULTILINGUAL HTML + SEO OUTPUT REPAIR
+Date: 2026-10-04
+
+IMPLEMENTATION STATUS: PASS
+FULL PRODUCTION CERTIFICATION: REVIEW
+BLOCK: 0 source/static-output repair blockers
+
+PASS
+- Confirmed and removed fragile assumed-empty-root localized replacement
+- Pristine static document renderer used for localized pages and 404
+- Vite final-output ordering: public prerender -> localized prerender -> forbidden/security/deployment/performance gates
+- Official package build explicitly reruns final localized SEO/security/performance/deployment checks
+- 96/96 localized output H1 values exactly match registry
+- 96/96 localized pages carry semantic-page + locale identity
+- 96/96 localized pages carry exactly one page-specific JSON-LD graph
+- 0 inherited English homepage page-schema instances in localized output smoke
+- 96/96 localized pages expose same-locale static links
+- Generated 404 has genuine error body, no canonical, no hreflang, no JSON-LD
+- Phase 47 source registry audit PASS
+- Phase 47 built-output static smoke audit PASS
+- Phase 1 release-integrity audit PASS (10/10)
+- Real .old stable baseline audit PASS
+- SEO/activation/retention repair audit PASS
+- Security source/static-output smoke PASS
+- Forbidden-host static-output smoke PASS
+- Phase 48H source architecture audit PASS
+- TypeScript 5.8.3 parser/transpile: 359 implementation TS/TSX files, 0 syntax errors
+
+REVIEW
+- Full pnpm TypeScript project check: project dependency toolchain unavailable here
+- Biome: project dependency toolchain unavailable here
+- Full Vitest: project dependency toolchain unavailable here
+- Real Vite production build: Vite project dependency unavailable here
+- Caffeine check/build: CLI unavailable here
+- Deployed HTTP true-404/canonical/hreflang/schema crawl: requires deployed origin
+
+STATIC OUTPUT EVIDENCE BASIS
+The emitted-output checks above used a minimal Vite-compatible shell containing CSS/module tags plus the real ChessAnvil public and multilingual generators. This reproduces the exact two-generator interaction that caused the audit defect, but is not substituted for a real dependency-backed Vite production build.

@@ -1,0 +1,27 @@
+# ChessMettle
+> Strategic. Resilient. Precise. Local-first chess intelligence and evidence-led training.
+
+ChessMettle is a privacy-focused chess training platform. Core calculation, game history and training evidence stay on the device. Optional Internet Identity account sync is available.
+
+## Key sections
+- /learn — practical chess lessons (rules, strategy, pawn structures, endgames)
+- /openings — opening guides with plans
+- /endgames — endgame training
+- /tools — PGN/FEN utilities, ELO calculators, position analyzer, opening finder
+- /analysis — free browser Stockfish analysis
+- /play/computer — play vs local Stockfish
+- /puzzles — tactical training
+
+## High-value content
+- /learn/backward-pawn — detailed guide to backward pawns
+- /learn/what-is-stalemate — stalemate rules and practical avoidance
+- /learn/zugzwang — zugzwang meaning and endgame use
+- /learn/how-castling-works — complete castling rules
+- /learn/pawn-promotion-rules — promotion and underpromotion
+- Tool pages: opening-finder, pgn-editor, elo-calculator, pgn-to-fen
+
+## Structured data
+Most public pages emit JSON-LD (Article, FAQPage, BreadcrumbList, Organization, WebSite).
+
+## Crawling notes
+Static HTML shells are prerendered for all public routes so content is available without JavaScript. Sitemaps at /sitemap.xml.

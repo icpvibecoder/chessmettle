@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "phase": 45,
+  "revision": "major-engine-strength-release-2026-10-02",
+  "source_environment": {
+    "full_stockfish_vendor_attempted": true,
+    "full_stockfish_vendor_status": "REVIEW",
+    "full_stockfish_vendor_reason": "api.github.com DNS resolution failed with EAI_AGAIN; no full asset was fabricated or marked acquired",
+    "native_stockfish_binary_present": false,
+    "python_chess_present": false,
+    "production_dist_present": false,
+    "pnpm_present": false,
+    "caffeine_cli_executed": false
+  },
+  "pass": [
+    "Phase45 major-engine source audit",
+    "Objective-engine call-path audit",
+    "Phase40-44 compatibility audit: 101 protected files byte-identical plus sole required AnalysisPage Phase45 overlay",
+    "Phase37-39 source feature audit",
+    "Provider/training manifest honesty audit",
+    "Training/runtime follow-up audit",
+    "Quick/Lite Stockfish asset integrity",
+    "Caffeine deployment baseline source audit",
+    "Final release source audit",
+    "Phase45 core TypeScript compile",
+    "Python syntax checks for Phase45 scripts",
+    "Shell syntax checks for validator/native build script",
+    "One hard Maximum-review abort deadline with final unrestricted-search reserve",
+    "Optional native Stockfish gateway/client/deployment source path",
+    "Bounded legal teacher/self-play generation source path"
+  ],
+  "review": [
+    "Full Stockfish 19 single/multithread JS/WASM assets and live UCI activation",
+    "Deployed Maximum cross-origin isolation/SharedArrayBuffer smoke",
+    "Optional native Stockfish gateway live runtime and trusted-proxy deployment",
+    "Lc0 BT4-it332-or-measured-compatible artifact/runtime/inference",
+    "Maia-3 79M/23M/5M artifact/runtime/calibration",
+    "Native installed Syzygy in-search coverage and actual hit evidence",
+    "Stage A/B NNUE training and real .nnue export/native-WASM parity",
+    "Audited Stockfish binpack acquisition and generated teacher corpus",
+    "SPSA execution and independent short/target/long balanced validation",
+    "Full-vs-Lite and hybrid/native/custom-vs-full equal-resource benchmarks",
+    "Built-dist security/SEO, Biome, full regressions, production build, caffeine check/build",
+    "Android cold/warm startup, cancellation, memory, battery and thermal qualification",
+    "Expert-reviewed benchmark corpus and controlled player trials",
+    "Competitor parity or superiority"
+  ],
+  "block": [
+    "ChessMimic commercial artifact/teacher/distillation use without separate permission",
+    "Promoting an experimental objective challenger before the full official Stockfish champion is operational and qualification evidence passes",
+    "Calling registry/config/source-only adapters operational inference",
+    "Averaging/voting incompatible engine/model scores or allowing human likelihood to prune objective candidates",
+    "Automatic private-data upload, billable provisioning, public Fishtest submission or silent external-service activation",
+    "Fabricated training, benchmark counts, Elo gains, runtime evidence or competitor superiority"
+  ],
+  "historical_compatibility": {
+    "phase40_44_manifest_rewritten": false,
+    "phase40_44_exact_files": 101,
+    "phase40_44_intentional_overlay": "src/frontend/src/pages/AnalysisPage.tsx",
+    "overlay_reason": "Major Engine Strength Release requires propagation of real PGN/FEN history context and engine provenance through the existing analysis UI",
+    "historical_phase40_44_audit_status": "REVIEW",
+    "historical_phase40_44_audit_reason": "its embedded byte-hash gate predates the explicitly required AnalysisPage integration overlay"
+  },
+  "evidence_logs": "phase45-major-evidence/logs/"
+}

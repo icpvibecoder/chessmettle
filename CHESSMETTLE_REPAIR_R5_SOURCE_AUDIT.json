@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-10-31T22:24:24.390Z",
+  "pass": true,
+  "checks": [
+    {
+      "name": "priority Learn examples carry validation metadata",
+      "pass": true
+    },
+    {
+      "name": "priority Learn set contains at least 20 worked lessons",
+      "pass": true
+    },
+    {
+      "name": "R5 content trust audit exists",
+      "pass": true
+    },
+    {
+      "name": "support accepts a configured mailbox",
+      "pass": true
+    },
+    {
+      "name": "support accepts a configured HTTPS channel",
+      "pass": true
+    },
+    {
+      "name": "unconfigured support preserves a local report",
+      "pass": true
+    },
+    {
+      "name": "production support state is described honestly",
+      "pass": true
+    },
+    {
+      "name": "performance evidence records current Core Web Vitals fields",
+      "pass": true
+    },
+    {
+      "name": "performance evidence records first-task and engine readiness",
+      "pass": true
+    },
+    {
+      "name": "performance evidence stays out of normal player UI",
+      "pass": true
+    },
+    {
+      "name": "bundle report uses a live generation timestamp",
+      "pass": true
+    },
+    {
+      "name": "bundle report includes gzip evidence",
+      "pass": true
+    },
+    {
+      "name": "bundle report says device evidence is still required",
+      "pass": true
+    },
+    {
+      "name": "editorial policy describes build-time content verification",
+      "pass": true
+    },
+    {
+      "name": "English localized Play landing has distinct editorial intent",
+      "pass": true,
+      "detail": {
+        "enPlayTitle": "Play, review and train from one chess game"
+      }
+    },
+    {
+      "name": "direct interactive Play title remains product-action focused",
+      "pass": true
+    },
+    {
+      "name": "R4 rebrand/deployment audit remains retained",
+      "pass": true
+    },
+    {
+      "name": "R1-R3 repair gates remain retained",
+      "pass": true
+    },
+    {
+      "name": "real prior stable backend baseline remains present",
+      "pass": true
+    },
+    {
+      "name": "R5 device-evidence audit exists",
+      "pass": true
+    },
+    {
+      "name": "R5 launch validator ships with the candidate",
+      "pass": true
+    }
+  ]
+}

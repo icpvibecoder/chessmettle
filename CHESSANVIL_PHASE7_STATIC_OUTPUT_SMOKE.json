@@ -1,0 +1,30 @@
+{
+  "en_passant": {
+    "path": "learn/what-is-en-passant/index.html",
+    "bytes": 6346,
+    "worked": true,
+    "editorial": true
+  },
+  "london": {
+    "path": "openings/london-system/index.html",
+    "bytes": 6000,
+    "worked": true,
+    "editorial": true
+  },
+  "sicilian": {
+    "path": "openings/sicilian-defense/index.html",
+    "bytes": 6212,
+    "worked": true,
+    "editorial": true
+  },
+  "fr_feature": {
+    "path": "fr/fonctionnalites/chess-mri/index.html",
+    "bytes": 6517,
+    "editorial": true
+  },
+  "localized_count": 96,
+  "legacy_leaf_urls": 240,
+  "unique_total_expected": 336,
+  "generated_visitor_phase_hits": [],
+  "generated_visitor_phase_hit_count": 0
+}

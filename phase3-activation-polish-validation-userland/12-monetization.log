@@ -1,0 +1,25 @@
+[phase5-audit] PASS: Free/Premium entitlement gate remains authoritative
+[phase5-audit] PASS: provider request is consent/config/path gated
+[phase5-audit] PASS: real AdSense request surface exists
+[phase5-audit] PASS: approved provider origin and explicit CMP gate are present
+[phase5-audit] PASS: source does not fabricate or commit a publisher id
+[phase5-audit] PASS: private/core product path denylist is present
+[phase5-audit] PASS: privacy disclosure explains advertising boundary
+[phase5-audit] PASS: learn articles have an editorial placement
+[phase5-audit] PASS: research notes have an editorial placement
+[phase5-audit] PASS: localized editorial pages have selective placements
+[phase5-audit] PASS: admin funnel exposes aggregate ad eligibility/request counters
+[phase5-audit] PASS: historical Phase 36 placeholder-only guardrail is narrowly superseded by explicit Phase 5 integration
+[phase5-audit] PASS: play/analyze/train remain ad-slot free
+[phase5-audit] PASS: frontend analytics includes ad_slot_eligible
+[phase5-audit] PASS: backend aggregate metric includes ad_slot_eligible
+[phase5-audit] PASS: frontend analytics includes ad_request_started
+[phase5-audit] PASS: backend aggregate metric includes ad_request_started
+[phase5-audit] PASS: frontend analytics includes ad_request_failed
+[phase5-audit] PASS: backend aggregate metric includes ad_request_failed
+[phase5-audit] PASS: folded metrics migration initializes the current aggregate schema within Caffeine check-limit=1
+[phase5-audit] PASS: package exposes Phase 5 source audit
+[phase5-audit] PASS: production build contains config, seller-record and Phase 5 gates
+[phase5-audit] PASS: ad configuration example exists
+[phase5-audit] PASS: ads.txt generator emits the Google seller-record shape from the configured publisher id
+[phase5-audit] PASS — 24/24 monetization checks passed.

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://chessmettle.com/tools/elo-calculator</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/rating-change-calculator</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/performance-rating</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/pgn-viewer</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/pgn-editor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/fen-viewer</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/fen-editor</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/opening-finder</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/position-analyzer</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/chess-clock</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/fen-validator</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/pgn-validator</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/pgn-cleaner</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/pgn-to-fen</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/move-sequence-visualizer</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/material-calculator</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/coordinate-trainer</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/notation-trainer</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/pawn-structure-identifier</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/endgame-type-identifier</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/position-complexity-estimator</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/position-dna-inspector</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://chessmettle.com/tools/passed-pawn-analyzer</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>

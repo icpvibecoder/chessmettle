@@ -1,0 +1,5 @@
+{
+  "schemaVersion":1,"corpusVersion":"phase48e-fixture-v1","transformVersion":"phase48e-v1","createdAt":"2026-10-03T00:00:00Z","zstdLevel":3,
+  "puzzles":{"sourceId":"lichess-puzzles","datasetVersion":"fixture","retrievedAt":"2026-10-03T00:00:00Z","license":"CC0-1.0","maxRecords":10,"shardRecords":2,"minimumPopularity":-100,"minimumPlays":0},
+  "evaluations":{"sourceId":"lichess-evaluations","datasetVersion":"fixture","retrievedAt":"2026-10-03T00:00:00Z","license":"CC0-1.0","maxRecords":10,"shardRecords":2,"minimumDepth":16,"positionFrequencyFile":null,"allowUnprioritizedForTesting":true,"minimumEncounterCount":0,"deterministicBackgroundSamplePermille":1000}
+}

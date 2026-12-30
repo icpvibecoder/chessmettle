@@ -1,0 +1,50 @@
+{
+  "phase": 45,
+  "schema": 2,
+  "package": "stockfish.js",
+  "version": "19.0.0",
+  "tag": "v19.0.0",
+  "releaseCommit": "9cb3e50",
+  "upstreamCommit": "official-stockfish/Stockfish@edb0d9d",
+  "license": "GPL-3.0",
+  "acquisitionMode": "github-release",
+  "nnuePackaging": "embedded in upstream Stockfish.js full WASM; runtime records the engine-advertised EvalFile/default network identifier instead of assuming a network name",
+  "generatedAt": "2026-10-07T14:11:21.544Z",
+  "assets": {
+    "stockfish-19-single.js": {
+      "bytes": 21315,
+      "sha256": "72772f8bdd7353e4e24245d946bb831f56bcccf02fa16a779c1b92a6c00e5cc2",
+      "publishedDigest": "sha256:72772f8bdd7353e4e24245d946bb831f56bcccf02fa16a779c1b92a6c00e5cc2",
+      "source": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.0/stockfish-19-single.js",
+      "variant": "full-single"
+    },
+    "stockfish-19-single.wasm": {
+      "bytes": 99102793,
+      "sha256": "8725c26572762617fd96b2ea83ff130e6640b85815890d682bf8c49db0820721",
+      "publishedDigest": "sha256:8725c26572762617fd96b2ea83ff130e6640b85815890d682bf8c49db0820721",
+      "source": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.0/stockfish-19-single.wasm",
+      "variant": "full-single"
+    },
+    "stockfish-19.js": {
+      "bytes": 32718,
+      "sha256": "227b9317cb8fc347da722b3f6694c5f57eafe17842a8a1afbfe08c3aeeae5671",
+      "publishedDigest": "sha256:227b9317cb8fc347da722b3f6694c5f57eafe17842a8a1afbfe08c3aeeae5671",
+      "source": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.0/stockfish-19.js",
+      "variant": "full-multi"
+    },
+    "stockfish-19.wasm": {
+      "bytes": 99065439,
+      "sha256": "e0ef90031a310479e5b0c3692a9839118ed785535c306252e68ed3300a45b02d",
+      "publishedDigest": "sha256:e0ef90031a310479e5b0c3692a9839118ed785535c306252e68ed3300a45b02d",
+      "source": "https://github.com/nmrugg/stockfish.js/releases/download/v19.0.0/stockfish-19.wasm",
+      "variant": "full-multi"
+    },
+    "Copying.txt": {
+      "bytes": 35821,
+      "sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+      "publishedDigest": null,
+      "source": "preserved verified Stockfish.js v19 GPL notice",
+      "variant": "license"
+    }
+  }
+}

@@ -1,0 +1,1224 @@
+{
+  "generated": "2026-09-30",
+  "count": 174,
+  "routes": [
+    {
+      "path": "/",
+      "title": "ChessMettle — Strategic. Resilient. Precise.",
+      "description": "Local-first chess training and analysis.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/play/computer",
+      "title": "Play Chess vs Computer — Local Stockfish, Private & Free",
+      "description": "Play a full game against the browser-based Stockfish engine. No account required, games stay on your device, then send the finished game straight into analysis and personalized training.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/analysis",
+      "title": "Chess Analysis Tool — Stockfish Review of Your Games",
+      "description": "Paste a PGN or FEN for free browser-side Stockfish analysis. See critical mistakes, evaluation swings and best lines, then turn the positions into targeted practice. Local-first and private.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/puzzles",
+      "title": "Chess puzzles and tactical training",
+      "description": "Train tactical calculation with curated legal positions, daily practice, difficulty sets and local progress.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/puzzles/daily",
+      "title": "Daily chess puzzle",
+      "description": "Solve the current ChessMettle daily tactical position and build a local training streak.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/puzzles/beginner",
+      "title": "Beginner chess puzzles",
+      "description": "Practice foundational checks, captures, forks and mating patterns with approachable tactical positions.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/puzzles/intermediate",
+      "title": "Intermediate chess puzzles",
+      "description": "Train multi-move tactical ideas, overloaded defenders and forcing sequences at an intermediate level.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/puzzles/advanced",
+      "title": "Advanced chess puzzles",
+      "description": "Calculate sharper tactical positions with deeper forcing lines and less obvious first moves.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/openings",
+      "title": "Chess openings and interactive opening trainer",
+      "description": "Study major chess openings, understand the plans behind the moves, and practice key lines on an interactive board.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/endgames",
+      "title": "Chess endgames and interactive endgame training",
+      "description": "Practice opposition, key squares, rook endings, basic mates and essential conversion techniques.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/learn",
+      "title": "Learn chess: rules, strategy and practical improvement",
+      "description": "Read concise chess lessons on rules, tactics, pawn structure, planning, endgames and decision-making.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/tactics",
+      "title": "Chess tactics: patterns and practice",
+      "description": "Train forks, pins, skewers, deflection, zwischenzug, mating nets and other tactical patterns with diagrams and recognition drills.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/tools",
+      "title": "Free chess tools: ratings, PGN, FEN and board utilities",
+      "description": "Use transparent chess tools for rating estimates, PGN/FEN work, Stockfish analysis, notation and board vision.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/games",
+      "title": "Interactive chess model games and pattern studies",
+      "description": "Replay short legal model games and tactical studies with original ChessMettle commentary and links to related training.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/privacy",
+      "title": "ChessMettle privacy",
+      "description": "How ChessMettle handles local training data, optional Internet Identity accounts and cloud progress.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/security",
+      "title": "ChessMettle security",
+      "description": "Security principles for ChessMettle accounts, Internet Identity, caller-bound cloud data and responsible reporting.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/chess-rules",
+      "title": "Chess rules reference",
+      "description": "A practical ChessMettle reference to castling, en passant, promotion, checkmate, stalemate, repetition and draw rules.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/chess-terms",
+      "title": "Chess terms and glossary",
+      "description": "Plain-English definitions of practical chess terms, from fianchetto and gambit to fortress and underpromotion.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/data",
+      "title": "ChessMettle chess datasets",
+      "description": "Download versioned ChessMettle opening reference data in CSV or JSON with methodology, provenance, limitations and citation guidance.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/resources",
+      "title": "ChessMettle chess resources",
+      "description": "Chess rules, glossary, downloadable opening data, tools, model studies and analysis methodology in one reference hub.",
+      "category": "core",
+      "type": "website"
+    },
+    {
+      "path": "/pawn-structures",
+      "title": "Chess pawn structures: plans, breaks and piece placement",
+      "description": "Study major chess pawn structures with recognition cues, plans for both sides, thematic pawn breaks, piece placement and training questions.",
+      "category": "structures",
+      "type": "website"
+    },
+    {
+      "path": "/research",
+      "title": "ChessMettle research notes and reproducible chess methods",
+      "description": "Read transparent ChessMettle research notes on position similarity, tactical taxonomy, endgame learning, search convergence and training transfer.",
+      "category": "research",
+      "type": "website"
+    },
+    {
+      "path": "/learn/how-castling-works",
+      "title": "How Castling Works in Chess: Complete Rules & Common Mistakes",
+      "description": "Complete guide to castling rules: kingside and queenside, the three attacked-square conditions, when it is illegal, and practical opening tips.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-stalemate",
+      "title": "What Is Stalemate in Chess? Rules, Examples & How to Avoid It",
+      "description": "Stalemate is a draw when the player to move has no legal move and is not in check. Learn the exact rules, how it differs from checkmate, common endgame traps, and practical ways to avoid or force it.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/can-a-pawn-move-backwards",
+      "title": "Can a pawn move backwards?",
+      "description": "No. Learn exactly how pawns move, capture, promote and use en passant.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/chess-board-setup",
+      "title": "Chess board setup",
+      "description": "Set up a chess board correctly: light square on the right, queens on their own colours, and pawns on the second and seventh ranks.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/chess-notation-basics",
+      "title": "Chess notation basics",
+      "description": "Read algebraic chess notation: piece letters, captures, checks, castling and promotions.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-a-fork-in-chess",
+      "title": "What is a fork in chess?",
+      "description": "Learn how forks attack two or more targets at once and why knights are especially dangerous forking pieces.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-a-pin-in-chess",
+      "title": "What is a pin in chess?",
+      "description": "Understand absolute and relative pins and how to exploit or break them.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/king-and-pawn-opposition",
+      "title": "Opposition in king and pawn endings",
+      "description": "Learn direct opposition and why one square of king placement can decide a pawn ending.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-en-passant",
+      "title": "What is en passant?",
+      "description": "Understand the special pawn capture, exactly when it is legal, and why the right disappears after one move.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/pawn-promotion-rules",
+      "title": "Pawn Promotion Rules in Chess: Choices, Underpromotion & Examples",
+      "description": "A pawn that reaches the last rank must promote. Learn the legal choices, why underpromotion is sometimes best, and common tactical uses of promotion.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/check-vs-checkmate",
+      "title": "Check vs Checkmate in Chess: Key Differences Explained",
+      "description": "Clear explanation of check versus checkmate, why one is a threat and the other ends the game, with examples and rules.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/threefold-repetition",
+      "title": "Threefold repetition in chess",
+      "description": "Learn the chess threefold repetition rule, what makes a position identical, how to claim a draw, and when repetition becomes automatic.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/fifty-move-rule",
+      "title": "The fifty-move rule",
+      "description": "Learn how the fifty-move draw counter works and which moves reset it.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/insufficient-material",
+      "title": "What is insufficient material?",
+      "description": "Learn the common positions where checkmate is impossible and the game is drawn.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/can-king-capture-a-piece",
+      "title": "Can the King Capture Pieces in Chess? Rules & Examples",
+      "description": "Yes. Learn exactly when a king can capture an enemy piece, the safety rules that apply, and common situations where the capture is illegal.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/can-you-castle-out-of-check",
+      "title": "Can You Castle Out of Check? Rules & Common Mistakes",
+      "description": "No. Learn why castling is illegal while in check, which squares are tested, and how the rule is applied in practice.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/can-you-castle-through-check",
+      "title": "Can you castle through check?",
+      "description": "No. The king may not cross an attacked square while castling, even if the destination itself is safe.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/stalemate-vs-checkmate",
+      "title": "Stalemate versus checkmate",
+      "description": "Compare the two no-move endings and learn the single question that separates a draw from a win.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-a-skewer-in-chess",
+      "title": "What is a skewer in chess?",
+      "description": "Learn the line-piece tactic that attacks a valuable piece first and wins the piece behind it.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-a-discovered-attack",
+      "title": "What is a discovered attack?",
+      "description": "Understand how moving one piece can uncover an attack from another piece behind it.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-deflection-in-chess",
+      "title": "Deflection in chess",
+      "description": "Learn how a defender can be forced away from the square, piece or line it must protect.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-attraction-in-chess",
+      "title": "Attraction in chess",
+      "description": "Learn the tactic of drawing a piece onto a square where another combination works.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/removal-of-defender",
+      "title": "Removal of the defender",
+      "description": "Understand how to eliminate the piece holding a tactical position together.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/back-rank-mate",
+      "title": "Back-rank mate",
+      "description": "Learn why trapped kings and unguarded back ranks create one of chess's most common mating patterns.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-zwischenzug",
+      "title": "What is zwischenzug?",
+      "description": "Learn the in-between move: a forcing move inserted before an apparently automatic recapture or reply.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-overloading",
+      "title": "Overloading in chess",
+      "description": "Understand what happens when one defender is responsible for too many important jobs.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/what-is-a-passed-pawn",
+      "title": "What is a passed pawn?",
+      "description": "Learn what makes a pawn passed and why connected and protected passers can dominate an endgame.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/isolated-pawn",
+      "title": "What is an isolated pawn?",
+      "description": "Understand isolated pawns, the squares around them, and why they can be both a weakness and a source of activity.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/doubled-pawns",
+      "title": "Doubled pawns explained",
+      "description": "Learn why doubled pawns can be weak, when they open useful files, and why structure matters more than appearance.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/backward-pawn",
+      "title": "Backward Pawn in Chess: Definition, Weaknesses & How to Attack It",
+      "description": "Learn to identify a backward pawn, understand the weak square in front of it, and build practical plans to attack or defend this common chess pawn structure.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/open-file",
+      "title": "What is an open file?",
+      "description": "Learn how rooks use files with no pawns and why entry squares matter more than occupying the file alone.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/semi-open-file",
+      "title": "What is a semi-open file?",
+      "description": "Understand files containing pawns of only one colour and how rooks use them to attack pawn weaknesses.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/chess-outpost",
+      "title": "What is an outpost in chess?",
+      "description": "Learn why a protected square that enemy pawns cannot challenge can become a permanent home for a piece.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/weak-squares",
+      "title": "Weak squares in chess",
+      "description": "Understand what makes a square weak and why pawn moves can create permanent holes.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/rook-on-seventh-rank",
+      "title": "Rook on the seventh rank",
+      "description": "Learn why a rook deep on the opponent's second rank can attack pawns and restrict the king at once.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/king-safety",
+      "title": "King safety in chess",
+      "description": "Learn how pawn cover, open lines and piece activity determine whether a king is actually safe.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/piece-development",
+      "title": "Chess development principles",
+      "description": "Understand why early moves usually bring pieces toward useful squares instead of moving the same piece repeatedly.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/center-control",
+      "title": "Controlling the center",
+      "description": "Learn the difference between occupying central squares with pawns and controlling them with pieces.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/tempo-in-chess",
+      "title": "What is a tempo in chess?",
+      "description": "Understand a tempo as one move of time and why forcing the opponent to waste moves can decide an opening or attack.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/initiative-in-chess",
+      "title": "The initiative in chess",
+      "description": "Learn what it means to keep making threats that force the opponent to respond.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/zugzwang",
+      "title": "Zugzwang in Chess: Meaning, Examples & How to Use It",
+      "description": "Zugzwang is a position where any legal move worsens your situation. Learn why it appears so often in endgames, classic patterns, and how to force or escape it.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/triangulation-in-chess",
+      "title": "Triangulation in chess",
+      "description": "Learn how a king can use three moves to return to a related position while transferring the move to the opponent.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/rook-endgame-principles",
+      "title": "Rook endgame principles",
+      "description": "Use activity, king position and pawn structure to make better decisions in the most common technical endings.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/queen-endgame-basics",
+      "title": "Queen endgame basics",
+      "description": "Learn the priorities of king safety, perpetual checks and passed pawns when queens remain on the board.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/knight-vs-bishop",
+      "title": "Knight versus bishop",
+      "description": "Compare the strengths of knights and bishops through pawn structure, square colour and the number of targets on the board.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/opposite-colored-bishops",
+      "title": "Opposite-coloured bishops",
+      "description": "Learn why bishops on opposite colours can increase drawing chances in endings but strengthen attacks with queens present.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/rook-vs-minor-piece",
+      "title": "Rook versus minor piece",
+      "description": "Understand the material and positional factors when a rook faces a bishop or knight.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/bishop-pair",
+      "title": "The bishop pair",
+      "description": "Learn why two bishops can be a long-term advantage and when a knight can still outperform them.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/space-advantage",
+      "title": "Space advantage in chess",
+      "description": "Understand how advanced pawns can give your pieces more room while restricting the opponent.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/prophylaxis-in-chess",
+      "title": "Prophylaxis in chess",
+      "description": "Learn to ask what your opponent wants before choosing your own improving move.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/exchange-good-pieces",
+      "title": "When to exchange pieces",
+      "description": "Use activity, king safety and endgame structure to decide whether a trade helps rather than following a slogan.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/pawn-breaks",
+      "title": "Pawn breaks in chess",
+      "description": "Learn how pawn advances challenge a structure, open lines and change which pieces are strong.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/candidate-moves",
+      "title": "How to choose candidate moves",
+      "description": "Build a calculation habit by identifying a small set of serious moves before calculating deeply.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/blunder-check",
+      "title": "The blunder check",
+      "description": "Use a short safety scan before committing a move to reduce one-move tactical errors.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/loose-pieces",
+      "title": "Loose pieces drop off",
+      "description": "Learn why undefended pieces create tactical opportunities even when they are not currently attacked.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/minor-piece-outside-pawn-chain",
+      "title": "Developing bishops outside the pawn chain",
+      "description": "Understand why a bishop is often developed before a central pawn move locks it behind its own structure.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/when-to-trade-queens",
+      "title": "When should you trade queens?",
+      "description": "Use king safety, material, initiative and the resulting endgame to decide whether a queen exchange helps.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/bishop-on-long-diagonal",
+      "title": "Bishops on long diagonals",
+      "description": "Learn how bishops control long diagonals, when a fianchetto bishop becomes powerful, and how pawn breaks, exchanges and tactics change its influence.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/learn/rook-lift",
+      "title": "Rook Lift in Chess: How It Works and When to Use It",
+      "description": "Learn what a rook lift is, why players use it to join an attack, and how to prepare the lift safely. Practical guide with common mistakes.",
+      "category": "learn",
+      "type": "article"
+    },
+    {
+      "path": "/openings/sicilian-defense",
+      "title": "Sicilian Defense: moves, plans and trainer",
+      "description": "Black answers 1.e4 with ...c5, fighting for d4 from the flank and creating an asymmetrical game.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/french-defense",
+      "title": "French Defense: moves, plans and trainer",
+      "description": "After 1.e4 e6, Black builds a resilient center and prepares ...d5.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/caro-kann",
+      "title": "Caro-Kann Defense: moves, plans and trainer",
+      "description": "Black supports ...d5 with ...c6, aiming for a sound center and a usable light-squared bishop.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/ruy-lopez",
+      "title": "Ruy Lopez: moves, plans and trainer",
+      "description": "White pressures the knight on c6 after 1.e4 e5 2.Nf3 Nc6 3.Bb5, building long-term pressure on the center.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/italian-game",
+      "title": "Italian Game: moves, plans and trainer",
+      "description": "White develops rapidly with Bc4 and targets f7 while keeping flexible central options.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/queens-gambit",
+      "title": "Queen’s Gambit: moves, plans and trainer",
+      "description": "With 1.d4 d5 2.c4, White challenges Black's central pawn and seeks lasting space.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/london-system",
+      "title": "London System: moves, plans and trainer",
+      "description": "White develops the dark-squared bishop early and builds a stable d4-e3-c3 structure.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/kings-indian-defense",
+      "title": "King’s Indian Defense: moves, plans and trainer",
+      "description": "Black allows White space in the center, then attacks it with ...e5 or ...c5 and dynamic piece play.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/nimzo-indian",
+      "title": "Nimzo-Indian Defense: moves, plans and trainer",
+      "description": "Black pins the c3 knight with ...Bb4 and fights for the center through piece pressure rather than immediate occupation.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/english-opening",
+      "title": "English Opening: moves, plans and trainer",
+      "description": "White begins with 1.c4, controlling d5 from the flank and keeping several central structures available.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/scandinavian-defense",
+      "title": "Scandinavian Defense: moves, plans and trainer",
+      "description": "Black immediately challenges e4 with 1...d5, accepting early queen activity in exchange for a direct central confrontation.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/pirc-defense",
+      "title": "Pirc Defense: moves, plans and trainer",
+      "description": "Black lets White build a broad center and prepares to undermine it with piece pressure and pawn breaks.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/dutch-defense",
+      "title": "Dutch Defense: moves, plans and trainer",
+      "description": "Black answers 1.d4 with ...f5, claiming e4 and accepting kingside looseness for active play.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/sicilian-defense/najdorf",
+      "title": "Najdorf Variation: moves, plans and trainer",
+      "description": "Black uses ...a6 to control b5 and prepare flexible queenside expansion.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/sicilian-defense/dragon",
+      "title": "Dragon Variation: moves, plans and trainer",
+      "description": "Black fianchettos the dark-squared bishop and aims it at the long diagonal.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/french-defense/advance",
+      "title": "French Advance: moves, plans and trainer",
+      "description": "White closes the center with e5 and gains space while Black attacks the pawn chain.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/french-defense/exchange",
+      "title": "French Exchange: moves, plans and trainer",
+      "description": "White exchanges on d5, producing a symmetrical structure where development and piece activity matter.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/caro-kann/advance",
+      "title": "Caro-Kann Advance: moves, plans and trainer",
+      "description": "White gains space with e5; Black challenges the center while keeping a healthy structure.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/caro-kann/classical",
+      "title": "Caro-Kann Classical: moves, plans and trainer",
+      "description": "Black develops the light bishop before ...e6 after exchanging the e4 pawn.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/ruy-lopez/berlin",
+      "title": "Ruy Lopez Berlin: moves, plans and trainer",
+      "description": "Black develops ...Nf6 immediately and challenges White’s e4 pawn before committing the d-pawn.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/ruy-lopez/exchange",
+      "title": "Ruy Lopez Exchange: moves, plans and trainer",
+      "description": "White exchanges bishop for knight on c6 and accepts the bishop pair trade to damage Black’s pawn structure.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/italian-game/giuoco-piano",
+      "title": "Giuoco Piano: moves, plans and trainer",
+      "description": "Both sides develop bishops actively while White prepares c3 and d4.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/italian-game/two-knights",
+      "title": "Two Knights Defense: moves, plans and trainer",
+      "description": "Black develops ...Nf6 and invites sharper play against f7 and the center.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/queens-gambit/declined",
+      "title": "Queen’s Gambit Declined: moves, plans and trainer",
+      "description": "Black supports d5 with ...e6 and develops into a resilient central structure.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/queens-gambit/accepted",
+      "title": "Queen’s Gambit Accepted: moves, plans and trainer",
+      "description": "Black accepts the c4 pawn but usually returns it to complete development.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/london-system/classical-setup",
+      "title": "London Classical Setup: moves, plans and trainer",
+      "description": "White establishes Bf4, Nf3 and e3 before deciding on c4 or e4.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/london-system/early-c5",
+      "title": "London versus early ...c5: moves, plans and trainer",
+      "description": "Black challenges the London center with ...c5 before White completes the usual setup.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/kings-indian-defense/classical",
+      "title": "King’s Indian Classical: moves, plans and trainer",
+      "description": "Both sides complete development before Black challenges White’s broad center with ...e5.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/kings-indian-defense/samisch",
+      "title": "Sämisch Variation: moves, plans and trainer",
+      "description": "White supports e4 with f3, building a large center and flexible kingside structure.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/nimzo-indian/classical",
+      "title": "Nimzo-Indian Classical: moves, plans and trainer",
+      "description": "White uses Qc2 to support e4 and avoid immediate structural damage on c3.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/nimzo-indian/rubinstein",
+      "title": "Nimzo-Indian Rubinstein: moves, plans and trainer",
+      "description": "White builds with e3 and Bd3, accepting that Black may exchange on c3.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/english-opening/four-knights",
+      "title": "English Four Knights: moves, plans and trainer",
+      "description": "Both sides develop knights naturally while keeping several pawn structures available.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/english-opening/symmetrical",
+      "title": "Symmetrical English: moves, plans and trainer",
+      "description": "Black mirrors c4 with ...c5, producing a flexible battle over d4 and d5.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/scandinavian-defense/qa5",
+      "title": "Scandinavian ...Qa5: moves, plans and trainer",
+      "description": "Black recaptures on d5 with the queen and retreats to a5 after Nc3 gains tempo.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/scandinavian-defense/modern-nf6",
+      "title": "Modern Scandinavian: moves, plans and trainer",
+      "description": "Black delays queen recapture and develops ...Nf6 against the d5 pawn.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/pirc-defense/classical",
+      "title": "Pirc Classical: moves, plans and trainer",
+      "description": "White develops Nf3 while Black fianchettos and waits to challenge the center.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/pirc-defense/austrian-attack",
+      "title": "Pirc Austrian Attack: moves, plans and trainer",
+      "description": "White supports e5 with f4 and claims more central and kingside space.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/dutch-defense/leningrad",
+      "title": "Dutch Leningrad: moves, plans and trainer",
+      "description": "Black combines ...f5 with a kingside fianchetto for dynamic control of e4.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/openings/dutch-defense/stonewall",
+      "title": "Dutch Stonewall: moves, plans and trainer",
+      "description": "Black builds pawns on f5, e6 and d5, accepting dark-square weaknesses for a strong e4 outpost.",
+      "category": "openings",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/king-pawn-vs-king",
+      "title": "King and Pawn vs King: interactive endgame trainer",
+      "description": "The basic pawn ending teaches king activity, opposition and promotion races.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/opposition",
+      "title": "Opposition: interactive endgame trainer",
+      "description": "Opposition is the geometry of forcing the enemy king to yield a critical square.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/key-squares",
+      "title": "Key Squares: interactive endgame trainer",
+      "description": "A pawn can often promote if its king reaches one of the critical squares in front of it.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/rook-vs-king",
+      "title": "Rook vs King: interactive endgame trainer",
+      "description": "The rook and king coordinate to shrink the defending king's box before delivering mate.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/queen-vs-king",
+      "title": "Queen vs King: interactive endgame trainer",
+      "description": "The queen restricts the king quickly, but your own king must join before mate.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/lucena-position",
+      "title": "Lucena Position: interactive endgame trainer",
+      "description": "The Lucena is the essential winning rook-and-pawn technique: build a bridge to shield the king from checks.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/philidor-position",
+      "title": "Philidor Position: interactive endgame trainer",
+      "description": "The Philidor is a core defensive rook-ending setup that keeps the attacking king off the sixth rank.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/rook-pawn-endings",
+      "title": "Rook and Pawn Endings: interactive endgame trainer",
+      "description": "Activity matters more than material counting in many rook endings.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/endgames/basic-mating-patterns",
+      "title": "Basic Mating Patterns: interactive endgame trainer",
+      "description": "Pattern recognition makes simple winning positions automatic and prevents accidental stalemate.",
+      "category": "endgames",
+      "type": "article"
+    },
+    {
+      "path": "/tools/elo-calculator",
+      "title": "Elo calculator",
+      "description": "Uses the standard Elo expectation curve and a configurable K-factor. Enter your rating, the opponent’s rating and the result to see the expected score and the rating change. Planning tool only — not an official federation rating service.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/rating-change-calculator",
+      "title": "Rating change calculator",
+      "description": "Enter opponent ratings and results to estimate the cumulative change from the standard Elo formula with one K-factor.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/performance-rating",
+      "title": "Performance rating estimator",
+      "description": "Uses the inverse logistic Elo curve with average opposition rating. Extreme 0% and 100% scores are clipped because a finite performance rating cannot represent them exactly.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/pgn-viewer",
+      "title": "PGN viewer",
+      "description": "Paste a PGN to inspect its tags and move sequence before sending it to the full Stockfish analysis board.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/pgn-editor",
+      "title": "PGN editor",
+      "description": "A lightweight browser editor for game tags and movetext. Paste or type a PGN, fix headers, and check that the moves replay cleanly before sending the game to Stockfish analysis. Validation uses the same chess rules engine as the rest of ChessMettle.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/fen-viewer",
+      "title": "FEN viewer",
+      "description": "Read side to move, castling rights, en-passant target, clocks and piece count from a Forsyth-Edwards Notation string.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/fen-editor",
+      "title": "FEN editor",
+      "description": "Edit side to move, castling rights, en-passant square and move clocks while preserving the board placement from a valid FEN.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/opening-finder",
+      "title": "Opening finder",
+      "description": "Enter coordinate moves such as e2e4 c7c5 g1f3. ChessMettle compares the sequence with its curated opening lines and shows the matching family plus key plans. Useful for reviewing your own games or building a repertoire.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/position-analyzer",
+      "title": "Position analyzer",
+      "description": "Load a FEN, inspect the board, and ask the same browser-side Stockfish engine used elsewhere in ChessMettle for an evaluation and principal variation.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/chess-clock",
+      "title": "Chess clock",
+      "description": "Run a local two-sided clock for casual over-the-board practice. The timer stays on this device and does not affect ChessMettle ratings.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/fen-validator",
+      "title": "FEN validator",
+      "description": "Validates Forsyth-Edwards Notation more strictly than a simple parser and explains common structural problems.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/pgn-validator",
+      "title": "PGN validator",
+      "description": "Paste a PGN and verify that its SAN move sequence can be replayed legally by the same rules engine used in analysis.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/pgn-cleaner",
+      "title": "PGN cleaner",
+      "description": "Creates a clean main-line copy for study while preserving the parsed tag roster and legal SAN sequence.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/pgn-to-fen",
+      "title": "PGN to FEN converter",
+      "description": "Paste a PGN, step to the desired ply, and export the resulting FEN. Ideal for creating study positions, loading into the position analyzer, or sharing a specific moment from a game.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/move-sequence-visualizer",
+      "title": "Move sequence visualizer",
+      "description": "Enter UCI-style moves such as e2e4 e7e5 g1f3 and inspect the legal position reached after each move.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/material-calculator",
+      "title": "Chess material calculator",
+      "description": "Summarizes White and Black material using transparent pawn-unit values. Positional compensation is deliberately not converted into a fake number.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/coordinate-trainer",
+      "title": "Chess coordinates trainer",
+      "description": "A lightweight local drill for board vision. No score leaves the browser unless future account sync is explicitly enabled.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/notation-trainer",
+      "title": "Chess notation trainer",
+      "description": "Short interactive questions cover captures, checks, mate, castling and promotion without pretending to replace full game notation study.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/pawn-structure-identifier",
+      "title": "Pawn structure identifier",
+      "description": "Paste a legal FEN and ChessMettle's deterministic structure engine reports the pawn family, open and semi-open files, isolated and doubled pawns, passed pawns, weak squares and transformation signals.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/endgame-type-identifier",
+      "title": "Endgame type identifier",
+      "description": "Counts remaining queens, rooks, bishops, knights and pawns to describe the endgame family without pretending that material class alone determines the result.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/position-complexity-estimator",
+      "title": "Chess position complexity estimator",
+      "description": "Uses open files, weak squares, passed pawns, outposts and ChessMettle's deterministic forcing-density signal to produce an inspectable complexity estimate rather than an opaque score.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/position-dna-inspector",
+      "title": "Position DNA inspector",
+      "description": "Shows phase, material signature, pawn-file skeletons, king zones, structural family and open-file features used by ChessMettle's local Position DNA system.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/tools/passed-pawn-analyzer",
+      "title": "Passed pawn analyzer",
+      "description": "Analyzes a FEN with ChessMettle's local structure engine and lists detected passed pawns for both sides together with related structural signals.",
+      "category": "tools",
+      "type": "website"
+    },
+    {
+      "path": "/chess-terms/fianchetto",
+      "title": "Fianchetto: chess definition and practical use",
+      "description": "A fianchetto develops a bishop to g2 or b2 for White, or g7 or b7 for Black, usually after moving the adjacent knight pawn one square.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/gambit",
+      "title": "Gambit: chess definition and practical use",
+      "description": "A gambit deliberately offers material, usually a pawn, in exchange for development, central control, open lines or initiative.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/battery",
+      "title": "Battery: chess definition and practical use",
+      "description": "A battery places two long-range pieces on the same line so one supports or amplifies the pressure of the other.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/exchange-sacrifice",
+      "title": "Exchange sacrifice: chess definition and practical use",
+      "description": "An exchange sacrifice gives up a rook for a bishop or knight to obtain positional or tactical compensation.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/pawn-chain",
+      "title": "Pawn chain: chess definition and practical use",
+      "description": "A pawn chain is a connected diagonal line of pawns in which each pawn supports the one in front of it.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/clearance-sacrifice",
+      "title": "Clearance sacrifice: chess definition and practical use",
+      "description": "A clearance sacrifice gives material to vacate a square, file, rank or diagonal for another piece.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/underpromotion",
+      "title": "Underpromotion: chess definition and practical use",
+      "description": "Underpromotion means promoting a pawn to a rook, bishop or knight instead of a queen.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/perpetual-check",
+      "title": "Perpetual check: chess definition and practical use",
+      "description": "Perpetual check is a practical description for a sequence of repeated checks from which the king cannot escape without allowing repetition.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/fortress",
+      "title": "Fortress: chess definition and practical use",
+      "description": "A fortress is a defensive setup that cannot be broken by normal progress despite a material disadvantage.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/chess-terms/rook-behind-passed-pawn",
+      "title": "Rook behind the passed pawn: chess definition and practical use",
+      "description": "A classic rook-endgame rule is to place a rook behind a passed pawn, whether the pawn is yours or your opponent’s.",
+      "category": "reference",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/isolated-queen-pawn",
+      "title": "Isolated queen pawn: plans, pawn breaks and piece placement",
+      "description": "A central d-pawn without friendly c- or e-pawns. It can provide space and activity, but it also becomes a fixed target when pieces are exchanged.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/carlsbad-structure",
+      "title": "Carlsbad pawn structure: plans, pawn breaks and piece placement",
+      "description": "A classic queenside structure in which one side often uses a minority attack while the other seeks central or kingside play.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/hanging-pawns",
+      "title": "Hanging pawns: plans, pawn breaks and piece placement",
+      "description": "Adjacent pawns, usually on c4 and d4, with no neighboring b- or e-pawns. They control space and can advance, but may become targets if immobilized.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/maroczy-bind",
+      "title": "Maroczy Bind: plans, pawn breaks and piece placement",
+      "description": "A space-gaining structure with pawns commonly on c4 and e4 that restrains ...d5 and limits central counterplay.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/stonewall-structure",
+      "title": "Stonewall structure: plans, pawn breaks and piece placement",
+      "description": "A locked dark-square chain that grants space and attacking chances while leaving predictable light-square weaknesses.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/french-chain",
+      "title": "French pawn chain: plans, pawn breaks and piece placement",
+      "description": "A closed central chain in which each side usually attacks the base of the opponent's pawn chain rather than its strongest point.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/kings-indian-locked-center",
+      "title": "King's Indian locked center: plans, pawn breaks and piece placement",
+      "description": "A closed center where White usually gains queenside space while Black seeks kingside counterplay and a timed pawn storm.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/hedgehog-structure",
+      "title": "Hedgehog structure: plans, pawn breaks and piece placement",
+      "description": "A compact setup with pawns commonly on a6, b6, d6 and e6 that concedes space but preserves flexible breaks and counterplay.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/benoni-structure",
+      "title": "Benoni structure: plans, pawn breaks and piece placement",
+      "description": "An asymmetric center where White owns central space and Black seeks queenside activity and dynamic counterplay.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/scheveningen-structure",
+      "title": "Scheveningen structure: plans, pawn breaks and piece placement",
+      "description": "A flexible Sicilian center with Black pawns on d6 and e6, balancing central control against White's space and attacking chances.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/symmetrical-isolated-pawns",
+      "title": "Symmetrical isolated pawns: plans, pawn breaks and piece placement",
+      "description": "A balanced-looking structure in which matching isolated pawns can still create different piece activity and favorable transformation opportunities.",
+      "category": "structures",
+      "type": "article"
+    },
+    {
+      "path": "/pawn-structures/pawn-majority-endgame",
+      "title": "Queenside and kingside pawn majorities: plans, pawn breaks and piece placement",
+      "description": "Endgame structures in which each side owns a pawn majority on one wing and the race between creating passed pawns drives the plan.",
+      "category": "structures",
+      "type": "article"
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "name": "ChessMettle Opening Reference Dataset",
+  "version": "1.0.0",
+  "generated": "2026-09-30",
+  "methodology": "https://chessmettle.com/data",
+  "license": "Educational reference; see methodology and source notes on the canonical data page.",
+  "limitations": "Curated ChessMettle families and Phase 5 variations; not a complete ECO database.",
+  "records": [
+    {
+      "recordType": "family",
+      "eco": "B20–B99",
+      "family": "Sicilian Defense",
+      "variation": "",
+      "moves": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4",
+      "structure": "",
+      "motifs": "d5 break | c-file pressure | opposite-wing attacks",
+      "summary": "Black answers 1.e4 with ...c5, fighting for d4 from the flank and creating an asymmetrical game."
+    },
+    {
+      "recordType": "family",
+      "eco": "C00–C19",
+      "family": "French Defense",
+      "variation": "",
+      "moves": "e2e4 e7e6 d2d4 d7d5 b1c3",
+      "structure": "",
+      "motifs": "pawn-chain attack | ...c5 break | kingside space",
+      "summary": "After 1.e4 e6, Black builds a resilient center and prepares ...d5."
+    },
+    {
+      "recordType": "family",
+      "eco": "B10–B19",
+      "family": "Caro-Kann Defense",
+      "variation": "",
+      "moves": "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4",
+      "structure": "",
+      "motifs": "...c5 break | minor-piece exchanges | endgame structure",
+      "summary": "Black supports ...d5 with ...c6, aiming for a sound center and a usable light-squared bishop."
+    },
+    {
+      "recordType": "family",
+      "eco": "C60–C99",
+      "family": "Ruy Lopez",
+      "variation": "",
+      "moves": "e2e4 e7e5 g1f3 b8c6 f1b5",
+      "structure": "",
+      "motifs": "e5 pressure | c3-d4 center | queenside expansion",
+      "summary": "White pressures the knight on c6 after 1.e4 e5 2.Nf3 Nc6 3.Bb5, building long-term pressure on the center."
+    },
+    {
+      "recordType": "family",
+      "eco": "C50–C59",
+      "family": "Italian Game",
+      "variation": "",
+      "moves": "e2e4 e7e5 g1f3 b8c6 f1c4",
+      "structure": "",
+      "motifs": "f7 pressure | d4 break | kingside development",
+      "summary": "White develops rapidly with Bc4 and targets f7 while keeping flexible central options."
+    },
+    {
+      "recordType": "family",
+      "eco": "D06–D69",
+      "family": "Queen’s Gambit",
+      "variation": "",
+      "moves": "d2d4 d7d5 c2c4",
+      "structure": "",
+      "motifs": "minority attack | c-file | isolated queen's pawn",
+      "summary": "With 1.d4 d5 2.c4, White challenges Black's central pawn and seeks lasting space."
+    },
+    {
+      "recordType": "family",
+      "eco": "D02",
+      "family": "London System",
+      "variation": "",
+      "moves": "d2d4 d7d5 c1f4 g8f6 g1f3 e7e6 e2e3",
+      "structure": "",
+      "motifs": "Ne5 outpost | e4 break | kingside attack",
+      "summary": "White develops the dark-squared bishop early and builds a stable d4-e3-c3 structure."
+    },
+    {
+      "recordType": "family",
+      "eco": "E60–E99",
+      "family": "King’s Indian Defense",
+      "variation": "",
+      "moves": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6",
+      "structure": "",
+      "motifs": "...e5 break | kingside pawn storm | queenside space",
+      "summary": "Black allows White space in the center, then attacks it with ...e5 or ...c5 and dynamic piece play."
+    },
+    {
+      "recordType": "family",
+      "eco": "E20–E59",
+      "family": "Nimzo-Indian Defense",
+      "variation": "",
+      "moves": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4",
+      "structure": "",
+      "motifs": "pin on c3 | bishop pair | doubled c-pawns",
+      "summary": "Black pins the c3 knight with ...Bb4 and fights for the center through piece pressure rather than immediate occupation."
+    },
+    {
+      "recordType": "family",
+      "eco": "A10–A39",
+      "family": "English Opening",
+      "variation": "",
+      "moves": "c2c4 e7e5 b1c3 g8f6",
+      "structure": "",
+      "motifs": "d5 control | reversed Sicilian | queenside space",
+      "summary": "White begins with 1.c4, controlling d5 from the flank and keeping several central structures available."
+    },
+    {
+      "recordType": "family",
+      "eco": "B01",
+      "family": "Scandinavian Defense",
+      "variation": "",
+      "moves": "e2e4 d7d5 e4d5 d8d5 b1c3",
+      "structure": "",
+      "motifs": "development with tempo | central lead | queen exposure",
+      "summary": "Black immediately challenges e4 with 1...d5, accepting early queen activity in exchange for a direct central confrontation."
+    },
+    {
+      "recordType": "family",
+      "eco": "B07–B09",
+      "family": "Pirc Defense",
+      "variation": "",
+      "moves": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6",
+      "structure": "",
+      "motifs": "center undermining | fianchetto pressure | ...e5 break",
+      "summary": "Black lets White build a broad center and prepares to undermine it with piece pressure and pawn breaks."
+    },
+    {
+      "recordType": "family",
+      "eco": "A80–A99",
+      "family": "Dutch Defense",
+      "variation": "",
+      "moves": "d2d4 f7f5 g2g3 g8f6 f1g2",
+      "structure": "",
+      "motifs": "e4 control | kingside space | dark-square weaknesses",
+      "summary": "Black answers 1.d4 with ...f5, claiming e4 and accepting kingside looseness for active play."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B90",
+      "family": "Sicilian Defense",
+      "variation": "Najdorf Variation",
+      "moves": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6",
+      "structure": "Flexible Sicilian center with open c-file pressure",
+      "motifs": "d5 break | c-file pressure | opposite-wing attacks",
+      "summary": "Black uses ...a6 to control b5 and prepare flexible queenside expansion."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B70",
+      "family": "Sicilian Defense",
+      "variation": "Dragon Variation",
+      "moves": "e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 g7g6",
+      "structure": "Open Sicilian with a kingside fianchetto",
+      "motifs": "fianchetto pressure | d5 control | exchange sacrifice",
+      "summary": "Black fianchettos the dark-squared bishop and aims it at the long diagonal."
+    },
+    {
+      "recordType": "variation",
+      "eco": "C02",
+      "family": "French Defense",
+      "variation": "French Advance",
+      "moves": "e2e4 e7e6 d2d4 d7d5 e4e5 c7c5 c2c3 b8c6 g1f3",
+      "structure": "Locked pawn chain pointing toward the kingside",
+      "motifs": "pawn-chain attack | ...c5 break | kingside space",
+      "summary": "White closes the center with e5 and gains space while Black attacks the pawn chain."
+    },
+    {
+      "recordType": "variation",
+      "eco": "C01",
+      "family": "French Defense",
+      "variation": "French Exchange",
+      "moves": "e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 g1f3",
+      "structure": "Symmetrical central pawn structure",
+      "motifs": "open files | isolated pawn possibilities | piece activity",
+      "summary": "White exchanges on d5, producing a symmetrical structure where development and piece activity matter."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B12",
+      "family": "Caro-Kann Defense",
+      "variation": "Caro-Kann Advance",
+      "moves": "e2e4 c7c6 d2d4 d7d5 e4e5 c8f5 g1f3 e7e6",
+      "structure": "Closed center with White space and Black structural solidity",
+      "motifs": "...c5 break | space advantage | good bishop",
+      "summary": "White gains space with e5; Black challenges the center while keeping a healthy structure."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B18",
+      "family": "Caro-Kann Defense",
+      "variation": "Caro-Kann Classical",
+      "moves": "e2e4 c7c6 d2d4 d7d5 b1c3 d5e4 c3e4 c8f5 e4g3 f5g6",
+      "structure": "Sound structure with early bishop development",
+      "motifs": "minor-piece exchanges | endgame structure | h-file ideas",
+      "summary": "Black develops the light bishop before ...e6 after exchanging the e4 pawn."
+    },
+    {
+      "recordType": "variation",
+      "eco": "C67",
+      "family": "Ruy Lopez",
+      "variation": "Ruy Lopez Berlin",
+      "moves": "e2e4 e7e5 g1f3 b8c6 f1b5 g8f6 e1g1 f6e4",
+      "structure": "Open-game center with rapid piece pressure",
+      "motifs": "e4 pressure | central break | piece activity",
+      "summary": "Black develops ...Nf6 immediately and challenges White’s e4 pawn before committing the d-pawn."
+    },
+    {
+      "recordType": "variation",
+      "eco": "C68",
+      "family": "Ruy Lopez",
+      "variation": "Ruy Lopez Exchange",
+      "moves": "e2e4 e7e5 g1f3 b8c6 f1b5 a7a6 b5c6 d7c6",
+      "structure": "Black has doubled c-pawns but retains the bishop pair",
+      "motifs": "bishop pair | doubled pawns | endgame structure",
+      "summary": "White exchanges bishop for knight on c6 and accepts the bishop pair trade to damage Black’s pawn structure."
+    },
+    {
+      "recordType": "variation",
+      "eco": "C53",
+      "family": "Italian Game",
+      "variation": "Giuoco Piano",
+      "moves": "e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 c2c3 g8f6 d2d4 e5d4",
+      "structure": "Open center can emerge after c3-d4",
+      "motifs": "d4 break | f7 pressure | central development",
+      "summary": "Both sides develop bishops actively while White prepares c3 and d4."
+    },
+    {
+      "recordType": "variation",
+      "eco": "C57",
+      "family": "Italian Game",
+      "variation": "Two Knights Defense",
+      "moves": "e2e4 e7e5 g1f3 b8c6 f1c4 g8f6 f3g5 d7d5 e4d5",
+      "structure": "Sharp open-game structure",
+      "motifs": "f7 pressure | ...d5 break | forcing calculation",
+      "summary": "Black develops ...Nf6 and invites sharper play against f7 and the center."
+    },
+    {
+      "recordType": "variation",
+      "eco": "D35",
+      "family": "Queen’s Gambit",
+      "variation": "Queen’s Gambit Declined",
+      "moves": "d2d4 d7d5 c2c4 e7e6 b1c3 g8f6 c1g5",
+      "structure": "Tense d4-d5 center",
+      "motifs": "minority attack | c-file | isolated queen pawn",
+      "summary": "Black supports d5 with ...e6 and develops into a resilient central structure."
+    },
+    {
+      "recordType": "variation",
+      "eco": "D20",
+      "family": "Queen’s Gambit",
+      "variation": "Queen’s Gambit Accepted",
+      "moves": "d2d4 d7d5 c2c4 d5c4 g1f3 g8f6 e2e3 e7e6 f1c4",
+      "structure": "Open central files with temporary extra pawn on c4",
+      "motifs": "development tempo | central break | isolated pawn",
+      "summary": "Black accepts the c4 pawn but usually returns it to complete development."
+    },
+    {
+      "recordType": "variation",
+      "eco": "D02",
+      "family": "London System",
+      "variation": "London Classical Setup",
+      "moves": "d2d4 d7d5 c1f4 g8f6 g1f3 e7e6 e2e3 f8d6",
+      "structure": "Solid d4-e3 center with bishop outside the chain",
+      "motifs": "Ne5 outpost | e4 break | ...c5 break",
+      "summary": "White establishes Bf4, Nf3 and e3 before deciding on c4 or e4."
+    },
+    {
+      "recordType": "variation",
+      "eco": "D02",
+      "family": "London System",
+      "variation": "London versus early ...c5",
+      "moves": "d2d4 g8f6 c1f4 c7c5 e2e3 d7d5 g1f3 b8c6",
+      "structure": "Early central tension rather than a fixed setup",
+      "motifs": "central tension | ...c5 break | development",
+      "summary": "Black challenges the London center with ...c5 before White completes the usual setup."
+    },
+    {
+      "recordType": "variation",
+      "eco": "E90",
+      "family": "King’s Indian Defense",
+      "variation": "King’s Indian Classical",
+      "moves": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 g1f3 e8g8 f1e2 e7e5",
+      "structure": "White space versus Black kingside counterplay",
+      "motifs": "...e5 break | kingside pawn storm | queenside space",
+      "summary": "Both sides complete development before Black challenges White’s broad center with ...e5."
+    },
+    {
+      "recordType": "variation",
+      "eco": "E80",
+      "family": "King’s Indian Defense",
+      "variation": "Sämisch Variation",
+      "moves": "d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 e2e4 d7d6 f2f3",
+      "structure": "Broad center supported by f3",
+      "motifs": "center undermining | queenside expansion | king safety",
+      "summary": "White supports e4 with f3, building a large center and flexible kingside structure."
+    },
+    {
+      "recordType": "variation",
+      "eco": "E32",
+      "family": "Nimzo-Indian Defense",
+      "variation": "Nimzo-Indian Classical",
+      "moves": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 d1c2 e8g8",
+      "structure": "Pin on c3 with flexible central structure",
+      "motifs": "pin on c3 | bishop pair | central pressure",
+      "summary": "White uses Qc2 to support e4 and avoid immediate structural damage on c3."
+    },
+    {
+      "recordType": "variation",
+      "eco": "E41",
+      "family": "Nimzo-Indian Defense",
+      "variation": "Nimzo-Indian Rubinstein",
+      "moves": "d2d4 g8f6 c2c4 e7e6 b1c3 f8b4 e2e3 e8g8 f1d3 d7d5",
+      "structure": "Classical center with possible doubled c-pawns",
+      "motifs": "bishop pair | doubled pawns | d5 tension",
+      "summary": "White builds with e3 and Bd3, accepting that Black may exchange on c3."
+    },
+    {
+      "recordType": "variation",
+      "eco": "A28",
+      "family": "English Opening",
+      "variation": "English Four Knights",
+      "moves": "c2c4 e7e5 b1c3 g8f6 g1f3 b8c6",
+      "structure": "Flexible flank opening with central transpositions",
+      "motifs": "d5 control | reversed Sicilian | transpositions",
+      "summary": "Both sides develop knights naturally while keeping several pawn structures available."
+    },
+    {
+      "recordType": "variation",
+      "eco": "A34",
+      "family": "English Opening",
+      "variation": "Symmetrical English",
+      "moves": "c2c4 c7c5 g1f3 g8f6 b1c3 b8c6 g2g3 g7g6",
+      "structure": "Symmetrical flank structure",
+      "motifs": "d5 control | open files | queenside space",
+      "summary": "Black mirrors c4 with ...c5, producing a flexible battle over d4 and d5."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B01",
+      "family": "Scandinavian Defense",
+      "variation": "Scandinavian ...Qa5",
+      "moves": "e2e4 d7d5 e4d5 d8d5 b1c3 d5a5 d2d4",
+      "structure": "White development lead versus exposed queen",
+      "motifs": "development with tempo | queen exposure | central lead",
+      "summary": "Black recaptures on d5 with the queen and retreats to a5 after Nc3 gains tempo."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B01",
+      "family": "Scandinavian Defense",
+      "variation": "Modern Scandinavian",
+      "moves": "e2e4 d7d5 e4d5 g8f6 d2d4 f6d5 g1f3",
+      "structure": "Open center with rapid piece development",
+      "motifs": "central development | tempo | open files",
+      "summary": "Black delays queen recapture and develops ...Nf6 against the d5 pawn."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B08",
+      "family": "Pirc Defense",
+      "variation": "Pirc Classical",
+      "moves": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 g1f3 f8g7",
+      "structure": "White broad center versus fianchetto pressure",
+      "motifs": "fianchetto pressure | center undermining | ...e5 break",
+      "summary": "White develops Nf3 while Black fianchettos and waits to challenge the center."
+    },
+    {
+      "recordType": "variation",
+      "eco": "B09",
+      "family": "Pirc Defense",
+      "variation": "Pirc Austrian Attack",
+      "moves": "e2e4 d7d6 d2d4 g8f6 b1c3 g7g6 f2f4 f8g7 g1f3",
+      "structure": "Large White center with kingside ambitions",
+      "motifs": "e5 push | center undermining | king safety",
+      "summary": "White supports e5 with f4 and claims more central and kingside space."
+    },
+    {
+      "recordType": "variation",
+      "eco": "A87",
+      "family": "Dutch Defense",
+      "variation": "Dutch Leningrad",
+      "moves": "d2d4 f7f5 g2g3 g8f6 f1g2 g7g6 g1f3 f8g7 e1g1",
+      "structure": "Kingside space with dark-square commitments",
+      "motifs": "e4 control | fianchetto pressure | ...e5 break",
+      "summary": "Black combines ...f5 with a kingside fianchetto for dynamic control of e4."
+    },
+    {
+      "recordType": "variation",
+      "eco": "A90",
+      "family": "Dutch Defense",
+      "variation": "Dutch Stonewall",
+      "moves": "d2d4 f7f5 g1f3 g8f6 e2e3 e7e6 f1d3 d7d5 e1g1 f8d6",
+      "structure": "Fixed dark-square structure with e4 ambitions",
+      "motifs": "e4 outpost | dark-square weaknesses | kingside attack",
+      "summary": "Black builds pawns on f5, e6 and d5, accepting dark-square weaknesses for a strong e4 outpost."
+    }
+  ]
+}

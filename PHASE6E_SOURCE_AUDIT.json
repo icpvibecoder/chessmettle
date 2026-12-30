@@ -1,0 +1,47 @@
+{
+  "phase": "6E",
+  "generatedAt": "2026-10-05T19:21:44.720Z",
+  "mode": "source-only",
+  "expected": {
+    "projectId": "01a0eede-0034-73f9-b74b-97f65dbe4fde",
+    "origin": "https://chessanvil.com",
+    "indexableRoutes": 336,
+    "legacyIndexableRoutes": 240,
+    "multilingualLocalizedRoutes": 96,
+    "multilingualLocaleCount": 4,
+    "childSitemaps": 14
+  },
+  "checks": [
+    {
+      "name": "project-identity",
+      "status": "PASS",
+      "detail": "01a0eede-0034-73f9-b74b-97f65dbe4fde"
+    },
+    {
+      "name": "stable-baseline",
+      "status": "PASS",
+      "detail": "1899 bytes; 3 migrations"
+    },
+    {
+      "name": "stockfish",
+      "status": "PASS",
+      "detail": "19.0.0 lite-single; one JS loader + one WASM"
+    },
+    {
+      "name": "public-sitemaps",
+      "status": "PASS",
+      "detail": "14 child sitemaps; 336 unique URLs"
+    },
+    {
+      "name": "robots",
+      "status": "PASS",
+      "detail": "canonical sitemap declared; /404 excluded"
+    },
+    {
+      "name": "dist-release",
+      "status": "PASS",
+      "detail": "deferred until production build"
+    }
+  ],
+  "failures": []
+}

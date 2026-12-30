@@ -1,0 +1,177 @@
+{
+  "name": "chessanvil-tactical-motifs-v1",
+  "version": "1.0.0",
+  "generated_from": "ChessMettle curated public reference data",
+  "license_note": "Educational reference; see https://chessmettle.com/methodology",
+  "record_count": 24,
+  "records": [
+    {
+      "slug": "forks",
+      "title": "Chess forks",
+      "description": "A fork attacks two or more targets at once. Knights are famous for it, but pawns, queens and even kings can fork pieces.",
+      "recognition": "Scan for one move that attacks two loose or high-value targets at the same time.",
+      "defense": "Do not chase the first target you see; answer the forcing threat first and look for counterchecks."
+    },
+    {
+      "slug": "pins",
+      "title": "Chess pins",
+      "description": "A pin restricts a piece because moving it would expose a more valuable piece or the king behind it.",
+      "recognition": "Look along files, ranks and diagonals for a valuable piece sitting behind a blocker.",
+      "defense": "A relative pin can sometimes be broken tactically. Recalculate rather than treating every pinned piece as frozen."
+    },
+    {
+      "slug": "skewers",
+      "title": "Chess skewers",
+      "description": "A skewer attacks a valuable piece in front so that moving it exposes another target behind it.",
+      "recognition": "Look for a forcing check or attack on the front piece along a line.",
+      "defense": "If you are skewered, ask whether the front piece can move with tempo or create a stronger threat."
+    },
+    {
+      "slug": "discovered-attacks",
+      "title": "Discovered attacks",
+      "description": "A discovered attack appears when one piece moves away and uncovers an attack from a rook, bishop or queen behind it.",
+      "recognition": "Notice your own pieces that currently block a useful rook, bishop or queen line.",
+      "defense": "Before moving a blocker, check whether the exposed line also opens toward your own king or queen."
+    },
+    {
+      "slug": "double-attacks",
+      "title": "Double attacks",
+      "description": "A double attack creates two threats with one move. A fork is one form, but discovered attacks and simultaneous mating threats also qualify.",
+      "recognition": "After every forcing candidate, list every new attack it creates rather than stopping at the first one.",
+      "defense": "Look for forcing counterplay: checks, captures and direct threats can change the move order."
+    },
+    {
+      "slug": "back-rank-mates",
+      "title": "Back-rank mates",
+      "description": "A back-rank mate occurs when a rook or queen gives mate along the last rank while the king is boxed in by its own pawns.",
+      "recognition": "Check whether the enemy king has a flight square and whether the back rank is defended only tactically.",
+      "defense": "Create luft before the tactic lands, or keep enough control of the entry square."
+    },
+    {
+      "slug": "deflection",
+      "title": "Deflection tactics",
+      "description": "Deflection forces a defender away from the square, line or piece it must protect.",
+      "recognition": "Identify a defender with one critical job, then search for a forcing move that pulls it elsewhere.",
+      "defense": "Ask whether the defender can decline the deflection or counterattack with greater force."
+    },
+    {
+      "slug": "attraction",
+      "title": "Attraction tactics",
+      "description": "Attraction draws a piece, often the king, onto a square where another tactic becomes possible.",
+      "recognition": "Look for forcing captures or checks that make a valuable piece occupy a vulnerable square.",
+      "defense": "Before accepting a sacrifice, calculate what lines open after the forced recapture."
+    },
+    {
+      "slug": "removing-the-defender",
+      "title": "Removing the defender",
+      "description": "Removal of the defender eliminates or drives away the piece protecting a tactical target.",
+      "recognition": "Count defenders of the target and identify which one is essential.",
+      "defense": "Recalculate all recaptures; a target may have a second hidden defender."
+    },
+    {
+      "slug": "overloading",
+      "title": "Overloading",
+      "description": "A piece is overloaded when it must defend two important things and cannot maintain both duties after a forcing move.",
+      "recognition": "Find defenders protecting more than one tactical point.",
+      "defense": "Relieve overloaded pieces before the tactic appears by adding another defender or moving one target."
+    },
+    {
+      "slug": "interference",
+      "title": "Interference tactics",
+      "description": "Interference inserts a piece onto a line between a defender and the object it protects.",
+      "recognition": "Look for long-range defenders whose rook, bishop or queen line can be blocked.",
+      "defense": "Check whether the blocking piece can simply be captured without consequence."
+    },
+    {
+      "slug": "x-ray-attacks",
+      "title": "X-ray attacks",
+      "description": "An x-ray attack is pressure through an intervening piece toward a target farther along the same line.",
+      "recognition": "Trace rook, bishop and queen lines beyond the first occupied square.",
+      "defense": "When pieces line up with your king or queen, calculate exchanges before assuming the front blocker is enough."
+    },
+    {
+      "slug": "zwischenzug",
+      "title": "Zwischenzug tactics",
+      "description": "Zwischenzug is an in-between move played before an expected recapture, usually because a check or stronger threat changes the sequence.",
+      "recognition": "When a recapture looks automatic, pause and scan every forcing move first.",
+      "defense": "Do not play an in-between move merely because it is forcing; confirm the original material does not disappear."
+    },
+    {
+      "slug": "smothered-mate",
+      "title": "Smothered mate",
+      "description": "A smothered mate is delivered by a knight when the enemy king is surrounded by its own pieces and has no flight square.",
+      "recognition": "Look for a boxed king and a knight that can check without being captured.",
+      "defense": "Give the king luft early and watch sacrificial ideas that force friendly pieces around it."
+    },
+    {
+      "slug": "mating-nets",
+      "title": "Mating nets",
+      "description": "A mating net is a coordinated set of threats that steadily removes the kingâs safe squares even if mate is not immediate.",
+      "recognition": "Map the kingâs legal flight squares before calculating the final checking sequence.",
+      "defense": "Trade attacking pieces when safe, create a flight square, or return material to break the net."
+    },
+    {
+      "slug": "clearance",
+      "title": "Clearance tactics",
+      "description": "Clearance moves vacate a square, file, rank or diagonal so another piece can use it immediately.",
+      "recognition": "Ask whether one of your own pieces is blocking a stronger piece or a critical destination square.",
+      "defense": "If a piece moves only to clear a line, check whether the opponent gains a forcing reply during the transition."
+    },
+    {
+      "slug": "discovered-check",
+      "title": "Discovered check",
+      "description": "A discovered check happens when one piece moves away and uncovers a line attack on the king from a rook, bishop or queen behind it.",
+      "recognition": "Look for one of your pieces sitting between a line piece and the enemy king, then ask whether that blocker can move with tempo.",
+      "defense": "Notice alignment with your king before the blocker moves; sometimes the only defense is to break the line or move the king first."
+    },
+    {
+      "slug": "windmill",
+      "title": "Windmill tactics",
+      "description": "A windmill is a repeated discovered-check mechanism that lets the attacking piece collect material while the enemy king is forced back and forth.",
+      "recognition": "Look for a discovered check where the moving piece can repeatedly return to uncover another check.",
+      "defense": "Break the checking line, capture one of the coordinating pieces, or move toward a square that stops the repeated discovery."
+    },
+    {
+      "slug": "desperado",
+      "title": "Desperado tactics",
+      "description": "A desperado is a piece that is already doomed but uses a forcing capture or threat to gain material or improve the outcome before it is lost.",
+      "recognition": "When a piece cannot be saved, search for forcing captures, checks and exchanges before retreating or giving it up.",
+      "defense": "Do not assume a trapped or attacked piece is harmless; calculate its forcing options before choosing the recapture order."
+    },
+    {
+      "slug": "trapped-piece",
+      "title": "Trapped piece tactics",
+      "description": "A trapped-piece tactic wins material by taking away every safe retreat square from an enemy piece.",
+      "recognition": "Count the target piece's legal retreats and ask whether pawn moves or tempo attacks can remove the last safe squares.",
+      "defense": "Preserve retreat squares and avoid placing a valuable piece deep in enemy territory without an exit route."
+    },
+    {
+      "slug": "underpromotion",
+      "title": "Underpromotion tactics",
+      "description": "Underpromotion chooses a rook, bishop or knight instead of a queen because the lesser piece avoids stalemate or creates a unique tactical effect.",
+      "recognition": "When a pawn reaches the last rank, compare every legal promotion rather than assuming a queen is automatically best.",
+      "defense": "Calculate the promotion square and all resulting checks; the unusual promotion is often forced by concrete geometry."
+    },
+    {
+      "slug": "perpetual-check",
+      "title": "Perpetual check",
+      "description": "Perpetual check is a repeating sequence of checks that prevents the opponent from escaping and commonly secures a draw from a worse position.",
+      "recognition": "Map the king's available squares and ask whether the checking piece can repeat without being captured or blocked.",
+      "defense": "Seek a king route, interposition, queen trade or countercheck that breaks the cycle."
+    },
+    {
+      "slug": "stalemate-trick",
+      "title": "Stalemate tricks",
+      "description": "A stalemate trick deliberately removes a losing side's legal moves so that the game ends in a draw instead of a loss.",
+      "recognition": "In a nearly lost ending, count every legal move for the defending king and remaining pieces before making an automatic capture.",
+      "defense": "Keep at least one safe legal move available for the opponent until the final winning technique is secure."
+    },
+    {
+      "slug": "exchange-sacrifice",
+      "title": "Exchange sacrifice",
+      "description": "An exchange sacrifice gives a rook for a bishop or knight when activity, king safety, structure or a concrete tactic provides sufficient compensation.",
+      "recognition": "Look for cases where removing a key defender or destroying the pawn shield matters more than nominal material value.",
+      "defense": "Before accepting, evaluate the resulting king safety, dark or light squares, passed pawns and whether the attacking pieces gain forcing tempi."
+    }
+  ]
+}

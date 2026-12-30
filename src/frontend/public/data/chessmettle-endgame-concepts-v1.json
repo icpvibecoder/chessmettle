@@ -1,0 +1,69 @@
+{
+  "name": "chessanvil-endgame-concepts-v1",
+  "version": "1.0.0",
+  "generated_from": "ChessMettle curated public reference data",
+  "license_note": "Educational reference; see https://chessmettle.com/methodology",
+  "record_count": 10,
+  "records": [
+    {
+      "slug": "distant-opposition",
+      "name": "Distant opposition",
+      "summary": "A king-and-pawn technique in which kings are separated by an odd number of squares so that direct opposition can be reached after the opponent moves.",
+      "testQuestion": "If both kings approach the same critical file, who obtains direct opposition after the next king move?"
+    },
+    {
+      "slug": "triangulation",
+      "name": "Triangulation",
+      "summary": "Triangulation is a king maneuver that returns to the same square after three moves while forcing the opponent to move and lose the corresponding position.",
+      "testQuestion": "Can your king lose exactly one tempo while preserving every critical square?"
+    },
+    {
+      "slug": "zugzwang",
+      "name": "Zugzwang",
+      "summary": "Zugzwang is a position in which every legal move worsens the side to move, making move order itself a decisive resource.",
+      "testQuestion": "If the opponent could pass, would the position hold? If yes, can you force them to move without changing your own setup?"
+    },
+    {
+      "slug": "vancura-defense",
+      "name": "Vancura defense",
+      "summary": "A key rook-ending defensive method against a rook pawn on the sixth rank, using lateral rook checks and distance from the attacking king.",
+      "testQuestion": "Can the defending rook keep enough lateral distance to check without being attacked by the king?"
+    },
+    {
+      "slug": "rook-behind-passed-pawn",
+      "name": "Rook behind the passed pawn",
+      "summary": "A recurring rook-ending principle: rooks are often most active behind passed pawns, whether supporting their own pawn or attacking the opponent's.",
+      "testQuestion": "Does moving behind the passer increase rook activity, or does a more forcing active square exist?"
+    },
+    {
+      "slug": "cutting-off-the-king",
+      "name": "Cutting off the king",
+      "summary": "A rook can win valuable tempi by restricting the enemy king to a rank or file while the attacking king and pawn improve.",
+      "testQuestion": "Which rook placement removes the greatest number of useful king squares while keeping the rook safe?"
+    },
+    {
+      "slug": "outside-passed-pawn",
+      "name": "Outside passed pawn",
+      "summary": "A passed pawn far from the main pawn mass can distract the enemy king and create a decisive entry on the opposite wing.",
+      "testQuestion": "After the outside passer is stopped, whose king reaches the remaining pawns first?"
+    },
+    {
+      "slug": "connected-passed-pawns",
+      "name": "Connected passed pawns",
+      "summary": "Adjacent passed pawns can protect each other and force a defending piece into awkward blockades, but their advance must remain coordinated.",
+      "testQuestion": "Which pawn should advance first so the pair remains mutually supportive?"
+    },
+    {
+      "slug": "wrong-colored-bishop-rook-pawn",
+      "name": "Wrong-coloured bishop and rook pawn",
+      "summary": "A famous drawing mechanism occurs when the bishop cannot control the promotion corner of its rook pawn and the defending king reaches that corner.",
+      "testQuestion": "Does the bishop control the rook pawn's promotion square, and can the defending king reach the corner?"
+    },
+    {
+      "slug": "opposite-colored-bishops",
+      "name": "Opposite-coloured bishop endings",
+      "summary": "Opposite-coloured bishops often increase drawing chances because each bishop controls squares the other cannot contest directly.",
+      "testQuestion": "Can the stronger side create a second weakness on the opposite wing, or can the defender maintain one stable blockade?"
+    }
+  ]
+}

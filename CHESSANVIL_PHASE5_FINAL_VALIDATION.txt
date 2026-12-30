@@ -1,0 +1,49 @@
+CHESSANVIL PHASE 5 — ADVERTISING + MONETIZATION INFRASTRUCTURE
+
+SOURCE IMPLEMENTATION: PASS
+FULL PRODUCTION / PROVIDER CERTIFICATION: REVIEW
+LOCAL VALIDATOR: 17 PASS / 5 REVIEW / 0 BLOCK
+
+PASS
+- Real AdSense-capable responsive slot runtime implemented behind Free entitlement
+- Premium remains request-level ad-free
+- Provider loader is lazy and centralized
+- Enabled ads require valid publisher + all configured slot IDs
+- Enabled ads require explicit certified-CMP readiness gate
+- Enabled-but-incomplete configuration correctly fails closed
+- No real/fabricated publisher ID committed to source
+- Build-time ads.txt generator derives seller ID from the configured real publisher ID
+- Public editorial placements only; core Play/Analyze/Train remain slot-free
+- Defense-in-depth product/private path denylist
+- Native ad labels for current en/fr/ru/zh-Hans locales
+- Privacy advertising disclosure added
+- Aggregate ad eligibility/request/failure counters added without identity/chess payload
+- Append-only Phase 5 stable-state migration preserves Phase 4 aggregate rows at source level
+- Admin aggregate funnel includes monetization counters
+- Phase 5 source audit 24/24 PASS
+- Phase 36 compatibility PASS after narrow explicit provider supersession
+- Phase 1/2/3/4 regression audits PASS
+- Multilingual and SEO/activation/retention source audits PASS
+- Security source audit PASS with explicit ad-origin allowlist
+- Real .old deployment baseline PASS
+- Stockfish Lite integrity PASS
+- Phase48H external-corpus source gate PASS
+- TypeScript 5.8.3 syntax/transpile: 367 implementation TS/TSX files, 0 errors
+- Disabled ads.txt smoke PASS
+
+REVIEW
+- pnpm/project dependencies unavailable in this container
+- full TypeScript typecheck unavailable here
+- Biome unavailable here
+- Vitest dependency-backed suites unavailable here
+- real Vite production build unavailable here
+- Caffeine CLI unavailable here
+- Motoko stable migration / Candid regeneration must be proven by caffeine check --fix
+- real publisher ID/ad unit IDs were intentionally not invented
+- provider approval/site readiness not verified
+- certified CMP account configuration not verified
+- live ad request/fill/earnings not verified
+- live chessanvil.com/ads.txt not verified from this source build
+
+DECISION
+Phase 5 is source-ready and safe to carry forward. Do not enable VITE_ADS_ENABLED in production until real AdSense identifiers and the approved consent path are configured and the UserLAnd/Caffeine validator passes.

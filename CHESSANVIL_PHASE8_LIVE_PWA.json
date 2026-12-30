@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-10-04T13:39:04.804Z",
+  "origin": "https://chessanvil.com",
+  "status": "REVIEW",
+  "issues": [],
+  "review": [
+    "deployed origin is unreachable from this execution environment"
+  ],
+  "checks": {
+    "home": 0,
+    "manifest": 0,
+    "serviceWorker": 0,
+    "offline": 0,
+    "true404": 0,
+    "adsTxt": 0
+  }
+}

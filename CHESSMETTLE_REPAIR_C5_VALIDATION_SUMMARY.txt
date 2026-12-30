@@ -1,0 +1,51 @@
+ChessMettle Repair C5 — Release Qualification validation summary
+
+LOCAL / SOURCE QUALIFICATION
+- C5 source-contract audit: 32/32 PASS
+- C5 adversarial release probes: 16/16 PASS
+- C5 internal-domain semantic TypeScript check: PASS
+- Executable TS/TSX syntax sweep: 404 files / 0 syntax errors
+- C1 source: 22/22 PASS
+- C2 source/runtime: 22/22 + 22/22 PASS
+- C3 source/runtime: 30/30 + 29/29 PASS
+- C4 source/runtime: 24/24 + 8/8 PASS
+- R1 source/behavior: 32/32 + 19/19 PASS
+- R2 access/UX: 48/48 PASS
+- R3 release integrity: 42/42 PASS
+- R4 brand/deployment: 54/54 PASS
+- R5 content/launch: 276/276 + 21/21 PASS
+- Phase 8 source qualification: 8/8 PASS
+- Engine activation source audit: 15/15 PASS
+- Corpus/reference source audit: 20/20 PASS
+- Search/mobile: 143/143 PASS
+- Advertising configuration: PASS (disabled; no provider request)
+- Stockfish vendor asset integrity: PASS
+- Security source-only audit: PASS
+- Backend deployment/stable-baseline audit: PASS
+- Phase 6 production-claims audit: PASS fail-closed (production corpus=false, 100M=false, Deep/Maximum REVIEW)
+
+C5 RELEASE-SPECIFIC REPAIRS
+- Fixed the real adaptive-training ReviewPattern type widening that would fail TypeScript.
+- Fixed downstream C4 nullability consumers so unknown calculation/transfer metrics do not become invalid arithmetic or fabricated representation scores.
+- Added qualified conversion/defense opportunity denominators to new review-ledger records.
+- Fixed MultiPV WDL typing.
+- Replaced forbidden-host free-text substring matching with real endpoint/hostname parsing; benign “preview.”/“staging” prose no longer blocks builds while actual preview/staging/Caffeine/local endpoints still do.
+- Hardened Vitest matchMedia isolation so one test cannot poison later responsive tests after mock restoration/reset.
+- Added C5 source, adversarial, built-output, deployed-operator and release-status gates.
+- Added fail-closed browser/account/accessibility/PWA/persistence/support operator evidence requirements.
+- Bumped service-worker cache namespace to C5.
+
+PRODUCTION CERTIFICATION STATUS
+SOURCE_QUALIFIED_PRODUCTION_PENDING
+
+Not demonstrated in this environment:
+1. Fresh dependency-backed pnpm install/typecheck/Vitest/Biome/Vite build.
+   - Corepack cannot resolve registry.npmjs.org: getaddrinfo EAI_AGAIN.
+2. Fresh dist/ built-output C5 audit.
+3. Required physical-device LCP/INP/CLS + first-task/engine-ready evidence.
+4. R5 operator/runtime evidence PASS.
+5. C5 final deployed browser matrix, Internet Identity/account isolation, accessibility, PWA, persistence and support-delivery evidence PASS.
+6. Final deployed-origin live PWA/true-404 audit.
+7. Full Deep/Maximum/corpus/Lc0/Maia/Syzygy production qualification where those capabilities remain intentionally unclaimed.
+
+The included CHESSMETTLE_REPAIR_C5_VALIDATE_USERLAND.sh is the authoritative final production-certification runner. It fails closed until every required connected/live evidence gate passes.

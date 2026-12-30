@@ -1,0 +1,11 @@
+manifest_version = "0.1.0"
+
+[project]
+id = "01a0eede-0034-73f9-b74b-97f65dbe4fde"
+name = "ChessMettle"
+
+[workspace]
+include = [ "src/**" ]
+
+[canisters.frontend]
+depends_on = [ "backend" ]

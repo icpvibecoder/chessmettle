@@ -1,0 +1,16 @@
+[phase36] PASS phase-files: 8 Phase 36 source files present
+[phase36] PASS entitlements: FREE has all current features and ad eligibility; Premium is Coming Soon, ad-free, non-purchasable and billing-disabled
+[phase36] PASS ads: Phase 5 explicitly supersedes the placeholder-only rule with fail-closed provider/CMP/path gates while preserving Free-only entitlement eligibility
+[phase36] PASS landing: homepage carries product story, flagship systems, Phase 34/35 depth, onboarding, launch pricing and final CTA
+[phase36] PASS visual-performance: marketing visuals are CSS/SVG based and include reduced-motion fallback
+[phase36] PASS schema: Organization/WebSite/WebPage plus SoftwareApplication schema available for homepage
+[phase36] PASS navigation: Phase 36 product navigation, CTA and grouped footer are present without adding thin routes
+[phase36] PASS account: account surface reflects launch access, Premium Coming Soon and no automatic billing
+[phase36] PASS seo-product-funnel: opening, endgame and tactical reference pages hand off contextually into real product workflows
+[phase36] PASS analytics: privacy-conscious event contract covers Phase 36 funnel milestones without injecting a provider
+[phase36] PASS route-surface: no new public route is required; established 240-route SEO surface is preserved
+[phase36] PASS brand-assets: logo variants, favicon/app manifest, optimized visual and OG asset are present
+[phase36] PASS billing-guardrail: no checkout, payment SDK or automatic billing integration is present
+[phase36] PASS local-first: Phase 36 adds no required AI/LLM or WebSocket dependency
+[phase36] PASS caffeine-guardrail: protected Caffeine/ICP project structure remains present
+[phase36] PASS — source audit completed.

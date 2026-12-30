@@ -1,0 +1,4557 @@
+{
+  "schema": 2,
+  "phase": "LIVE_MULTILINGUAL",
+  "generatedAt": "2026-10-31T22:24:35.971Z",
+  "origin": "https://chessmettle.com",
+  "count": 96,
+  "semanticPageCount": 24,
+  "localeCount": 4,
+  "locales": [
+    {
+      "locale": "en",
+      "enabled": true,
+      "publicationState": "PUBLISHED",
+      "bcp47": "en",
+      "hreflang": "en",
+      "htmlLang": "en",
+      "urlPrefix": "en",
+      "dir": "ltr",
+      "ogLocale": "en_US",
+      "label": "English",
+      "nativeLabel": "English",
+      "seoApproved": true,
+      "chessAccuracyApproved": true,
+      "ui": {
+        "navigation": {
+          "product.play": {
+            "label": "Play",
+            "description": "Play a legal game, then turn it into training evidence."
+          },
+          "hub.analysis": {
+            "label": "Analyze",
+            "description": "Review critical decisions with objective engine evidence."
+          },
+          "hub.tactics": {
+            "label": "Tactics",
+            "description": "Train calculation and recurring tactical patterns."
+          },
+          "hub.openings": {
+            "label": "Openings",
+            "description": "Study plans, structures and repertoire decisions."
+          },
+          "hub.training": {
+            "label": "Training",
+            "description": "Build a personal improvement loop from your games."
+          },
+          "hub.features": {
+            "label": "Features",
+            "description": "Explore the ChessMettle intelligence stack."
+          }
+        },
+        "chrome": {
+          "primaryNav": "Primary",
+          "mobileNav": "Mobile",
+          "account": "Account",
+          "accountProgress": "Account & progress",
+          "signIn": "Sign in",
+          "signingIn": "Signing in…",
+          "playNow": "Play now",
+          "sections": "Sections",
+          "forge": "The forge",
+          "forgeBody": "Analysis, training and chess intelligence share one evidence system.",
+          "playComputer": "Play the computer",
+          "privacy": "Privacy",
+          "security": "Security",
+          "resources": "Resources",
+          "editorial": "Editorial",
+          "methodology": "Methodology",
+          "contact": "Contact",
+          "quickNav": "Quick product navigation",
+          "quickHome": "Home",
+          "quickPlay": "Play",
+          "quickAnalyze": "Analyze",
+          "quickTrain": "Train",
+          "quickIntelligence": "Intel",
+          "intelligence": "Intelligence",
+          "intelligenceCenter": "Intelligence Center",
+          "intelligenceDescription": "Open your personal chess intelligence and coaching tools.",
+          "referenceGames": "Reference Games",
+          "referenceDescription": "Compare positions with verified human-game evidence when available.",
+          "openMenu": "Open navigation menu",
+          "scrollableCards": "Scrollable cards. Use left and right arrow keys to move through the row.",
+          "endgames": "Endgames",
+          "strategy": "Strategy",
+          "glossary": "Glossary",
+          "legal": "Legal",
+          "launchAccess": "Free launch access · Premium coming soon · Premium stays ad-free",
+          "attribution": "Built with love using",
+          "language": "Language",
+          "changeLanguage": "Change language"
+        },
+        "sections": {
+          "definition": "What it means",
+          "ideas": "Key ideas",
+          "positions": "Important positions",
+          "mistakes": "Common mistakes",
+          "exercises": "Training exercises",
+          "insights": "How ChessMettle uses it",
+          "faq": "Questions",
+          "related": "Related ChessMettle pages",
+          "keywords": "Search language"
+        },
+        "suggestion": {
+          "text": "ChessMettle is available in English.",
+          "action": "Open English",
+          "dismiss": "Dismiss"
+        },
+        "product": {
+          "play": {
+            "eyebrow": "Play",
+            "title": "Play the computer",
+            "description": "A full board, a real local engine, and an honest evaluation. Choose your strength and color, then make your move.",
+            "yourClock": "Your clock",
+            "reviewingMove": "Reviewing move",
+            "livePosition": "Live position",
+            "analyzeGame": "Analyze game",
+            "importFen": "Import FEN",
+            "loadPosition": "Load position",
+            "engine": "Engine",
+            "status": "Status",
+            "searching": "Searching",
+            "ready": "Ready",
+            "fallback": "Fallback",
+            "starting": "Starting",
+            "fenAria": "FEN",
+            "opponent": "Opponent",
+            "fullStrength": "Full engine strength",
+            "target": "strength target",
+            "difficulty": "Engine difficulty",
+            "strengthNote": "Strength targets are approximate training labels, not official ratings.",
+            "playAs": "Play as",
+            "colorAria": "Play as color",
+            "white": "White",
+            "black": "Black",
+            "random": "Random",
+            "newGame": "New game",
+            "undo": "Undo",
+            "resign": "Resign",
+            "mute": "Mute board sounds",
+            "unmute": "Unmute board sounds",
+            "checkmate": "Checkmate",
+            "stalemate": "Stalemate — draw",
+            "fifty": "Draw by the fifty-move rule",
+            "resignation": "Resignation",
+            "toMove": "to move",
+            "check": "check",
+            "localEngine": "Local engine",
+            "thinking": "Engine thinking",
+            "gameOver": "Game over",
+            "draw": "Draw",
+            "neither": "Neither side could force the win.",
+            "victory": "Victory",
+            "defeat": "Defeat",
+            "wins": "wins",
+            "byResignation": "by resignation",
+            "byCheckmate": "by checkmate",
+            "playAgain": "Play again",
+            "reviewMoves": "Review moves",
+            "copied": "copied",
+            "copy": "Copy",
+            "home": "Home",
+            "breadcrumb": "Play",
+            "player": "You",
+            "playing": "Playing",
+            "fullStockfish": "Full Stockfish",
+            "targetDepth": "target · depth",
+            "matched": "matched",
+            "youLeft": "You left",
+            "opponentLeft": "Your opponent left",
+            "onRepertoire": "On repertoire",
+            "pgnCopied": "PGN copied",
+            "copyPgn": "Copy PGN",
+            "fenCopied": "FEN copied",
+            "copyFen": "Copy FEN",
+            "localSearch": "Local search",
+            "invalidPosition": "invalid position",
+            "sparringMission": "Adaptive sparring mission",
+            "openingRecognized": "Opening recognized",
+            "studyOpening": "Study this opening",
+            "repertoireTracker": "Repertoire tracker",
+            "noRepertoire": "No saved line matches the current game yet.",
+            "openRepertoire": "Open repertoire",
+            "interchange": "Interchange",
+            "depth": "Depth",
+            "legalMoves": "Legal moves",
+            "source": "Source",
+            "aboutBoard": "About this board",
+            "aboutBoardBody": "The engine runs locally through WebAssembly, so positions are evaluated on your device and finished games stay in this browser.",
+            "expected": "Expected",
+            "played": "played",
+            "through": "through",
+            "plies": "plies",
+            "intelligence": "Intelligence",
+            "engineStartingBody": "Stockfish is starting locally. The board remains available while the worker initializes.",
+            "engineFallbackBody": "Stockfish is unavailable, so ChessMettle is using the labelled local fallback rather than pretending full engine strength is active.",
+            "claimThreefold": "Claim threefold draw",
+            "claimFifty": "Claim fifty-move draw",
+            "threefoldClaim": "threefold draw claim available",
+            "fiftyClaim": "fifty-move draw claim available",
+            "deadPosition": "Draw — dead position",
+            "fivefold": "Draw — fivefold repetition",
+            "seventyFive": "Draw — seventy-five-move rule",
+            "claimedThreefold": "Draw claimed — threefold repetition",
+            "claimedFifty": "Draw claimed — fifty-move rule"
+          },
+          "analysis": {
+            "eyebrow": "Game Review 2.0",
+            "title": "Analyze a game",
+            "description": "Import a PGN or FEN. ChessMettle uses local Stockfish evidence and deterministic board rules to show what changed and what deserves practice.",
+            "pgnAria": "PGN to analyze",
+            "fenPlaceholder": "Paste a FEN position",
+            "fenAria": "FEN to analyze",
+            "run": "Run Stockfish review",
+            "analyzing": "Analyzing",
+            "side": "Which side was yours?",
+            "white": "White",
+            "black": "Black",
+            "summary": "Review summary",
+            "mistakes": "Mistakes",
+            "train": "Train",
+            "home": "Home",
+            "breadcrumb": "Analyze",
+            "pgnMode": "PGN",
+            "fenMode": "FEN",
+            "pastePgn": "Paste a PGN",
+            "samplePgn": "Use sample game",
+            "reviewProgress": "Review progress",
+            "saveReview": "Save review",
+            "saveMistakes": "Save mistakes to training",
+            "noCritical": "No critical mistakes found in this review.",
+            "reviewSaved": "Review saved to your private Player Intelligence history.",
+            "reviewSavedOtb": "Review saved to your private Player Intelligence history and linked to the OTB workflow.",
+            "whyMove": "Why this move mattered",
+            "whyBelieve": "Why ChessMettle believes this",
+            "boardConfirmed": "Board-confirmed motif",
+            "engineSupported": "Engine-supported explanation",
+            "coachCue": "Coach cue",
+            "engineProof": "Engine proof",
+            "betterMove": "Better move",
+            "notReturned": "not returned",
+            "noPv": "No principal variation returned.",
+            "retryPosition": "Retry this position",
+            "openingMatch": "Opening match",
+            "engineScore": "Current engine score",
+            "objectiveProvider": "Objective provider",
+            "awaitingProvider": "awaiting live provider provenance",
+            "criticalDrill": "Critical-position drill",
+            "findBetterMove": "Find Stockfish’s better move",
+            "reviewRetry": "Game-review retry",
+            "couldNotAnalyze": "Could not analyze this position.",
+            "reviewLimit": "Up to 60 plies. Explanations combine local Stockfish 19 with deterministic board detectors; a motif is shown only when the position supplies evidence.",
+            "sideHint": "Used only for personal repertoire-deviation feedback.",
+            "scorePrefix": "ChessMettle review score",
+            "scoreNote": "A transparent score derived from average centipawn loss. It is not Chess.com Accuracy.",
+            "addPlayerModel": "Add to player model",
+            "avgLoss": "Avg loss",
+            "bestGood": "Best/good",
+            "inaccuracies": "Inaccuracies",
+            "mistakesCount": "Mistakes",
+            "blunders": "Blunders",
+            "strongestPhase": "Strongest phase",
+            "trainingFocus": "Training focus",
+            "turningPoint": "Turning point",
+            "engineEvidence": "Engine evidence",
+            "saveCriticalPrompt": "Save {count} critical position(s) to your private mistake library.",
+            "saveCritical": "Save critical positions",
+            "mistakesStored": "{count} unique mistake position(s) now stored on this device.",
+            "nativeInsight": "{move} lost about {loss}cp. The confirmed training pattern is {pattern}. Compare it with {best}.",
+            "nativeCoach": "Before moving, identify the forcing candidate and verify the opponent’s strongest reply.",
+            "emptyInsight": "Run a review, then step through the moves. ChessMettle explains critical positions from concrete board and engine evidence.",
+            "nativeEvidence": "Concrete board and engine evidence supports this classification.",
+            "demoEyebrow": "First review",
+            "demoTitle": "See ChessMettle find a real blunder",
+            "demoBody": "Run a short built-in game to see the review flow before importing anything of your own.",
+            "demoButton": "Run demo analysis",
+            "engineStarting": "Starting the local analysis engine… You can prepare a PGN or FEN while Stockfish loads.",
+            "analysisErrorTitle": "Analysis could not start",
+            "retryDemo": "Try demo game",
+            "clearInput": "Clear input",
+            "emptyInput": "Paste a PGN or run the demo game first.",
+            "emptyFen": "Paste a FEN before running position analysis.",
+            "intelligence": "Intelligence",
+            "recallTitle": "Recall before reveal",
+            "recallHint": "Optional. Save what you were thinking before the engine reveals anything."
+          },
+          "training": {
+            "eyebrow": "Adaptive forge",
+            "title": "Today’s training",
+            "description": "Start with the position due now or import a game. Advanced diagnostics stay secondary to completing the next useful task.",
+            "due": "Due position",
+            "drill": "Adaptive mistake drill",
+            "advanced": "Advanced diagnostics and labs",
+            "advancedHint": "Open this workspace after completing today’s drill or importing a game.",
+            "home": "Home",
+            "breadcrumb": "Training",
+            "mistakeLibrary": "Mistake library",
+            "dailyPlan": "Daily plan",
+            "queueClear": "Queue clear",
+            "dueCount": "Due",
+            "dailyTarget": "Daily target",
+            "primaryWeakness": "Primary weakness",
+            "puzzleSignal": "Puzzle signal",
+            "notEnoughData": "Not enough data",
+            "noWeakTheme": "No weak theme",
+            "planEmptyMessage": "No personal positions are due yet. Start with the sample drill, then import or analyze a game to personalize the queue.",
+            "planDueMessage": "{count} positions are due. Current focus: {focus}.",
+            "planFocusMessage": "Current focus: {focus}. The next personal position will appear when due.",
+            "personalDrillHint": "This position comes from your own review. Find the strongest continuation before revealing it.",
+            "interval": "interval",
+            "streak": "streak",
+            "similarPositions": "Similar positions from your memory",
+            "similar": "similar",
+            "starterEyebrow": "Starter drill",
+            "starterTitle": "Win a position before importing anything",
+            "starterBody": "White to move. Find the forced finish. No account, PGN or corpus download is required.",
+            "starterTrainerTitle": "Starter mate-in-one",
+            "starterSuccessTitle": "First drill complete",
+            "starterSuccessBody": "Good. Now personalize the loop with one of your own games.",
+            "nextReviewEyebrow": "Next",
+            "reviewOwnGame": "Review one of your games",
+            "nextPlayEyebrow": "Or",
+            "playToGenerate": "Play to generate new positions",
+            "loadingAdvanced": "Loading advanced workspace…",
+            "upNext": "Up next",
+            "seen": "seen",
+            "seoTitle": "Adaptive chess training",
+            "seoDescription": "A private daily training queue built from your own reviewed chess mistakes, recurring tactical themes and opening practice.",
+            "importEyebrow": "Game import",
+            "importTitle": "Import → review → train",
+            "importBody": "Paste PGNs or explicitly request public games. Imported games stay in this device-local queue and local Stockfish review is deliberately bounded for mobile performance.",
+            "reviewNext": "Auto-review next 3",
+            "reviewing": "Reviewing",
+            "pastePgnBatch": "Paste PGN batch",
+            "pastePgnPlaceholder": "Paste one or more PGNs",
+            "pgnImportAria": "PGNs to import",
+            "addQueue": "Add to queue",
+            "publicImport": "Optional public account import",
+            "publicUsername": "Public username",
+            "publicUsernameAria": "Public chess username",
+            "privacyImport": "Nothing is fetched automatically. A provider button sends only the public username to that provider’s public game API, without credentials or referrer.",
+            "privateQueue": "Private import queue",
+            "clearQueue": "Clear queue",
+            "white": "White",
+            "black": "Black",
+            "analyze": "Analyze",
+            "gamesAdded": "{count} game(s) added to the private review queue.",
+            "noValidPgn": "No valid complete PGNs were found.",
+            "publicGamesImported": "{count} public game(s) imported from {provider}.",
+            "importFailed": "Import failed.",
+            "stockfishNotReady": "Stockfish is not ready yet.",
+            "chooseSide": "Choose your side on at least one queued game first.",
+            "reviewedGames": "{count} imported game(s) reviewed locally. Critical positions were added to the training loop.",
+            "autoReviewFailed": "Auto review failed.",
+            "puzzleWeaknessDetected": "Weak tactical theme detected",
+            "intelligence": "Intelligence"
+          },
+          "trainer": {
+            "find": "Find the move",
+            "idle": "Play the strongest move in the position.",
+            "correct": "Good. Continue the line.",
+            "wrong": "Not this time.",
+            "solved": "Line complete. Reset it and make the idea automatic.",
+            "reveal": "Reveal",
+            "retry": "Retry",
+            "step": "Step",
+            "solutionStarts": "The solution starts"
+          }
+        },
+        "editorial": {
+          "eyebrow": "Editorial review",
+          "title": "Written and reviewed by ChessMettle Editorial",
+          "body": "Rules and legal-move examples are checked against ChessMettle's deterministic chess rules where practical. Engine claims are kept separate from human strategic explanation.",
+          "methodology": "Methodology",
+          "policy": "Editorial policy",
+          "correction": "Report a correction"
+        }
+      }
+    },
+    {
+      "locale": "fr",
+      "enabled": true,
+      "publicationState": "PUBLISHED",
+      "bcp47": "fr",
+      "hreflang": "fr",
+      "htmlLang": "fr",
+      "urlPrefix": "fr",
+      "dir": "ltr",
+      "ogLocale": "fr_FR",
+      "label": "French",
+      "nativeLabel": "Français",
+      "seoApproved": true,
+      "chessAccuracyApproved": true,
+      "ui": {
+        "navigation": {
+          "product.play": {
+            "label": "Jouer",
+            "description": "Jouez une partie légale puis transformez-la en données d’entraînement."
+          },
+          "hub.analysis": {
+            "label": "Analyser",
+            "description": "Revoyez les décisions critiques avec une preuve moteur objective."
+          },
+          "hub.tactics": {
+            "label": "Tactique",
+            "description": "Travaillez le calcul et les motifs tactiques récurrents."
+          },
+          "hub.openings": {
+            "label": "Ouvertures",
+            "description": "Étudiez les plans, structures et choix de répertoire."
+          },
+          "hub.training": {
+            "label": "Entraînement",
+            "description": "Construisez une boucle de progression depuis vos parties."
+          },
+          "hub.features": {
+            "label": "Fonctionnalités",
+            "description": "Découvrez la pile d’intelligence ChessMettle."
+          }
+        },
+        "chrome": {
+          "primaryNav": "Navigation principale",
+          "mobileNav": "Navigation mobile",
+          "account": "Compte",
+          "accountProgress": "Compte et progression",
+          "signIn": "Se connecter",
+          "signingIn": "Connexion…",
+          "playNow": "Jouer",
+          "sections": "Rubriques",
+          "forge": "La forge",
+          "forgeBody": "Analyse, entraînement et intelligence échiquéenne partagent le même système de preuves.",
+          "playComputer": "Jouer contre l’ordinateur",
+          "privacy": "Confidentialité",
+          "security": "Sécurité",
+          "resources": "Ressources",
+          "editorial": "Éditorial",
+          "methodology": "Méthodologie",
+          "contact": "Contact",
+          "quickNav": "Navigation rapide du produit",
+          "quickHome": "Accueil",
+          "quickPlay": "Jouer",
+          "quickAnalyze": "Analyser",
+          "quickTrain": "Entraîner",
+          "quickIntelligence": "Intel.",
+          "intelligence": "Intelligence",
+          "intelligenceCenter": "Centre d’intelligence",
+          "intelligenceDescription": "Ouvrez vos outils personnels d’analyse et d’entraînement.",
+          "referenceGames": "Parties de référence",
+          "referenceDescription": "Comparez les positions avec des parties humaines vérifiées lorsqu’elles sont disponibles.",
+          "openMenu": "Ouvrir le menu de navigation",
+          "scrollableCards": "Cartes défilantes. Utilisez les flèches gauche et droite pour parcourir la rangée.",
+          "endgames": "Finales",
+          "strategy": "Stratégie",
+          "glossary": "Glossaire",
+          "legal": "Mentions légales",
+          "launchAccess": "Accès gratuit au lancement · Premium bientôt disponible · Premium reste sans publicité",
+          "attribution": "Créé avec attention grâce à",
+          "language": "Langue",
+          "changeLanguage": "Changer de langue"
+        },
+        "sections": {
+          "definition": "Ce que cela signifie",
+          "ideas": "Idées clés",
+          "positions": "Positions importantes",
+          "mistakes": "Erreurs fréquentes",
+          "exercises": "Exercices d’entraînement",
+          "insights": "Comment ChessMettle l’utilise",
+          "faq": "Questions",
+          "related": "Pages ChessMettle associées",
+          "keywords": "Vocabulaire de recherche"
+        },
+        "suggestion": {
+          "text": "ChessMettle est disponible en français.",
+          "action": "Ouvrir en français",
+          "dismiss": "Fermer"
+        },
+        "product": {
+          "play": {
+            "eyebrow": "Jouer",
+            "title": "Jouer contre l’ordinateur",
+            "description": "Un échiquier complet, un moteur local réel et une évaluation claire. Choisissez la force et la couleur, puis jouez.",
+            "yourClock": "Votre pendule",
+            "reviewingMove": "Révision du coup",
+            "livePosition": "Position actuelle",
+            "analyzeGame": "Analyser la partie",
+            "importFen": "Importer un FEN",
+            "loadPosition": "Charger la position",
+            "engine": "Moteur",
+            "status": "État",
+            "searching": "Calcul",
+            "ready": "Prêt",
+            "fallback": "Mode de secours",
+            "starting": "Démarrage",
+            "fenAria": "FEN",
+            "opponent": "Adversaire",
+            "fullStrength": "Force maximale du moteur",
+            "target": "niveau cible",
+            "difficulty": "Difficulté du moteur",
+            "strengthNote": "Les niveaux sont des repères d’entraînement approximatifs, pas des classements officiels.",
+            "playAs": "Jouer avec",
+            "colorAria": "Choisir sa couleur",
+            "white": "Blancs",
+            "black": "Noirs",
+            "random": "Aléatoire",
+            "newGame": "Nouvelle partie",
+            "undo": "Annuler",
+            "resign": "Abandonner",
+            "mute": "Couper les sons",
+            "unmute": "Activer les sons",
+            "checkmate": "Échec et mat",
+            "stalemate": "Pat — nulle",
+            "fifty": "Nulle par la règle des cinquante coups",
+            "resignation": "Abandon",
+            "toMove": "au trait",
+            "check": "échec",
+            "localEngine": "Moteur local",
+            "thinking": "Le moteur calcule",
+            "gameOver": "Partie terminée",
+            "draw": "Nulle",
+            "neither": "Aucun camp n’a pu forcer le gain.",
+            "victory": "Victoire",
+            "defeat": "Défaite",
+            "wins": "gagnent",
+            "byResignation": "par abandon",
+            "byCheckmate": "par mat",
+            "playAgain": "Rejouer",
+            "reviewMoves": "Revoir les coups",
+            "copied": "copié",
+            "copy": "Copier",
+            "home": "Accueil",
+            "breadcrumb": "Jouer",
+            "player": "Vous",
+            "playing": "Vous jouez les",
+            "fullStockfish": "Stockfish complet",
+            "targetDepth": "cible · profondeur",
+            "matched": "coups correspondants",
+            "youLeft": "Vous avez quitté",
+            "opponentLeft": "Votre adversaire a quitté",
+            "onRepertoire": "Dans le répertoire",
+            "pgnCopied": "PGN copié",
+            "copyPgn": "Copier le PGN",
+            "fenCopied": "FEN copié",
+            "copyFen": "Copier le FEN",
+            "localSearch": "Recherche locale",
+            "invalidPosition": "position invalide",
+            "sparringMission": "Mission d’entraînement adaptatif",
+            "openingRecognized": "Ouverture reconnue",
+            "studyOpening": "Étudier cette ouverture",
+            "repertoireTracker": "Suivi du répertoire",
+            "noRepertoire": "Aucune variante enregistrée ne correspond encore à la partie.",
+            "openRepertoire": "Ouvrir le répertoire",
+            "interchange": "Échange",
+            "depth": "Profondeur",
+            "legalMoves": "Coups légaux",
+            "source": "Source",
+            "aboutBoard": "À propos de cet échiquier",
+            "aboutBoardBody": "Le moteur fonctionne localement en WebAssembly : les positions sont évaluées sur votre appareil et les parties terminées restent dans ce navigateur.",
+            "expected": "Attendu",
+            "played": "joué",
+            "through": "jusqu’à",
+            "plies": "demi-coups",
+            "intelligence": "Intelligence",
+            "engineStartingBody": "Stockfish démarre localement. L’échiquier reste disponible pendant l’initialisation du moteur.",
+            "engineFallbackBody": "Stockfish est indisponible; ChessMettle utilise donc le mode local de secours clairement indiqué au lieu de prétendre que le moteur complet est actif.",
+            "claimThreefold": "Réclamer la nulle par triple répétition",
+            "claimFifty": "Réclamer la nulle des cinquante coups",
+            "threefoldClaim": "réclamation de nulle par triple répétition disponible",
+            "fiftyClaim": "réclamation de nulle des cinquante coups disponible",
+            "deadPosition": "Nulle — position morte",
+            "fivefold": "Nulle — répétition cinq fois",
+            "seventyFive": "Nulle — règle des soixante-quinze coups",
+            "claimedThreefold": "Nulle réclamée — triple répétition",
+            "claimedFifty": "Nulle réclamée — règle des cinquante coups"
+          },
+          "analysis": {
+            "eyebrow": "Revue de partie 2.0",
+            "title": "Analyser une partie",
+            "description": "Importez un PGN ou un FEN. ChessMettle combine Stockfish local et des règles déterministes pour expliquer les décisions importantes.",
+            "pgnAria": "PGN à analyser",
+            "fenPlaceholder": "Collez une position FEN",
+            "fenAria": "FEN à analyser",
+            "run": "Lancer l’analyse Stockfish",
+            "analyzing": "Analyse",
+            "side": "Quel camp jouiez-vous ?",
+            "white": "Blancs",
+            "black": "Noirs",
+            "summary": "Résumé de l’analyse",
+            "mistakes": "Erreurs",
+            "train": "S’entraîner",
+            "home": "Accueil",
+            "breadcrumb": "Analyser",
+            "pgnMode": "PGN",
+            "fenMode": "FEN",
+            "pastePgn": "Collez un PGN",
+            "samplePgn": "Utiliser la partie exemple",
+            "reviewProgress": "Progression de l’analyse",
+            "saveReview": "Enregistrer l’analyse",
+            "saveMistakes": "Enregistrer les erreurs pour l’entraînement",
+            "noCritical": "Aucune erreur critique trouvée dans cette analyse.",
+            "reviewSaved": "Analyse enregistrée dans votre historique privé Player Intelligence.",
+            "reviewSavedOtb": "Analyse enregistrée dans votre historique privé Player Intelligence et liée au flux OTB.",
+            "whyMove": "Pourquoi ce coup compte",
+            "whyBelieve": "Pourquoi ChessMettle le pense",
+            "boardConfirmed": "Motif confirmé sur l’échiquier",
+            "engineSupported": "Explication appuyée par le moteur",
+            "coachCue": "Conseil d’entraînement",
+            "engineProof": "Preuve du moteur",
+            "betterMove": "Meilleur coup",
+            "notReturned": "non fourni",
+            "noPv": "Aucune variante principale fournie.",
+            "retryPosition": "Rejouer cette position",
+            "openingMatch": "Ouverture reconnue",
+            "engineScore": "Évaluation actuelle",
+            "objectiveProvider": "Moteur objectif",
+            "awaitingProvider": "en attente de la provenance du moteur",
+            "criticalDrill": "Exercice sur position critique",
+            "findBetterMove": "Trouvez le meilleur coup de Stockfish",
+            "reviewRetry": "Nouvel essai de l’analyse",
+            "couldNotAnalyze": "Impossible d’analyser cette position.",
+            "reviewLimit": "Jusqu’à 60 demi-coups. Les explications combinent Stockfish 19 local et des détecteurs déterministes ; un motif n’est affiché que si la position fournit une preuve.",
+            "sideHint": "Utilisé uniquement pour le retour personnel sur les écarts de répertoire.",
+            "scorePrefix": "Score de revue ChessMettle",
+            "scoreNote": "Un score transparent dérivé de la perte moyenne en centipions. Ce n’est pas l’Accuracy de Chess.com.",
+            "addPlayerModel": "Ajouter au modèle du joueur",
+            "avgLoss": "Perte moy.",
+            "bestGood": "Meilleurs/bons",
+            "inaccuracies": "Imprécisions",
+            "mistakesCount": "Erreurs",
+            "blunders": "Gaffes",
+            "strongestPhase": "Meilleure phase",
+            "trainingFocus": "Priorité d’entraînement",
+            "turningPoint": "Tournant",
+            "engineEvidence": "Preuve du moteur",
+            "saveCriticalPrompt": "Enregistrer {count} position(s) critique(s) dans votre bibliothèque privée.",
+            "saveCritical": "Enregistrer les positions critiques",
+            "mistakesStored": "{count} position(s) d’erreur unique(s) enregistrée(s) sur cet appareil.",
+            "nativeInsight": "{move} a perdu environ {loss} cp. Le motif d’entraînement confirmé est : {pattern}. Comparez avec {best}.",
+            "nativeCoach": "Avant de jouer, cherchez le candidat forcé et vérifiez la meilleure réponse adverse.",
+            "emptyInsight": "Lancez une analyse puis parcourez les coups. ChessMettle explique les positions critiques à partir de preuves concrètes de l’échiquier et du moteur.",
+            "nativeEvidence": "Des preuves concrètes de l’échiquier et du moteur soutiennent cette classification.",
+            "demoEyebrow": "Première analyse",
+            "demoTitle": "Voyez ChessMettle repérer une vraie gaffe",
+            "demoBody": "Lancez une courte partie intégrée pour découvrir le flux d’analyse avant d’importer vos propres parties.",
+            "demoButton": "Lancer l’analyse démo",
+            "engineStarting": "Démarrage du moteur local… Vous pouvez préparer un PGN ou un FEN pendant le chargement de Stockfish.",
+            "analysisErrorTitle": "L’analyse n’a pas pu démarrer",
+            "retryDemo": "Essayer la partie démo",
+            "clearInput": "Effacer",
+            "emptyInput": "Collez un PGN ou lancez d’abord la partie démo.",
+            "emptyFen": "Collez un FEN avant de lancer l’analyse de position.",
+            "intelligence": "Intelligence",
+            "recallTitle": "Rappel avant révélation",
+            "recallHint": "Facultatif. Notez ce que vous pensiez avant que le moteur ne révèle quoi que ce soit."
+          },
+          "training": {
+            "eyebrow": "Forge adaptative",
+            "title": "Entraînement du jour",
+            "description": "Commencez par la position due ou importez une partie. Les diagnostics avancés viennent après la prochaine tâche utile.",
+            "due": "Position à revoir",
+            "drill": "Exercice adaptatif",
+            "advanced": "Diagnostics et laboratoires avancés",
+            "advancedHint": "Ouvrez cet espace après l’exercice du jour ou l’import d’une partie.",
+            "home": "Accueil",
+            "breadcrumb": "Entraînement",
+            "mistakeLibrary": "Bibliothèque d’erreurs",
+            "dailyPlan": "Programme du jour",
+            "queueClear": "File vide",
+            "dueCount": "À revoir",
+            "dailyTarget": "Objectif du jour",
+            "primaryWeakness": "Faiblesse principale",
+            "puzzleSignal": "Signal tactique",
+            "notEnoughData": "Données insuffisantes",
+            "noWeakTheme": "Aucun thème faible",
+            "planEmptyMessage": "Aucune position personnelle n’est due. Commencez par l’exercice exemple, puis importez ou analysez une partie pour personnaliser la file.",
+            "planDueMessage": "{count} positions sont à revoir. Priorité actuelle : {focus}.",
+            "planFocusMessage": "Priorité actuelle : {focus}. La prochaine position personnelle apparaîtra à son échéance.",
+            "personalDrillHint": "Cette position vient de votre propre analyse. Trouvez la meilleure suite avant de la révéler.",
+            "interval": "intervalle",
+            "streak": "série",
+            "similarPositions": "Positions similaires dans votre mémoire",
+            "similar": "similaire",
+            "starterEyebrow": "Premier exercice",
+            "starterTitle": "Gagnez une position avant tout import",
+            "starterBody": "Aux Blancs de jouer. Trouvez la conclusion forcée. Aucun compte, PGN ni téléchargement de corpus n’est nécessaire.",
+            "starterTrainerTitle": "Mat en un — départ",
+            "starterSuccessTitle": "Premier exercice terminé",
+            "starterSuccessBody": "Bien. Personnalisez maintenant la boucle avec une de vos propres parties.",
+            "nextReviewEyebrow": "Ensuite",
+            "reviewOwnGame": "Analyser une de vos parties",
+            "nextPlayEyebrow": "Ou",
+            "playToGenerate": "Jouer pour créer de nouvelles positions",
+            "loadingAdvanced": "Chargement de l’espace avancé…",
+            "upNext": "À suivre",
+            "seen": "vu",
+            "seoTitle": "Entraînement d’échecs adaptatif",
+            "seoDescription": "Une file d’entraînement privée fondée sur vos propres erreurs analysées, thèmes récurrents et travail d’ouverture.",
+            "importEyebrow": "Import de parties",
+            "importTitle": "Importer → analyser → entraîner",
+            "importBody": "Collez des PGN ou demandez explicitement des parties publiques. Les parties importées restent dans la file locale de cet appareil et l’analyse Stockfish est limitée pour préserver les performances mobiles.",
+            "reviewNext": "Analyser les 3 suivantes",
+            "reviewing": "Analyse",
+            "pastePgnBatch": "Coller des PGN",
+            "pastePgnPlaceholder": "Collez un ou plusieurs PGN",
+            "pgnImportAria": "PGN à importer",
+            "addQueue": "Ajouter à la file",
+            "publicImport": "Import facultatif d’un compte public",
+            "publicUsername": "Nom d’utilisateur public",
+            "publicUsernameAria": "Nom d’utilisateur public d’échecs",
+            "privacyImport": "Rien n’est récupéré automatiquement. Le bouton d’un fournisseur envoie uniquement le nom d’utilisateur public à son API publique, sans identifiants ni référent.",
+            "privateQueue": "File d’import privée",
+            "clearQueue": "Vider la file",
+            "white": "Blancs",
+            "black": "Noirs",
+            "analyze": "Analyser",
+            "gamesAdded": "{count} partie(s) ajoutée(s) à la file privée.",
+            "noValidPgn": "Aucun PGN complet valide trouvé.",
+            "publicGamesImported": "{count} partie(s) publique(s) importée(s) depuis {provider}.",
+            "importFailed": "Échec de l’import.",
+            "stockfishNotReady": "Stockfish n’est pas encore prêt.",
+            "chooseSide": "Choisissez votre camp pour au moins une partie en attente.",
+            "reviewedGames": "{count} partie(s) importée(s) analysée(s) localement. Les positions critiques ont été ajoutées à l’entraînement.",
+            "autoReviewFailed": "Échec de l’analyse automatique.",
+            "puzzleWeaknessDetected": "Thème tactique faible détecté",
+            "intelligence": "Intelligence"
+          },
+          "trainer": {
+            "find": "Trouvez le coup",
+            "idle": "Jouez le meilleur coup de la position.",
+            "correct": "Bien. Continuez la variante.",
+            "wrong": "Pas cette fois.",
+            "solved": "Variante terminée. Recommencez pour automatiser l’idée.",
+            "reveal": "Voir",
+            "retry": "Recommencer",
+            "step": "Étape",
+            "solutionStarts": "La solution commence par"
+          }
+        },
+        "editorial": {
+          "eyebrow": "Révision éditoriale",
+          "title": "Rédigé et relu par la rédaction de ChessMettle",
+          "body": "Les règles et les exemples de coups légaux sont vérifiés, lorsque c’est possible, avec les règles déterministes de ChessMettle. Les affirmations du moteur restent distinctes des explications stratégiques humaines.",
+          "methodology": "Méthodologie",
+          "policy": "Politique éditoriale",
+          "correction": "Signaler une correction"
+        }
+      }
+    },
+    {
+      "locale": "ru",
+      "enabled": true,
+      "publicationState": "PUBLISHED",
+      "bcp47": "ru",
+      "hreflang": "ru",
+      "htmlLang": "ru",
+      "urlPrefix": "ru",
+      "dir": "ltr",
+      "ogLocale": "ru_RU",
+      "label": "Russian",
+      "nativeLabel": "Русский",
+      "seoApproved": true,
+      "chessAccuracyApproved": true,
+      "ui": {
+        "navigation": {
+          "product.play": {
+            "label": "Играть",
+            "description": "Сыграйте легальную партию и превратите её в тренировочные данные."
+          },
+          "hub.analysis": {
+            "label": "Анализ",
+            "description": "Разбирайте критические решения с объективной оценкой движка."
+          },
+          "hub.tactics": {
+            "label": "Тактика",
+            "description": "Тренируйте расчёт и повторяющиеся тактические мотивы."
+          },
+          "hub.openings": {
+            "label": "Дебюты",
+            "description": "Изучайте планы, структуры и решения в репертуаре."
+          },
+          "hub.training": {
+            "label": "Тренировка",
+            "description": "Стройте персональный цикл улучшения на своих партиях."
+          },
+          "hub.features": {
+            "label": "Возможности",
+            "description": "Изучите системы шахматного интеллекта ChessMettle."
+          }
+        },
+        "chrome": {
+          "primaryNav": "Основная навигация",
+          "mobileNav": "Мобильная навигация",
+          "account": "Аккаунт",
+          "accountProgress": "Аккаунт и прогресс",
+          "signIn": "Войти",
+          "signingIn": "Вход…",
+          "playNow": "Играть",
+          "sections": "Разделы",
+          "forge": "Кузница",
+          "forgeBody": "Анализ, тренировки и шахматный интеллект используют единую систему данных.",
+          "playComputer": "Играть с компьютером",
+          "privacy": "Конфиденциальность",
+          "security": "Безопасность",
+          "resources": "Ресурсы",
+          "editorial": "Редакция",
+          "methodology": "Методология",
+          "contact": "Контакты",
+          "quickNav": "Быстрая навигация по продукту",
+          "quickHome": "Главная",
+          "quickPlay": "Играть",
+          "quickAnalyze": "Анализ",
+          "quickTrain": "Тренинг",
+          "quickIntelligence": "Интелл.",
+          "intelligence": "Интеллект",
+          "intelligenceCenter": "Центр шахматного интеллекта",
+          "intelligenceDescription": "Откройте персональные инструменты анализа и тренировки.",
+          "referenceGames": "Эталонные партии",
+          "referenceDescription": "Сравнивайте позиции с проверенными партиями людей, когда данные доступны.",
+          "openMenu": "Открыть меню навигации",
+          "scrollableCards": "Прокручиваемые карточки. Используйте стрелки влево и вправо для перемещения по ряду.",
+          "endgames": "Эндшпили",
+          "strategy": "Стратегия",
+          "glossary": "Глоссарий",
+          "legal": "Правовая информация",
+          "launchAccess": "Бесплатный доступ на старте · Premium скоро · Premium без рекламы",
+          "attribution": "Создано с использованием",
+          "language": "Язык",
+          "changeLanguage": "Изменить язык"
+        },
+        "sections": {
+          "definition": "Что это значит",
+          "ideas": "Ключевые идеи",
+          "positions": "Важные позиции",
+          "mistakes": "Типичные ошибки",
+          "exercises": "Тренировочные упражнения",
+          "insights": "Как это использует ChessMettle",
+          "faq": "Вопросы",
+          "related": "Связанные страницы ChessMettle",
+          "keywords": "Поисковые формулировки"
+        },
+        "suggestion": {
+          "text": "ChessMettle доступен на русском языке.",
+          "action": "Открыть на русском",
+          "dismiss": "Закрыть"
+        },
+        "product": {
+          "play": {
+            "eyebrow": "Играть",
+            "title": "Игра с компьютером",
+            "description": "Полная доска, настоящий локальный движок и честная оценка. Выберите силу и цвет и сделайте ход.",
+            "yourClock": "Ваши часы",
+            "reviewingMove": "Разбор хода",
+            "livePosition": "Текущая позиция",
+            "analyzeGame": "Анализировать партию",
+            "importFen": "Импорт FEN",
+            "loadPosition": "Загрузить позицию",
+            "engine": "Движок",
+            "status": "Статус",
+            "searching": "Поиск",
+            "ready": "Готов",
+            "fallback": "Резервный режим",
+            "starting": "Запуск",
+            "fenAria": "FEN",
+            "opponent": "Соперник",
+            "fullStrength": "Полная сила движка",
+            "target": "целевой уровень",
+            "difficulty": "Сложность движка",
+            "strengthNote": "Уровни силы — приблизительные тренировочные ориентиры, а не официальный рейтинг.",
+            "playAs": "Играть за",
+            "colorAria": "Выбор цвета",
+            "white": "Белые",
+            "black": "Чёрные",
+            "random": "Случайно",
+            "newGame": "Новая партия",
+            "undo": "Отменить",
+            "resign": "Сдаться",
+            "mute": "Выключить звук",
+            "unmute": "Включить звук",
+            "checkmate": "Мат",
+            "stalemate": "Пат — ничья",
+            "fifty": "Ничья по правилу 50 ходов",
+            "resignation": "Сдача",
+            "toMove": "ход",
+            "check": "шах",
+            "localEngine": "Локальный движок",
+            "thinking": "Движок считает",
+            "gameOver": "Партия окончена",
+            "draw": "Ничья",
+            "neither": "Ни одна сторона не смогла добиться победы.",
+            "victory": "Победа",
+            "defeat": "Поражение",
+            "wins": "побеждают",
+            "byResignation": "после сдачи",
+            "byCheckmate": "матом",
+            "playAgain": "Играть снова",
+            "reviewMoves": "Разобрать ходы",
+            "copied": "скопировано",
+            "copy": "Копировать",
+            "home": "Главная",
+            "breadcrumb": "Играть",
+            "player": "Вы",
+            "playing": "Играете за",
+            "fullStockfish": "Полный Stockfish",
+            "targetDepth": "цель · глубина",
+            "matched": "совпало",
+            "youLeft": "Вы отклонились от",
+            "opponentLeft": "Соперник отклонился от",
+            "onRepertoire": "По репертуару",
+            "pgnCopied": "PGN скопирован",
+            "copyPgn": "Копировать PGN",
+            "fenCopied": "FEN скопирован",
+            "copyFen": "Копировать FEN",
+            "localSearch": "Локальный поиск",
+            "invalidPosition": "некорректная позиция",
+            "sparringMission": "Адаптивная тренировочная миссия",
+            "openingRecognized": "Дебют распознан",
+            "studyOpening": "Изучить этот дебют",
+            "repertoireTracker": "Контроль репертуара",
+            "noRepertoire": "Сохранённая линия пока не совпадает с текущей партией.",
+            "openRepertoire": "Открыть репертуар",
+            "interchange": "Обмен данными",
+            "depth": "Глубина",
+            "legalMoves": "Легальные ходы",
+            "source": "Источник",
+            "aboutBoard": "Об этой доске",
+            "aboutBoardBody": "Движок работает локально через WebAssembly: позиции оцениваются на вашем устройстве, а завершённые партии остаются в этом браузере.",
+            "expected": "Ожидалось",
+            "played": "сыграно",
+            "through": "до",
+            "plies": "полуходов",
+            "intelligence": "Интеллект",
+            "engineStartingBody": "Stockfish запускается локально. Доска остаётся доступной, пока инициализируется рабочий процесс.",
+            "engineFallbackBody": "Stockfish недоступен, поэтому ChessMettle использует явно обозначенный локальный резервный режим и не выдаёт его за полный движок.",
+            "claimThreefold": "Заявить ничью по троекратному повторению",
+            "claimFifty": "Заявить ничью по правилу 50 ходов",
+            "threefoldClaim": "можно заявить ничью по троекратному повторению",
+            "fiftyClaim": "можно заявить ничью по правилу 50 ходов",
+            "deadPosition": "Ничья — мёртвая позиция",
+            "fivefold": "Ничья — пятикратное повторение",
+            "seventyFive": "Ничья — правило 75 ходов",
+            "claimedThreefold": "Ничья заявлена — троекратное повторение",
+            "claimedFifty": "Ничья заявлена — правило 50 ходов"
+          },
+          "analysis": {
+            "eyebrow": "Разбор партии 2.0",
+            "title": "Анализ партии",
+            "description": "Импортируйте PGN или FEN. ChessMettle использует локальный Stockfish и детерминированные правила позиции, чтобы объяснить ключевые решения.",
+            "pgnAria": "PGN для анализа",
+            "fenPlaceholder": "Вставьте FEN позиции",
+            "fenAria": "FEN для анализа",
+            "run": "Запустить анализ Stockfish",
+            "analyzing": "Анализ",
+            "side": "За какую сторону вы играли?",
+            "white": "Белые",
+            "black": "Чёрные",
+            "summary": "Итоги разбора",
+            "mistakes": "Ошибки",
+            "train": "Тренироваться",
+            "home": "Главная",
+            "breadcrumb": "Анализ",
+            "pgnMode": "PGN",
+            "fenMode": "FEN",
+            "pastePgn": "Вставьте PGN",
+            "samplePgn": "Использовать пример партии",
+            "reviewProgress": "Ход анализа",
+            "saveReview": "Сохранить разбор",
+            "saveMistakes": "Сохранить ошибки для тренировки",
+            "noCritical": "Критических ошибок в этом разборе не найдено.",
+            "reviewSaved": "Разбор сохранён в вашей приватной истории Player Intelligence.",
+            "reviewSavedOtb": "Разбор сохранён в приватной истории Player Intelligence и связан с OTB-процессом.",
+            "whyMove": "Почему этот ход важен",
+            "whyBelieve": "Почему ChessMettle так считает",
+            "boardConfirmed": "Мотив подтверждён позицией",
+            "engineSupported": "Объяснение подтверждено движком",
+            "coachCue": "Тренировочная подсказка",
+            "engineProof": "Доказательство движка",
+            "betterMove": "Лучший ход",
+            "notReturned": "не получен",
+            "noPv": "Главная линия не получена.",
+            "retryPosition": "Повторить эту позицию",
+            "openingMatch": "Распознан дебют",
+            "engineScore": "Текущая оценка",
+            "objectiveProvider": "Объективный движок",
+            "awaitingProvider": "ожидание данных о движке",
+            "criticalDrill": "Упражнение по критической позиции",
+            "findBetterMove": "Найдите лучший ход Stockfish",
+            "reviewRetry": "Повтор из разбора",
+            "couldNotAnalyze": "Не удалось проанализировать эту позицию.",
+            "reviewLimit": "До 60 полуходов. Объяснения объединяют локальный Stockfish 19 и детерминированные детекторы позиции; мотив показывается только при наличии конкретных доказательств.",
+            "sideHint": "Используется только для персональной обратной связи по отклонениям от репертуара.",
+            "scorePrefix": "Оценка разбора ChessMettle",
+            "scoreNote": "Прозрачная оценка на основе средней потери в сантипешках. Это не Accuracy Chess.com.",
+            "addPlayerModel": "Добавить в модель игрока",
+            "avgLoss": "Средняя потеря",
+            "bestGood": "Лучшие/хорошие",
+            "inaccuracies": "Неточности",
+            "mistakesCount": "Ошибки",
+            "blunders": "Грубые ошибки",
+            "strongestPhase": "Сильнейшая стадия",
+            "trainingFocus": "Фокус тренировки",
+            "turningPoint": "Переломный момент",
+            "engineEvidence": "Данные движка",
+            "saveCriticalPrompt": "Сохранить критические позиции в приватную библиотеку: {count}.",
+            "saveCritical": "Сохранить критические позиции",
+            "mistakesStored": "Сохранено уникальных позиций ошибок на этом устройстве: {count}.",
+            "nativeInsight": "Ход {move} потерял около {loss} сп. Подтверждённая тренировочная тема: {pattern}. Сравните с {best}.",
+            "nativeCoach": "Перед ходом найдите форсирующий кандидат и проверьте сильнейший ответ соперника.",
+            "emptyInsight": "Запустите разбор и затем просматривайте ходы. ChessMettle объясняет критические позиции на основе конкретных данных доски и движка.",
+            "nativeEvidence": "Эта классификация подтверждается конкретными данными позиции и движка.",
+            "demoEyebrow": "Первый разбор",
+            "demoTitle": "Посмотрите, как ChessMettle находит реальную ошибку",
+            "demoBody": "Запустите короткую встроенную партию, чтобы увидеть полный разбор до импорта своих партий.",
+            "demoButton": "Запустить демо-анализ",
+            "engineStarting": "Запускается локальный движок… Пока Stockfish загружается, можно подготовить PGN или FEN.",
+            "analysisErrorTitle": "Анализ не удалось запустить",
+            "retryDemo": "Попробовать демо-партию",
+            "clearInput": "Очистить",
+            "emptyInput": "Вставьте PGN или сначала запустите демо-партию.",
+            "emptyFen": "Вставьте FEN перед анализом позиции.",
+            "intelligence": "Интеллект",
+            "recallTitle": "Мысли до анализа",
+            "recallHint": "Необязательно. Запишите свои мысли до того, как движок покажет оценку."
+          },
+          "training": {
+            "eyebrow": "Адаптивная кузница",
+            "title": "Тренировка на сегодня",
+            "description": "Начните с позиции, которая уже подошла по сроку, или импортируйте партию. Продвинутые панели идут после основной задачи.",
+            "due": "Позиция на повторение",
+            "drill": "Адаптивное упражнение",
+            "advanced": "Продвинутые диагностика и лаборатории",
+            "advancedHint": "Откройте этот раздел после выполнения упражнения или импорта партии.",
+            "home": "Главная",
+            "breadcrumb": "Тренировка",
+            "mistakeLibrary": "Библиотека ошибок",
+            "dailyPlan": "План на сегодня",
+            "queueClear": "Очередь пуста",
+            "dueCount": "К повторению",
+            "dailyTarget": "Цель на день",
+            "primaryWeakness": "Главная слабость",
+            "puzzleSignal": "Тактический сигнал",
+            "notEnoughData": "Недостаточно данных",
+            "noWeakTheme": "Слабая тема не выявлена",
+            "planEmptyMessage": "Личных позиций для повторения пока нет. Начните с примера, затем импортируйте или разберите свою партию.",
+            "planDueMessage": "К повторению: {count}. Текущий приоритет: {focus}.",
+            "planFocusMessage": "Текущий приоритет: {focus}. Следующая личная позиция появится по расписанию.",
+            "personalDrillHint": "Эта позиция взята из вашего разбора. Найдите сильнейшее продолжение до подсказки.",
+            "interval": "интервал",
+            "streak": "серия",
+            "similarPositions": "Похожие позиции из вашей памяти",
+            "similar": "похоже",
+            "starterEyebrow": "Стартовое упражнение",
+            "starterTitle": "Решите позицию до импорта партий",
+            "starterBody": "Ход белых. Найдите форсированное завершение. Аккаунт, PGN и загрузка корпуса не нужны.",
+            "starterTrainerTitle": "Мат в один — старт",
+            "starterSuccessTitle": "Первое упражнение завершено",
+            "starterSuccessBody": "Хорошо. Теперь персонализируйте цикл одной из своих партий.",
+            "nextReviewEyebrow": "Дальше",
+            "reviewOwnGame": "Разобрать свою партию",
+            "nextPlayEyebrow": "Или",
+            "playToGenerate": "Сыграть и получить новые позиции",
+            "loadingAdvanced": "Загрузка продвинутого раздела…",
+            "upNext": "Далее",
+            "seen": "встречалось",
+            "seoTitle": "Адаптивная шахматная тренировка",
+            "seoDescription": "Приватная очередь тренировок на основе ваших разобранных ошибок, повторяющихся тем и дебютной практики.",
+            "importEyebrow": "Импорт партий",
+            "importTitle": "Импорт → разбор → тренировка",
+            "importBody": "Вставьте PGN или явно запросите публичные партии. Импорт остаётся в локальной очереди устройства, а пакетный разбор Stockfish ограничен ради мобильной производительности.",
+            "reviewNext": "Разобрать следующие 3",
+            "reviewing": "Разбор",
+            "pastePgnBatch": "Вставить PGN",
+            "pastePgnPlaceholder": "Вставьте один или несколько PGN",
+            "pgnImportAria": "PGN для импорта",
+            "addQueue": "Добавить в очередь",
+            "publicImport": "Необязательный импорт публичного аккаунта",
+            "publicUsername": "Публичное имя пользователя",
+            "publicUsernameAria": "Публичное шахматное имя пользователя",
+            "privacyImport": "Ничего не загружается автоматически. Кнопка сервиса отправляет только публичное имя пользователя в его открытый API без учётных данных и реферера.",
+            "privateQueue": "Приватная очередь импорта",
+            "clearQueue": "Очистить очередь",
+            "white": "Белые",
+            "black": "Чёрные",
+            "analyze": "Анализировать",
+            "gamesAdded": "Добавлено партий в приватную очередь: {count}.",
+            "noValidPgn": "Полные корректные PGN не найдены.",
+            "publicGamesImported": "Импортировано публичных партий: {count} ({provider}).",
+            "importFailed": "Ошибка импорта.",
+            "stockfishNotReady": "Stockfish ещё не готов.",
+            "chooseSide": "Сначала выберите свою сторону хотя бы в одной партии из очереди.",
+            "reviewedGames": "Локально разобрано импортированных партий: {count}. Критические позиции добавлены в тренировочный цикл.",
+            "autoReviewFailed": "Ошибка автоматического разбора.",
+            "puzzleWeaknessDetected": "Выявлена слабая тактическая тема",
+            "intelligence": "Интеллект"
+          },
+          "trainer": {
+            "find": "Найдите ход",
+            "idle": "Сыграйте сильнейший ход в позиции.",
+            "correct": "Хорошо. Продолжайте вариант.",
+            "wrong": "На этот раз неверно.",
+            "solved": "Вариант завершён. Повторите его для закрепления идеи.",
+            "reveal": "Показать",
+            "retry": "Повторить",
+            "step": "Шаг",
+            "solutionStarts": "Решение начинается ходом"
+          }
+        },
+        "editorial": {
+          "eyebrow": "Редакционная проверка",
+          "title": "Материал подготовлен и проверен редакцией ChessMettle",
+          "body": "Правила и примеры легальных ходов по возможности проверяются детерминированными шахматными правилами ChessMettle. Оценки движка отделяются от человеческих стратегических объяснений.",
+          "methodology": "Методология",
+          "policy": "Редакционная политика",
+          "correction": "Сообщить об исправлении"
+        }
+      }
+    },
+    {
+      "locale": "zh-hans",
+      "enabled": true,
+      "publicationState": "PUBLISHED",
+      "bcp47": "zh-Hans",
+      "hreflang": "zh-Hans",
+      "htmlLang": "zh-Hans",
+      "urlPrefix": "zh-hans",
+      "dir": "ltr",
+      "ogLocale": "zh_CN",
+      "label": "Simplified Chinese",
+      "nativeLabel": "简体中文",
+      "seoApproved": true,
+      "chessAccuracyApproved": true,
+      "ui": {
+        "navigation": {
+          "product.play": {
+            "label": "下棋",
+            "description": "完成合法对局，再把实战转化为训练证据。"
+          },
+          "hub.analysis": {
+            "label": "分析",
+            "description": "用客观引擎证据复盘关键决策。"
+          },
+          "hub.tactics": {
+            "label": "战术",
+            "description": "训练计算能力和反复出现的战术模式。"
+          },
+          "hub.openings": {
+            "label": "开局",
+            "description": "学习计划、兵形和开局库决策。"
+          },
+          "hub.training": {
+            "label": "训练",
+            "description": "根据自己的对局建立个性化提升闭环。"
+          },
+          "hub.features": {
+            "label": "功能",
+            "description": "了解 ChessMettle 的智能系统。"
+          }
+        },
+        "chrome": {
+          "primaryNav": "主导航",
+          "mobileNav": "移动导航",
+          "account": "账户",
+          "accountProgress": "账户与进度",
+          "signIn": "登录",
+          "signingIn": "正在登录…",
+          "playNow": "开始下棋",
+          "sections": "栏目",
+          "forge": "锻造台",
+          "forgeBody": "分析、训练和棋力智能共享同一套证据系统。",
+          "playComputer": "与电脑下棋",
+          "privacy": "隐私",
+          "security": "安全",
+          "resources": "资源",
+          "editorial": "编辑政策",
+          "methodology": "方法论",
+          "contact": "联系",
+          "quickNav": "快捷产品导航",
+          "quickHome": "首页",
+          "quickPlay": "对弈",
+          "quickAnalyze": "分析",
+          "quickTrain": "训练",
+          "quickIntelligence": "智能",
+          "intelligence": "智能中心",
+          "intelligenceCenter": "棋力智能中心",
+          "intelligenceDescription": "打开个人棋力分析与训练工具。",
+          "referenceGames": "参考对局",
+          "referenceDescription": "在数据可用时，用经过验证的人类对局比较当前局面。",
+          "openMenu": "打开导航菜单",
+          "scrollableCards": "可横向滚动的卡片。使用左右方向键浏览这一行。",
+          "endgames": "残局",
+          "strategy": "战略",
+          "glossary": "术语表",
+          "legal": "法律信息",
+          "launchAccess": "上线期免费使用 · Premium 即将推出 · Premium 无广告",
+          "attribution": "使用以下工具构建",
+          "language": "语言",
+          "changeLanguage": "切换语言"
+        },
+        "sections": {
+          "definition": "概念说明",
+          "ideas": "关键理念",
+          "positions": "重要局面",
+          "mistakes": "常见错误",
+          "exercises": "训练练习",
+          "insights": "ChessMettle 如何使用它",
+          "faq": "常见问题",
+          "related": "相关 ChessMettle 页面",
+          "keywords": "搜索表达"
+        },
+        "suggestion": {
+          "text": "ChessMettle 提供简体中文内容。",
+          "action": "打开简体中文",
+          "dismiss": "关闭"
+        },
+        "product": {
+          "play": {
+            "eyebrow": "下棋",
+            "title": "与电脑下棋",
+            "description": "完整棋盘、真实本地引擎和清晰评估。选择强度与执棋颜色，然后开始走棋。",
+            "yourClock": "你的棋钟",
+            "reviewingMove": "复盘着法",
+            "livePosition": "当前局面",
+            "analyzeGame": "分析对局",
+            "importFen": "导入 FEN",
+            "loadPosition": "载入局面",
+            "engine": "引擎",
+            "status": "状态",
+            "searching": "搜索中",
+            "ready": "就绪",
+            "fallback": "备用模式",
+            "starting": "启动中",
+            "fenAria": "FEN",
+            "opponent": "对手",
+            "fullStrength": "完整引擎强度",
+            "target": "目标强度",
+            "difficulty": "引擎难度",
+            "strengthNote": "强度仅为训练用近似标签，不代表官方等级分。",
+            "playAs": "执棋颜色",
+            "colorAria": "选择执棋颜色",
+            "white": "白方",
+            "black": "黑方",
+            "random": "随机",
+            "newGame": "新对局",
+            "undo": "悔棋",
+            "resign": "认输",
+            "mute": "关闭棋盘声音",
+            "unmute": "开启棋盘声音",
+            "checkmate": "将死",
+            "stalemate": "逼和 — 和棋",
+            "fifty": "五十回合规则和棋",
+            "resignation": "认输",
+            "toMove": "走棋",
+            "check": "被将军",
+            "localEngine": "本地引擎",
+            "thinking": "引擎思考中",
+            "gameOver": "对局结束",
+            "draw": "和棋",
+            "neither": "双方都未能强制取胜。",
+            "victory": "胜利",
+            "defeat": "失败",
+            "wins": "获胜",
+            "byResignation": "因认输",
+            "byCheckmate": "因将死",
+            "playAgain": "再来一局",
+            "reviewMoves": "复盘着法",
+            "copied": "已复制",
+            "copy": "复制",
+            "home": "首页",
+            "breadcrumb": "对弈",
+            "player": "你",
+            "playing": "执",
+            "fullStockfish": "完整 Stockfish",
+            "targetDepth": "目标 · 深度",
+            "matched": "匹配",
+            "youLeft": "你偏离了",
+            "opponentLeft": "对手偏离了",
+            "onRepertoire": "仍在棋谱内",
+            "pgnCopied": "PGN 已复制",
+            "copyPgn": "复制 PGN",
+            "fenCopied": "FEN 已复制",
+            "copyFen": "复制 FEN",
+            "localSearch": "本地搜索",
+            "invalidPosition": "无效局面",
+            "sparringMission": "自适应实战任务",
+            "openingRecognized": "已识别开局",
+            "studyOpening": "学习这个开局",
+            "repertoireTracker": "棋谱跟踪",
+            "noRepertoire": "当前对局尚未匹配到已保存的棋谱路线。",
+            "openRepertoire": "打开棋谱",
+            "interchange": "数据交换",
+            "depth": "深度",
+            "legalMoves": "合法着法",
+            "source": "来源",
+            "aboutBoard": "关于棋盘",
+            "aboutBoardBody": "引擎通过 WebAssembly 在本地运行，局面在你的设备上计算，完成的对局也只保存在此浏览器中。",
+            "expected": "预期",
+            "played": "实战",
+            "through": "至",
+            "plies": "半回合",
+            "intelligence": "智能中心",
+            "engineStartingBody": "Stockfish 正在本地启动。工作线程初始化期间棋盘仍可使用。",
+            "engineFallbackBody": "Stockfish 当前不可用，因此 ChessMettle 会明确使用本地后备模式，而不会假装完整引擎已启用。",
+            "claimThreefold": "申诉三次重复和棋",
+            "claimFifty": "申诉五十回合规则和棋",
+            "threefoldClaim": "可申诉三次重复和棋",
+            "fiftyClaim": "可申诉五十回合规则和棋",
+            "deadPosition": "和棋 — 死局",
+            "fivefold": "和棋 — 五次重复",
+            "seventyFive": "和棋 — 七十五回合规则",
+            "claimedThreefold": "已申诉和棋 — 三次重复",
+            "claimedFifty": "已申诉和棋 — 五十回合规则"
+          },
+          "analysis": {
+            "eyebrow": "对局复盘 2.0",
+            "title": "分析对局",
+            "description": "导入 PGN 或 FEN。ChessMettle 使用本地 Stockfish 与确定性棋盘规则解释关键决策和后续训练重点。",
+            "pgnAria": "待分析 PGN",
+            "fenPlaceholder": "粘贴 FEN 局面",
+            "fenAria": "待分析 FEN",
+            "run": "运行 Stockfish 复盘",
+            "analyzing": "分析中",
+            "side": "你执哪一方？",
+            "white": "白方",
+            "black": "黑方",
+            "summary": "复盘摘要",
+            "mistakes": "错误",
+            "train": "训练",
+            "home": "首页",
+            "breadcrumb": "分析",
+            "pgnMode": "PGN",
+            "fenMode": "FEN",
+            "pastePgn": "粘贴 PGN",
+            "samplePgn": "使用示例对局",
+            "reviewProgress": "分析进度",
+            "saveReview": "保存分析",
+            "saveMistakes": "保存错误用于训练",
+            "noCritical": "本次分析未发现关键错误。",
+            "reviewSaved": "分析已保存到你的本地 Player Intelligence 历史。",
+            "reviewSavedOtb": "分析已保存到本地 Player Intelligence 历史并关联 OTB 流程。",
+            "whyMove": "为什么这一步重要",
+            "whyBelieve": "ChessMettle 为什么这样判断",
+            "boardConfirmed": "棋盘证据已确认",
+            "engineSupported": "引擎证据支持",
+            "coachCue": "训练提示",
+            "engineProof": "引擎证据",
+            "betterMove": "更好的走法",
+            "notReturned": "未返回",
+            "noPv": "未返回主变化。",
+            "retryPosition": "重做这个局面",
+            "openingMatch": "识别到开局",
+            "engineScore": "当前引擎评分",
+            "objectiveProvider": "客观引擎",
+            "awaitingProvider": "等待引擎来源信息",
+            "criticalDrill": "关键局面训练",
+            "findBetterMove": "找出 Stockfish 的更好走法",
+            "reviewRetry": "复盘重练",
+            "couldNotAnalyze": "无法分析此局面。",
+            "reviewLimit": "最多分析 60 个半回合。解释结合本地 Stockfish 19 与确定性棋盘检测；只有局面提供明确证据时才显示战术主题。",
+            "sideHint": "仅用于个人棋谱偏离反馈。",
+            "scorePrefix": "ChessMettle 复盘评分",
+            "scoreNote": "该分数透明地基于平均厘兵损失计算，并不是 Chess.com Accuracy。",
+            "addPlayerModel": "加入棋手模型",
+            "avgLoss": "平均损失",
+            "bestGood": "最佳/良好",
+            "inaccuracies": "不准确",
+            "mistakesCount": "错误",
+            "blunders": "严重错误",
+            "strongestPhase": "最佳阶段",
+            "trainingFocus": "训练重点",
+            "turningPoint": "转折点",
+            "engineEvidence": "引擎证据",
+            "saveCriticalPrompt": "将 {count} 个关键局面保存到你的本地私密错误库。",
+            "saveCritical": "保存关键局面",
+            "mistakesStored": "本设备已保存 {count} 个不重复的错误局面。",
+            "nativeInsight": "{move} 大约损失 {loss} 厘兵。已确认的训练主题是“{pattern}”。请与 {best} 对比。",
+            "nativeCoach": "落子前先找强制候选着，并检查对手最强回应。",
+            "emptyInsight": "先运行复盘，再逐步查看着法。ChessMettle 根据棋盘与引擎的具体证据解释关键局面。",
+            "nativeEvidence": "该分类由具体的棋盘证据和引擎证据支持。",
+            "demoEyebrow": "首次复盘",
+            "demoTitle": "看看 ChessMettle 如何找出真实失误",
+            "demoBody": "先运行一盘内置短对局，无需导入自己的棋局即可体验完整复盘流程。",
+            "demoButton": "运行示例分析",
+            "engineStarting": "正在启动本地分析引擎… Stockfish 加载时，你可以先准备 PGN 或 FEN。",
+            "analysisErrorTitle": "无法开始分析",
+            "retryDemo": "尝试示例对局",
+            "clearInput": "清空输入",
+            "emptyInput": "请粘贴 PGN，或先运行示例对局。",
+            "emptyFen": "运行局面分析前请粘贴 FEN。",
+            "intelligence": "智能中心",
+            "recallTitle": "分析前回忆",
+            "recallHint": "可选。在引擎给出结果前，先记录你当时的想法。"
+          },
+          "training": {
+            "eyebrow": "自适应锻造台",
+            "title": "今日训练",
+            "description": "先完成当前到期局面，或导入一盘棋。高级诊断放在下一项有效训练任务之后。",
+            "due": "到期局面",
+            "drill": "自适应错误训练",
+            "advanced": "高级诊断与实验室",
+            "advancedHint": "完成今日训练或导入对局后再打开此工作区。",
+            "home": "首页",
+            "breadcrumb": "训练",
+            "mistakeLibrary": "错误库",
+            "dailyPlan": "今日计划",
+            "queueClear": "队列已清空",
+            "dueCount": "待复习",
+            "dailyTarget": "今日目标",
+            "primaryWeakness": "主要弱点",
+            "puzzleSignal": "战术信号",
+            "notEnoughData": "数据不足",
+            "noWeakTheme": "暂无薄弱主题",
+            "planEmptyMessage": "目前没有到期的个人局面。先完成示例训练，再导入或分析自己的对局来个性化队列。",
+            "planDueMessage": "有 {count} 个局面待复习。当前重点：{focus}。",
+            "planFocusMessage": "当前重点：{focus}。下一道个人局面会在到期时出现。",
+            "personalDrillHint": "这个局面来自你的个人复盘。先找出最强续着，再查看提示。",
+            "interval": "间隔",
+            "streak": "连续成功",
+            "similarPositions": "记忆中的相似局面",
+            "similar": "相似",
+            "starterEyebrow": "入门训练",
+            "starterTitle": "无需导入，先赢下一个局面",
+            "starterBody": "白方走。找出强制结束方式。不需要账号、PGN 或下载大型棋局库。",
+            "starterTrainerTitle": "入门一步将杀",
+            "starterSuccessTitle": "第一道训练完成",
+            "starterSuccessBody": "很好。现在用你自己的对局来个性化训练循环。",
+            "nextReviewEyebrow": "下一步",
+            "reviewOwnGame": "分析你的一盘对局",
+            "nextPlayEyebrow": "或者",
+            "playToGenerate": "对弈并生成新的训练局面",
+            "loadingAdvanced": "正在加载高级训练区…",
+            "upNext": "接下来",
+            "seen": "出现",
+            "seoTitle": "自适应国际象棋训练",
+            "seoDescription": "基于你自己的复盘错误、重复战术主题和开局练习生成的本地私密训练队列。",
+            "importEyebrow": "对局导入",
+            "importTitle": "导入 → 复盘 → 训练",
+            "importBody": "粘贴 PGN，或明确请求公开对局。导入内容保存在本设备的本地队列中，Stockfish 批量复盘会限制数量以保护移动端性能。",
+            "reviewNext": "自动复盘接下来的 3 盘",
+            "reviewing": "正在复盘",
+            "pastePgnBatch": "粘贴 PGN",
+            "pastePgnPlaceholder": "粘贴一个或多个 PGN",
+            "pgnImportAria": "要导入的 PGN",
+            "addQueue": "加入队列",
+            "publicImport": "可选的公开账号导入",
+            "publicUsername": "公开用户名",
+            "publicUsernameAria": "公开国际象棋用户名",
+            "privacyImport": "不会自动获取任何内容。点击平台按钮时，只会把公开用户名发送到该平台的公开对局 API，不包含凭据和来源页信息。",
+            "privateQueue": "本地私密导入队列",
+            "clearQueue": "清空队列",
+            "white": "白方",
+            "black": "黑方",
+            "analyze": "分析",
+            "gamesAdded": "已加入本地私密队列：{count} 盘。",
+            "noValidPgn": "未找到完整有效的 PGN。",
+            "publicGamesImported": "已从 {provider} 导入 {count} 盘公开对局。",
+            "importFailed": "导入失败。",
+            "stockfishNotReady": "Stockfish 尚未准备好。",
+            "chooseSide": "请先为队列中的至少一盘对局选择你的执棋方。",
+            "reviewedGames": "已在本地复盘 {count} 盘导入对局，关键局面已加入训练循环。",
+            "autoReviewFailed": "自动复盘失败。",
+            "puzzleWeaknessDetected": "已发现薄弱战术主题",
+            "intelligence": "智能中心"
+          },
+          "trainer": {
+            "find": "找出最佳着",
+            "idle": "在这个局面中走出最强着。",
+            "correct": "很好，继续变化。",
+            "wrong": "这次不对。",
+            "solved": "变化完成。重做一次，把思路练成自动反应。",
+            "reveal": "显示答案",
+            "retry": "重试",
+            "step": "步骤",
+            "solutionStarts": "解法从这一步开始"
+          }
+        },
+        "editorial": {
+          "eyebrow": "编辑审核",
+          "title": "由 ChessMettle 编辑团队撰写并审核",
+          "body": "在可行时，规则和合法着法示例会使用 ChessMettle 的确定性棋规进行核验。引擎结论与面向棋手的战略解释保持区分。",
+          "methodology": "方法说明",
+          "policy": "编辑政策",
+          "correction": "报告更正"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "site.home",
+      "kind": "home",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en",
+      "canonical": "https://chessmettle.com/en",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/"
+        }
+      ]
+    },
+    {
+      "id": "site.home",
+      "kind": "home",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr",
+      "canonical": "https://chessmettle.com/fr",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/"
+        }
+      ]
+    },
+    {
+      "id": "site.home",
+      "kind": "home",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru",
+      "canonical": "https://chessmettle.com/ru",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/"
+        }
+      ]
+    },
+    {
+      "id": "site.home",
+      "kind": "home",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans",
+      "canonical": "https://chessmettle.com/zh-hans",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/"
+        }
+      ]
+    },
+    {
+      "id": "hub.openings",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/openings",
+      "canonical": "https://chessmettle.com/en/openings",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings"
+        }
+      ]
+    },
+    {
+      "id": "hub.openings",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/ouvertures",
+      "canonical": "https://chessmettle.com/fr/ouvertures",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings"
+        }
+      ]
+    },
+    {
+      "id": "hub.openings",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/debyuty",
+      "canonical": "https://chessmettle.com/ru/debyuty",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings"
+        }
+      ]
+    },
+    {
+      "id": "hub.openings",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/kaiju",
+      "canonical": "https://chessmettle.com/zh-hans/kaiju",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings"
+        }
+      ]
+    },
+    {
+      "id": "hub.endgames",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/endgames",
+      "canonical": "https://chessmettle.com/en/endgames",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/endgames"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/finales"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/endshpil"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/canqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/endgames"
+        }
+      ]
+    },
+    {
+      "id": "hub.endgames",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/finales",
+      "canonical": "https://chessmettle.com/fr/finales",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/endgames"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/finales"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/endshpil"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/canqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/endgames"
+        }
+      ]
+    },
+    {
+      "id": "hub.endgames",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/endshpil",
+      "canonical": "https://chessmettle.com/ru/endshpil",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/endgames"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/finales"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/endshpil"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/canqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/endgames"
+        }
+      ]
+    },
+    {
+      "id": "hub.endgames",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/canqi",
+      "canonical": "https://chessmettle.com/zh-hans/canqi",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/endgames"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/finales"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/endshpil"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/canqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/endgames"
+        }
+      ]
+    },
+    {
+      "id": "hub.tactics",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/tactics",
+      "canonical": "https://chessmettle.com/en/tactics",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/tactics"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/tactique"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/taktika"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanshu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/tactics"
+        }
+      ]
+    },
+    {
+      "id": "hub.tactics",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/tactique",
+      "canonical": "https://chessmettle.com/fr/tactique",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/tactics"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/tactique"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/taktika"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanshu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/tactics"
+        }
+      ]
+    },
+    {
+      "id": "hub.tactics",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/taktika",
+      "canonical": "https://chessmettle.com/ru/taktika",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/tactics"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/tactique"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/taktika"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanshu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/tactics"
+        }
+      ]
+    },
+    {
+      "id": "hub.tactics",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/zhanshu",
+      "canonical": "https://chessmettle.com/zh-hans/zhanshu",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/tactics"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/tactique"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/taktika"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanshu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/tactics"
+        }
+      ]
+    },
+    {
+      "id": "hub.strategy",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/strategy",
+      "canonical": "https://chessmettle.com/en/strategy",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/strategy"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/strategie"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/strategiya"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanlue"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/strategy"
+        }
+      ]
+    },
+    {
+      "id": "hub.strategy",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/strategie",
+      "canonical": "https://chessmettle.com/fr/strategie",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/strategy"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/strategie"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/strategiya"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanlue"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/strategy"
+        }
+      ]
+    },
+    {
+      "id": "hub.strategy",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/strategiya",
+      "canonical": "https://chessmettle.com/ru/strategiya",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/strategy"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/strategie"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/strategiya"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanlue"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/strategy"
+        }
+      ]
+    },
+    {
+      "id": "hub.strategy",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/zhanlue",
+      "canonical": "https://chessmettle.com/zh-hans/zhanlue",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/strategy"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/strategie"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/strategiya"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/zhanlue"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/strategy"
+        }
+      ]
+    },
+    {
+      "id": "hub.training",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/training",
+      "canonical": "https://chessmettle.com/en/training",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/training"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/entrainement"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/trenirovka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xunlian"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/training"
+        }
+      ]
+    },
+    {
+      "id": "hub.training",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/entrainement",
+      "canonical": "https://chessmettle.com/fr/entrainement",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/training"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/entrainement"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/trenirovka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xunlian"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/training"
+        }
+      ]
+    },
+    {
+      "id": "hub.training",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/trenirovka",
+      "canonical": "https://chessmettle.com/ru/trenirovka",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/training"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/entrainement"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/trenirovka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xunlian"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/training"
+        }
+      ]
+    },
+    {
+      "id": "hub.training",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/xunlian",
+      "canonical": "https://chessmettle.com/zh-hans/xunlian",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/training"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/entrainement"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/trenirovka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xunlian"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/training"
+        }
+      ]
+    },
+    {
+      "id": "hub.analysis",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/analysis",
+      "canonical": "https://chessmettle.com/en/analysis",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/analyse"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/analiz"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/fenxi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/analysis"
+        }
+      ]
+    },
+    {
+      "id": "hub.analysis",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/analyse",
+      "canonical": "https://chessmettle.com/fr/analyse",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/analyse"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/analiz"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/fenxi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/analysis"
+        }
+      ]
+    },
+    {
+      "id": "hub.analysis",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/analiz",
+      "canonical": "https://chessmettle.com/ru/analiz",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/analyse"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/analiz"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/fenxi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/analysis"
+        }
+      ]
+    },
+    {
+      "id": "hub.analysis",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/fenxi",
+      "canonical": "https://chessmettle.com/zh-hans/fenxi",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/analyse"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/analiz"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/fenxi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/analysis"
+        }
+      ]
+    },
+    {
+      "id": "hub.glossary",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/glossary",
+      "canonical": "https://chessmettle.com/en/glossary",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary"
+        }
+      ]
+    },
+    {
+      "id": "hub.glossary",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/glossaire",
+      "canonical": "https://chessmettle.com/fr/glossaire",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary"
+        }
+      ]
+    },
+    {
+      "id": "hub.glossary",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/slovar",
+      "canonical": "https://chessmettle.com/ru/slovar",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary"
+        }
+      ]
+    },
+    {
+      "id": "hub.glossary",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/shuyu",
+      "canonical": "https://chessmettle.com/zh-hans/shuyu",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary"
+        }
+      ]
+    },
+    {
+      "id": "hub.features",
+      "kind": "hub",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features",
+      "canonical": "https://chessmettle.com/en/features",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features"
+        }
+      ]
+    },
+    {
+      "id": "hub.features",
+      "kind": "hub",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features"
+        }
+      ]
+    },
+    {
+      "id": "hub.features",
+      "kind": "hub",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii",
+      "canonical": "https://chessmettle.com/ru/funkcii",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features"
+        }
+      ]
+    },
+    {
+      "id": "hub.features",
+      "kind": "hub",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features"
+        }
+      ]
+    },
+    {
+      "id": "product.play",
+      "kind": "product",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/play",
+      "canonical": "https://chessmettle.com/en/play",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/play"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/jouer"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/igrat"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xiaqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/play"
+        }
+      ]
+    },
+    {
+      "id": "product.play",
+      "kind": "product",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/jouer",
+      "canonical": "https://chessmettle.com/fr/jouer",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/play"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/jouer"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/igrat"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xiaqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/play"
+        }
+      ]
+    },
+    {
+      "id": "product.play",
+      "kind": "product",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/igrat",
+      "canonical": "https://chessmettle.com/ru/igrat",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/play"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/jouer"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/igrat"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xiaqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/play"
+        }
+      ]
+    },
+    {
+      "id": "product.play",
+      "kind": "product",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/xiaqi",
+      "canonical": "https://chessmettle.com/zh-hans/xiaqi",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/play"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/jouer"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/igrat"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/xiaqi"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/play"
+        }
+      ]
+    },
+    {
+      "id": "feature.chess_mri",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/chess-mri",
+      "canonical": "https://chessmettle.com/en/features/chess-mri",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-mri"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-mri"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-mri"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        }
+      ]
+    },
+    {
+      "id": "feature.chess_mri",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/chess-mri",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/chess-mri",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-mri"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-mri"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-mri"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        }
+      ]
+    },
+    {
+      "id": "feature.chess_mri",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/chess-mri",
+      "canonical": "https://chessmettle.com/ru/funkcii/chess-mri",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-mri"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-mri"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-mri"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        }
+      ]
+    },
+    {
+      "id": "feature.chess_mri",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/chess-mri",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/chess-mri",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-mri"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-mri"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-mri"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-mri"
+        }
+      ]
+    },
+    {
+      "id": "feature.position_dna",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/position-dna",
+      "canonical": "https://chessmettle.com/en/features/position-dna",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/position-dna"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/position-dna"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/position-dna"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        }
+      ]
+    },
+    {
+      "id": "feature.position_dna",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/position-dna",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/position-dna",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/position-dna"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/position-dna"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/position-dna"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        }
+      ]
+    },
+    {
+      "id": "feature.position_dna",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/position-dna",
+      "canonical": "https://chessmettle.com/ru/funkcii/position-dna",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/position-dna"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/position-dna"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/position-dna"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        }
+      ]
+    },
+    {
+      "id": "feature.position_dna",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/position-dna",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/position-dna",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/position-dna"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/position-dna"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/position-dna"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/position-dna"
+        }
+      ]
+    },
+    {
+      "id": "feature.personal_curriculum",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/personal-curriculum",
+      "canonical": "https://chessmettle.com/en/features/personal-curriculum",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/personal-curriculum"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/personal-curriculum"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/personal-curriculum"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        }
+      ]
+    },
+    {
+      "id": "feature.personal_curriculum",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/personal-curriculum",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/personal-curriculum",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/personal-curriculum"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/personal-curriculum"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/personal-curriculum"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        }
+      ]
+    },
+    {
+      "id": "feature.personal_curriculum",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/personal-curriculum",
+      "canonical": "https://chessmettle.com/ru/funkcii/personal-curriculum",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/personal-curriculum"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/personal-curriculum"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/personal-curriculum"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        }
+      ]
+    },
+    {
+      "id": "feature.personal_curriculum",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/personal-curriculum",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/personal-curriculum",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/personal-curriculum"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/personal-curriculum"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/personal-curriculum"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/personal-curriculum"
+        }
+      ]
+    },
+    {
+      "id": "feature.why_not",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/why-not-analysis",
+      "canonical": "https://chessmettle.com/en/features/why-not-analysis",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/why-not-analysis"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/why-not-analysis"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/why-not-analysis"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        }
+      ]
+    },
+    {
+      "id": "feature.why_not",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/why-not-analysis",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/why-not-analysis",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/why-not-analysis"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/why-not-analysis"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/why-not-analysis"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        }
+      ]
+    },
+    {
+      "id": "feature.why_not",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/why-not-analysis",
+      "canonical": "https://chessmettle.com/ru/funkcii/why-not-analysis",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/why-not-analysis"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/why-not-analysis"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/why-not-analysis"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        }
+      ]
+    },
+    {
+      "id": "feature.why_not",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/why-not-analysis",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/why-not-analysis",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/why-not-analysis"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/why-not-analysis"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/why-not-analysis"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/why-not-analysis"
+        }
+      ]
+    },
+    {
+      "id": "feature.conversion_defense",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/conversion-defense",
+      "canonical": "https://chessmettle.com/en/features/conversion-defense",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/conversion-defense"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/conversion-defense"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/conversion-defense"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        }
+      ]
+    },
+    {
+      "id": "feature.conversion_defense",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/conversion-defense",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/conversion-defense",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/conversion-defense"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/conversion-defense"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/conversion-defense"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        }
+      ]
+    },
+    {
+      "id": "feature.conversion_defense",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/conversion-defense",
+      "canonical": "https://chessmettle.com/ru/funkcii/conversion-defense",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/conversion-defense"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/conversion-defense"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/conversion-defense"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        }
+      ]
+    },
+    {
+      "id": "feature.conversion_defense",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/conversion-defense",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/conversion-defense",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/conversion-defense"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/conversion-defense"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/conversion-defense"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/conversion-defense"
+        }
+      ]
+    },
+    {
+      "id": "feature.endgame_mastery",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/endgame-mastery",
+      "canonical": "https://chessmettle.com/en/features/endgame-mastery",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/endgame-mastery"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/endgame-mastery"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/endgame-mastery"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        }
+      ]
+    },
+    {
+      "id": "feature.endgame_mastery",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/endgame-mastery",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/endgame-mastery",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/endgame-mastery"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/endgame-mastery"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/endgame-mastery"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        }
+      ]
+    },
+    {
+      "id": "feature.endgame_mastery",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/endgame-mastery",
+      "canonical": "https://chessmettle.com/ru/funkcii/endgame-mastery",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/endgame-mastery"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/endgame-mastery"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/endgame-mastery"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        }
+      ]
+    },
+    {
+      "id": "feature.endgame_mastery",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/endgame-mastery",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/endgame-mastery",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/endgame-mastery"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/endgame-mastery"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/endgame-mastery"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/endgame-mastery"
+        }
+      ]
+    },
+    {
+      "id": "feature.human_calculation_profiler",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/human-calculation-profiler",
+      "canonical": "https://chessmettle.com/en/features/human-calculation-profiler",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/human-calculation-profiler"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/human-calculation-profiler"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/human-calculation-profiler"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        }
+      ]
+    },
+    {
+      "id": "feature.human_calculation_profiler",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/human-calculation-profiler",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/human-calculation-profiler",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/human-calculation-profiler"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/human-calculation-profiler"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/human-calculation-profiler"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        }
+      ]
+    },
+    {
+      "id": "feature.human_calculation_profiler",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/human-calculation-profiler",
+      "canonical": "https://chessmettle.com/ru/funkcii/human-calculation-profiler",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/human-calculation-profiler"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/human-calculation-profiler"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/human-calculation-profiler"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        }
+      ]
+    },
+    {
+      "id": "feature.human_calculation_profiler",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/human-calculation-profiler",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/human-calculation-profiler",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/human-calculation-profiler"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/human-calculation-profiler"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/human-calculation-profiler"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/human-calculation-profiler"
+        }
+      ]
+    },
+    {
+      "id": "feature.repertoire_intelligence",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/repertoire-intelligence",
+      "canonical": "https://chessmettle.com/en/features/repertoire-intelligence",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/repertoire-intelligence"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/repertoire-intelligence"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/repertoire-intelligence"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "feature.repertoire_intelligence",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/repertoire-intelligence",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/repertoire-intelligence",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/repertoire-intelligence"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/repertoire-intelligence"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/repertoire-intelligence"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "feature.repertoire_intelligence",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/repertoire-intelligence",
+      "canonical": "https://chessmettle.com/ru/funkcii/repertoire-intelligence",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/repertoire-intelligence"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/repertoire-intelligence"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/repertoire-intelligence"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "feature.repertoire_intelligence",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/repertoire-intelligence",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/repertoire-intelligence",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/repertoire-intelligence"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/repertoire-intelligence"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/repertoire-intelligence"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/repertoire-intelligence"
+        }
+      ]
+    },
+    {
+      "id": "feature.digital_twin",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/chess-digital-twin",
+      "canonical": "https://chessmettle.com/en/features/chess-digital-twin",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-digital-twin"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-digital-twin"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-digital-twin"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        }
+      ]
+    },
+    {
+      "id": "feature.digital_twin",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/chess-digital-twin",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/chess-digital-twin",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-digital-twin"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-digital-twin"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-digital-twin"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        }
+      ]
+    },
+    {
+      "id": "feature.digital_twin",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/chess-digital-twin",
+      "canonical": "https://chessmettle.com/ru/funkcii/chess-digital-twin",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-digital-twin"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-digital-twin"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-digital-twin"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        }
+      ]
+    },
+    {
+      "id": "feature.digital_twin",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/chess-digital-twin",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/chess-digital-twin",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/chess-digital-twin"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/chess-digital-twin"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/chess-digital-twin"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/chess-digital-twin"
+        }
+      ]
+    },
+    {
+      "id": "feature.meta_coach",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/meta-coach",
+      "canonical": "https://chessmettle.com/en/features/meta-coach",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/meta-coach"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/meta-coach"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/meta-coach"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        }
+      ]
+    },
+    {
+      "id": "feature.meta_coach",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/meta-coach",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/meta-coach",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/meta-coach"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/meta-coach"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/meta-coach"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        }
+      ]
+    },
+    {
+      "id": "feature.meta_coach",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/meta-coach",
+      "canonical": "https://chessmettle.com/ru/funkcii/meta-coach",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/meta-coach"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/meta-coach"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/meta-coach"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        }
+      ]
+    },
+    {
+      "id": "feature.meta_coach",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/meta-coach",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/meta-coach",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/meta-coach"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/meta-coach"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/meta-coach"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/meta-coach"
+        }
+      ]
+    },
+    {
+      "id": "feature.practical_lab",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/practical-chess-lab",
+      "canonical": "https://chessmettle.com/en/features/practical-chess-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/practical-chess-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/practical-chess-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/practical-chess-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        }
+      ]
+    },
+    {
+      "id": "feature.practical_lab",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/practical-chess-lab",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/practical-chess-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/practical-chess-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/practical-chess-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/practical-chess-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        }
+      ]
+    },
+    {
+      "id": "feature.practical_lab",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/practical-chess-lab",
+      "canonical": "https://chessmettle.com/ru/funkcii/practical-chess-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/practical-chess-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/practical-chess-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/practical-chess-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        }
+      ]
+    },
+    {
+      "id": "feature.practical_lab",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/practical-chess-lab",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/practical-chess-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/practical-chess-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/practical-chess-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/practical-chess-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/practical-chess-lab"
+        }
+      ]
+    },
+    {
+      "id": "feature.advanced_thinking_lab",
+      "kind": "feature",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/features/advanced-thinking-lab",
+      "canonical": "https://chessmettle.com/en/features/advanced-thinking-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        }
+      ]
+    },
+    {
+      "id": "feature.advanced_thinking_lab",
+      "kind": "feature",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/fonctionnalites/advanced-thinking-lab",
+      "canonical": "https://chessmettle.com/fr/fonctionnalites/advanced-thinking-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        }
+      ]
+    },
+    {
+      "id": "feature.advanced_thinking_lab",
+      "kind": "feature",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/funkcii/advanced-thinking-lab",
+      "canonical": "https://chessmettle.com/ru/funkcii/advanced-thinking-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        }
+      ]
+    },
+    {
+      "id": "feature.advanced_thinking_lab",
+      "kind": "feature",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/gongneng/advanced-thinking-lab",
+      "canonical": "https://chessmettle.com/zh-hans/gongneng/advanced-thinking-lab",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/fonctionnalites/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/funkcii/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/gongneng/advanced-thinking-lab"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/features/advanced-thinking-lab"
+        }
+      ]
+    },
+    {
+      "id": "opening.sicilian_defense",
+      "kind": "opening",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/openings/sicilian-defense",
+      "canonical": "https://chessmettle.com/en/openings/sicilian-defense",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures/defense-sicilienne"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty/sicilianskaya-zashchita"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju/xixili-fangyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        }
+      ]
+    },
+    {
+      "id": "opening.sicilian_defense",
+      "kind": "opening",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/ouvertures/defense-sicilienne",
+      "canonical": "https://chessmettle.com/fr/ouvertures/defense-sicilienne",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures/defense-sicilienne"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty/sicilianskaya-zashchita"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju/xixili-fangyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        }
+      ]
+    },
+    {
+      "id": "opening.sicilian_defense",
+      "kind": "opening",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/debyuty/sicilianskaya-zashchita",
+      "canonical": "https://chessmettle.com/ru/debyuty/sicilianskaya-zashchita",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures/defense-sicilienne"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty/sicilianskaya-zashchita"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju/xixili-fangyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        }
+      ]
+    },
+    {
+      "id": "opening.sicilian_defense",
+      "kind": "opening",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/kaiju/xixili-fangyu",
+      "canonical": "https://chessmettle.com/zh-hans/kaiju/xixili-fangyu",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/ouvertures/defense-sicilienne"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/debyuty/sicilianskaya-zashchita"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/kaiju/xixili-fangyu"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/openings/sicilian-defense"
+        }
+      ]
+    },
+    {
+      "id": "glossary.isolated_queen_pawn",
+      "kind": "glossary",
+      "locale": "en",
+      "bcp47": "en",
+      "dir": "ltr",
+      "path": "/en/glossary/isolated-queens-pawn",
+      "canonical": "https://chessmettle.com/en/glossary/isolated-queens-pawn",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire/pion-dame-isole"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar/izolirovannaya-ferzevaya-peshka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu/gu-houbing"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        }
+      ]
+    },
+    {
+      "id": "glossary.isolated_queen_pawn",
+      "kind": "glossary",
+      "locale": "fr",
+      "bcp47": "fr",
+      "dir": "ltr",
+      "path": "/fr/glossaire/pion-dame-isole",
+      "canonical": "https://chessmettle.com/fr/glossaire/pion-dame-isole",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire/pion-dame-isole"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar/izolirovannaya-ferzevaya-peshka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu/gu-houbing"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        }
+      ]
+    },
+    {
+      "id": "glossary.isolated_queen_pawn",
+      "kind": "glossary",
+      "locale": "ru",
+      "bcp47": "ru",
+      "dir": "ltr",
+      "path": "/ru/slovar/izolirovannaya-ferzevaya-peshka",
+      "canonical": "https://chessmettle.com/ru/slovar/izolirovannaya-ferzevaya-peshka",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire/pion-dame-isole"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar/izolirovannaya-ferzevaya-peshka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu/gu-houbing"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        }
+      ]
+    },
+    {
+      "id": "glossary.isolated_queen_pawn",
+      "kind": "glossary",
+      "locale": "zh-hans",
+      "bcp47": "zh-Hans",
+      "dir": "ltr",
+      "path": "/zh-hans/shuyu/gu-houbing",
+      "canonical": "https://chessmettle.com/zh-hans/shuyu/gu-houbing",
+      "state": "PUBLISHED",
+      "hreflang": [
+        {
+          "hreflang": "en",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        },
+        {
+          "hreflang": "fr",
+          "href": "https://chessmettle.com/fr/glossaire/pion-dame-isole"
+        },
+        {
+          "hreflang": "ru",
+          "href": "https://chessmettle.com/ru/slovar/izolirovannaya-ferzevaya-peshka"
+        },
+        {
+          "hreflang": "zh-Hans",
+          "href": "https://chessmettle.com/zh-hans/shuyu/gu-houbing"
+        },
+        {
+          "hreflang": "x-default",
+          "href": "https://chessmettle.com/en/glossary/isolated-queens-pawn"
+        }
+      ]
+    }
+  ]
+}

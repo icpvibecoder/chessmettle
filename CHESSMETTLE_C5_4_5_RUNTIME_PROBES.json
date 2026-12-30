@@ -1,0 +1,89 @@
+{
+  "schema": "chessmettle.c5-45.runtime-probes.v1",
+  "generatedAt": "2026-10-31T22:24:25.977Z",
+  "pass": true,
+  "passCount": 16,
+  "total": 16,
+  "results": [
+    {
+      "name": "nested RAV preserves only the main line",
+      "pass": true,
+      "detail": "[\"e4\",\"e5\",\"Nf3\",\"Nc6\"]"
+    },
+    {
+      "name": "escaped PGN tag values decode",
+      "pass": true,
+      "detail": "Coach \"A\""
+    },
+    {
+      "name": "attached NAG does not poison SAN",
+      "pass": true,
+      "detail": "[\"e4\",\"e5\"]"
+    },
+    {
+      "name": "tag and movetext result mismatch fails clearly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "unterminated RAV fails clearly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "nested annotated PGN replays the legal main line",
+      "pass": true,
+      "detail": "4"
+    },
+    {
+      "name": "ordinary adapter reconstructs full startpos history",
+      "pass": true,
+      "detail": "position startpos moves g1f3 g8f6 f3g1 f6g8"
+    },
+    {
+      "name": "bare FEN remains history-incomplete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mismatched supplied history fails closed to current FEN",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "strict FEN can remain valid for composed analysis position",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "promotion-budget impossibility is labelled non-real-game",
+      "pass": true,
+      "detail": "White has 1 extra promoted piece(s) but only 0 pawn(s) are missing to account for them."
+    },
+    {
+      "name": "standard start remains plausible real-game evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "composed setup is evidence-ineligible without blocking analysis parsing",
+      "pass": true,
+      "detail": "White has 1 extra promoted piece(s) but only 0 pawn(s) are missing to account for them."
+    },
+    {
+      "name": "FEN without SetUp 1 is rejected",
+      "pass": true,
+      "detail": "A PGN FEN header requires SetUp \"1\"."
+    },
+    {
+      "name": "SetUp 1 without FEN is rejected",
+      "pass": true,
+      "detail": "PGN SetUp \"1\" requires a FEN header."
+    },
+    {
+      "name": "localized hub bodies are unique per topic in every published locale",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

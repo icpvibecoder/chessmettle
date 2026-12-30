@@ -1,0 +1,152 @@
+{
+  "generatedAt": "2026-10-06T09:53:09.131Z",
+  "total": 15,
+  "failures": 0,
+  "results": [
+    {
+      "id": "trainer-empty",
+      "actual": {
+        "valid": false,
+        "reason": "This training task has no solution line."
+      },
+      "expected": "invalid",
+      "pass": true
+    },
+    {
+      "id": "trainer-illegal",
+      "actual": {
+        "valid": false,
+        "reason": "Solution step 1 (e2e5) is illegal in the supplied position."
+      },
+      "expected": "invalid",
+      "pass": true
+    },
+    {
+      "id": "trainer-legal",
+      "actual": {
+        "valid": true,
+        "reason": null
+      },
+      "expected": "valid",
+      "pass": true
+    },
+    {
+      "id": "null-engine",
+      "actual": {
+        "nullRejected": true,
+        "nullMessage": "Objective engine analysis is unavailable. No review score or learning update was saved."
+      },
+      "expected": "reject/no score",
+      "pass": true
+    },
+    {
+      "id": "predictions-not-observations",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "id": "benchmark-repeat",
+      "actual": {
+        "trustworthy": false,
+        "distinctBlindItems": 1,
+        "isolatedAttempts": 1
+      },
+      "expected": "false/1/1",
+      "pass": true
+    },
+    {
+      "id": "benchmark-transfer-count",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "id": "benchmark-start-legality",
+      "actual": [],
+      "expected": [],
+      "pass": true
+    },
+    {
+      "id": "unknown-endgames",
+      "actual": [
+        null
+      ],
+      "expected": [
+        null
+      ],
+      "pass": true
+    },
+    {
+      "id": "unknown-calculation",
+      "actual": {
+        "evidence": 0,
+        "primaryFailure": "insufficient evidence",
+        "measured": false
+      },
+      "expected": "0/insufficient/false",
+      "pass": true
+    },
+    {
+      "id": "unknown-repertoire",
+      "actual": {
+        "recall": null,
+        "understanding": null,
+        "handling": null,
+        "risk": null
+      },
+      "expected": "all null",
+      "pass": true
+    },
+    {
+      "id": "unknown-conversion-defense",
+      "actual": {
+        "conversion": null,
+        "defense": null
+      },
+      "expected": "null/null",
+      "pass": true
+    },
+    {
+      "id": "retention-fixed",
+      "actual": {
+        "day1": "2026-01-08T00:00:00Z",
+        "day2": "2026-01-08T00:00:00Z"
+      },
+      "expected": "same persisted date",
+      "pass": true
+    },
+    {
+      "id": "legacy-retention-anchor",
+      "actual": "2026-01-08T00:00:00.000Z",
+      "expected": "2026-01-08T00:00:00.000Z",
+      "pass": true
+    },
+    {
+      "id": "attempt-ledger-append-only",
+      "actual": [
+        {
+          "id": "immutable",
+          "kind": "attempt",
+          "taskId": "t",
+          "taskVersion": 1,
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "occurredAt": "2026-10-06T00:00:00Z",
+          "startedAt": null,
+          "assisted": false,
+          "firstAttempt": true,
+          "retryCount": 0,
+          "actualMoves": [
+            "e2e4"
+          ],
+          "outcome": "success"
+        }
+      ],
+      "expected": {
+        "one": true,
+        "unchanged": true
+      },
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[PASS] Quick/Deep/Maximum remain separate engine identities — No Lite-as-full relabelling.
+[PASS] Deep explicitly falls back to Quick — Deep remains usable without misrepresenting the provider.
+[PASS] Maximum has full fallback chain — Maximum → Deep → Quick is explicit in provenance.
+[PASS] Requested mode preserved in fallback provenance — UI/analytics can distinguish requested vs actual tier.
+[PASS] Readiness preflight validates local full-asset manifest — Large WASM is not downloaded merely to paint readiness.
+[PASS] Maximum checks browser isolation/threading — Maximum cannot claim readiness on unsupported browsers/devices.
+[PASS] Engine readiness UI is wired into real deep analysis — Status is user-visible in the actual analysis surface.
+[PASS] Full Stockfish vendor script remains pinned — Acquisition is deterministic/pinned.
+[PASS] Static full-engine integrity verifier remains present — Production promotion requires local hash evidence.
+[PASS] Optional Lc0/Maia remain same-origin/checksum gated — No frontend secrets or unqualified checkpoint activation.
+[PASS] Optional models cannot override Stockfish authority — Lc0/Maia remain supplementary.
+[PASS] Phase 4 package scripts are available — UserLAnd can acquire, verify and audit explicitly.
+[PASS] Real .old upgrade baseline preserved — Deployment repair baseline is still present.
+[PASS] Phase 48 production architecture preserved — Engine work did not overwrite corpus architecture.
+[PASS] Phase 1/2/3 handoffs preserved — Cumulative package provenance remains intact.
+
+Phase 4 source audit: 15/15 PASS.
+[RUNTIME-ASSETS REVIEW] Full Stockfish binaries are not bundled in this source environment. Quick is operational; Deep/Maximum use explicit fallback until UserLAnd vendoring + verification completes.

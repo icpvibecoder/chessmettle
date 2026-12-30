@@ -1,0 +1,102 @@
+{
+  "schema": "chessmettle.repair-c5-adversarial-probes.v2",
+  "generatedAt": "2026-10-31T22:24:27.984Z",
+  "pass": true,
+  "count": 23,
+  "results": [
+    {
+      "name": "benign preview/staging prose is allowed",
+      "pass": true
+    },
+    {
+      "name": "Caffeine draft host is blocked",
+      "pass": true
+    },
+    {
+      "name": "localhost URL is blocked",
+      "pass": true
+    },
+    {
+      "name": "staging host is blocked",
+      "pass": true
+    },
+    {
+      "name": "preview host is blocked",
+      "pass": true
+    },
+    {
+      "name": "CLI host scan accepts benign prose",
+      "pass": true,
+      "detail": "[check-forbidden-hosts] Clean — scanned 1 files, no forbidden endpoints.\n"
+    },
+    {
+      "name": "CLI host scan rejects real preview endpoint",
+      "pass": true,
+      "detail": "[check-forbidden-hosts] Forbidden hosts found in production output:\n  - bad.js: preview.example.com (preview host)\n\nUse the single configured production origin and rebuild.\n"
+    },
+    {
+      "name": "unqualified corpus cannot be claimed",
+      "pass": true
+    },
+    {
+      "name": "uncertified full engines cannot be claimed",
+      "pass": true
+    },
+    {
+      "name": "missing required physical-device evidence blocks",
+      "pass": true
+    },
+    {
+      "name": "missing deployed operator evidence blocks",
+      "pass": true
+    },
+    {
+      "name": "test harness repairs matchMedia after each test",
+      "pass": true
+    },
+    {
+      "name": "adaptive training focus type is tied to stored mistake schema",
+      "pass": true
+    },
+    {
+      "name": "scenario scaling preserves unknown forecasts",
+      "pass": true
+    },
+    {
+      "name": "unknown calculation dimensions do not become representation scores",
+      "pass": true
+    },
+    {
+      "name": "unknown candidate-generation score cannot create candidate-entropy prediction",
+      "pass": true
+    },
+    {
+      "name": "unavailable objective sentinel is not comparable",
+      "pass": true
+    },
+    {
+      "name": "unavailable sentinel cannot manufacture a perfect review",
+      "pass": true
+    },
+    {
+      "name": "terminal rules state is absorbing",
+      "pass": true
+    },
+    {
+      "name": "equivalent mate-in-two Rb1 line validates",
+      "pass": true
+    },
+    {
+      "name": "ten repetitions cannot create stable concept mastery",
+      "pass": true
+    },
+    {
+      "name": "reveal survives task alias/remount identity",
+      "pass": true
+    },
+    {
+      "name": "portable restore preserves local and imported exposure history",
+      "pass": true
+    }
+  ]
+}

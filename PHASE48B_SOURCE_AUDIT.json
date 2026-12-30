@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "phase": "48B",
+  "generatedAt": "2026-10-04T09:53:18.723Z",
+  "passes": [
+    "artifact present: training/phase48b/corpus-ingest.mjs",
+    "artifact present: training/phase48b/run.sh",
+    "artifact present: training/phase48b/config.example.json",
+    "artifact present: training/phase48b/tsconfig.rules.json",
+    "artifact present: training/phase48b/scripts/build-rules-runtime.mjs",
+    "artifact present: training/phase48b/tests/run-fixture-tests.mjs",
+    "artifact present: training/phase48b/fixtures/mini-standard.pgn.fixture",
+    "artifact present: docs/phase48b/PIPELINE.md",
+    "artifact present: PHASE48B_VALIDATE_USERLAND.sh",
+    "artifact present: PHASE48B_HANDOFF.md",
+    "artifact present: PHASE48B_SOURCE_VERIFICATION.md",
+    "artifact present: PHASE48B_STATUS.json",
+    "artifact present: PHASE48B_PIPELINE_ARCHITECTURE.md",
+    "production shard target=75000",
+    "streaming/filtering/checkpoint/dedup/shard pipeline capabilities present",
+    "normal Caffeine/frontend build scripts do not invoke heavy ingestion",
+    "Phase48A application manifest still contains zero corpus shards and ingestion runs",
+    "no generated corpus shards or large dataset payloads bundled into application source"
+  ],
+  "failures": []
+}

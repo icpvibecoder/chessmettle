@@ -1,0 +1,40 @@
+PASS  shared responsive disclosure exists
+PASS  thumb-reachable mobile task bar exists
+PASS  compact language menu exists
+PASS  PageLayout enables site-wide mobile density
+PASS  AppShell mounts mobile task bar
+PASS  SiteHeader exposes compact locale control
+PASS  Footer uses mobile progressive disclosure
+PASS  Breadcrumbs protect narrow viewports
+PASS  global mobile compression rules exist
+PASS  analysis input becomes progressive disclosure
+PASS  analysis advanced engine is lazy on mobile
+PASS  analysis move evidence is compactable
+PASS  training keeps advanced intelligence behind disclosure
+PASS  intelligence center progressively discloses lower systems
+PASS  localized pages retain content with mobile compression
+PASS  HomePage.tsx uses mobile card rail
+PASS  LearnPage.tsx uses mobile card rail
+PASS  ToolsPage.tsx uses mobile card rail
+PASS  GamesPage.tsx uses mobile card rail
+PASS  OpeningsPage.tsx uses mobile card rail
+PASS  TacticsPage.tsx uses mobile card rail
+PASS  EndgamesPage.tsx uses mobile card rail
+PASS  ResourcesPage.tsx uses mobile card rail
+PASS  ResearchPage.tsx uses mobile card rail
+PASS  PawnStructuresPage.tsx uses mobile card rail
+PASS  ChessTermsPage.tsx uses mobile card rail
+PASS  shared PageLayout remains broad site primitive — 37/37 page modules use PageLayout; remaining special routes inherit AppShell mobile chrome
+PASS  fake chessanvil.local origin remains removed
+PASS  superseded extra migration remains removed
+PASS  folded migration remains present
+PASS  real .old stable baseline preserved — 1899 bytes · 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved analysis-controller.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 1 site-wide mobile UX audit: 38/38 PASS

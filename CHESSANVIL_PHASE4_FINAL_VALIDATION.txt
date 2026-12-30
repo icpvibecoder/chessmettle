@@ -1,0 +1,51 @@
+CHESSANVIL PHASE 4 — ANALYTICS + RETENTION MEASUREMENT
+FINAL VALIDATION
+
+IMPLEMENTATION: PASS
+PRODUCTION CERTIFICATION: REVIEW
+
+PASS — source/environment evidence
+- Phase 4 product-metrics audit: 28/28
+- TypeScript 5.8.3 parser/transpile scan: 365 files, 0 syntax errors
+- Phase 1 release-integrity regression
+- Phase 2 localized-output source regression
+- Phase 3 native-activation regression: 241 checks
+- Multilingual registry/source audit
+- SEO/activation/retention source regression
+- Real .old deployment-baseline source gate
+- Final-release source gate with historical migration prefix preserved
+- Stockfish Lite asset integrity
+- Phase 48H storage/external-corpus source audit
+- Cumulative source validator: 10 PASS / 5 REVIEW / 0 BLOCK
+
+PHASE 4 SEMANTICS
+- Site-wide first-party aggregate collector is bounded and identity-free.
+- Aggregate payload contains only fixed event + bounded locale + bounded semantic entry + optional activation cohort day.
+- Server derives observation day.
+- Admin-only aggregate reporting.
+- sign_in_attempted is separate from sign_in_succeeded.
+- valid_import only follows a valid import.
+- analysis task start is separate from usable analysis completion.
+- mistake_saved follows actual storage.
+- training start / failed attempt / reveal / abandon / terminal completion are distinct.
+- One session_started denominator per browser session.
+- Activation cohort is established by first usable analysis or completed drill.
+- D7 return window means activation days 7-13.
+- D30 return window means activation days 30-36.
+- PGN/FEN/moves/usernames/Principal/URLs/query strings/free-form text are excluded from aggregate contract.
+
+REVIEW — not executable in this container
+- Motoko stable-state migration compile/upgrade compatibility against real .old predecessor
+- Caffeine-generated Candid/bindgen parity
+- Full dependency-backed TypeScript check
+- Biome project check
+- Focused Phase 4 and full Vitest suites
+- Real Vite production build and post-build SEO/security/payload checks
+- caffeine check --fix
+- caffeine preview --build
+
+Run:
+  chmod +x CHESSANVIL_PHASE4_VALIDATE_USERLAND.sh
+  ./CHESSANVIL_PHASE4_VALIDATE_USERLAND.sh
+
+Do not mark Phase 4 production-certified until that validator completes with zero BLOCK and zero REVIEW.

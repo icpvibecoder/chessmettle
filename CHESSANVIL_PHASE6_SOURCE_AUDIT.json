@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "phase": 6,
+  "checks": 14,
+  "productionClaim": false,
+  "claim100M": false,
+  "qualifiedTier": "NONE",
+  "deep": "REVIEW",
+  "maximum": "REVIEW"
+}

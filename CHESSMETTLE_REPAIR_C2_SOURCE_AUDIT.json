@@ -1,0 +1,120 @@
+{
+  "schema": "chessmettle.repair-c2.source-audit.v1",
+  "generatedAt": "2026-10-31T22:24:24.448Z",
+  "phase": "C2 — Chess Input & Curriculum Integrity",
+  "checks": [
+    {
+      "name": "shared strict FEN validator exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "strict validator checks castling/en-passant/material invariants",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "player FEN loading uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "engine profile FEN ingress uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "training task ingress uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "trainer supports verified equivalent solution variants",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PGN FEN header ingress uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FEN tools use the shared strict validator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference corpus searches validate positions before hashing/querying",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "king capture cannot be generated as a legal move",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "same-complex bishop dead positions ignore ownership",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "draw state carries typed reasons and claimability",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "threefold/fifty are claims while fivefold/75 are automatic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "draw UI distinguishes terminal reasons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "play surface exposes draw claim action only to player to move",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "computer claims an available draw rather than searching another move",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "audited opening seed now grades Nxe5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Lucena fixture is a real bridge-building structure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Philidor fixture uses the defensive third-rank structure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rook-pawn exercise now includes the opposing rook",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 adversarial regression suite is present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 executable runtime probe is present",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "pass": true
+}

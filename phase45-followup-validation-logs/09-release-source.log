@@ -1,0 +1,8 @@
+===== 09-release-source =====
+[phase6e] PASS project-identity: 01a0eede-0034-73f9-b74b-97f65dbe4fde
+[phase6e] PASS stable-baseline: 1899 bytes; 2 migrations
+[phase6e] PASS stockfish: 19.0.0 lite-single; one JS loader + one WASM
+[phase6e] PASS public-sitemaps: 10 child sitemaps; 240 unique URLs
+[phase6e] PASS robots: canonical sitemap declared; /404 excluded
+[phase6e] PASS dist-release: deferred until production build
+[phase6e] PASS — final source audit completed with 6 gate groups.

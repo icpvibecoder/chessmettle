@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "experiment_id": "phase45-search-spsa-pilot",
+  "phase": 45,
+  "status": "review",
+  "seed": 450301,
+  "engine": "pinned-stockfish19-source-compatible-build",
+  "network": "official-stockfish19-champion-net",
+  "isolated_from_nnue_changes": true,
+  "resource_caps": {
+    "max_iterations": 12,
+    "games_per_iteration": 40,
+    "max_total_games": 480,
+    "max_wall_hours": 12,
+    "no_paid_compute_provisioning": true,
+    "no_public_fishtest_submission": true
+  },
+  "spsa": {
+    "a": 0.08,
+    "c": 0.04,
+    "alpha": 0.602,
+    "gamma": 0.101
+  },
+  "parameters": [
+    {"name": "ExampleSearchParameterA", "initial": 0.0, "min": -1.0, "max": 1.0, "step": 0.05, "source_compatibility": "must-be-verified-before-run"},
+    {"name": "ExampleSearchParameterB", "initial": 0.0, "min": -1.0, "max": 1.0, "step": 0.05, "source_compatibility": "must-be-verified-before-run"}
+  ],
+  "validation": {
+    "balanced_opening_pairs": true,
+    "independent_openings_required": true,
+    "time_controls": ["short", "target", "long"],
+    "decision_rule": {
+      "type": "sprt_or_equivalent_prespecified",
+      "elo0": 0.0,
+      "elo1": 4.0,
+      "alpha": 0.05,
+      "beta": 0.05
+    },
+    "inconclusive_is_review": true
+  },
+  "note": "Placeholder parameter names intentionally BLOCK actual tuning until source-compatible tunables and bounds are reviewed and pinned."
+}

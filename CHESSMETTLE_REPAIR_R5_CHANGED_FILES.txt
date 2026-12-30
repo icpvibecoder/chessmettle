@@ -1,0 +1,34 @@
+CHESSANVIL_PHASE8_SOURCE_AUDIT.json -> CHESSANVIL_PHASE8_SOURCE_AUDIT.json
+Only in .: CHESSMETTLE_REPAIR_R5_BACKEND_DIFF.txt
+Only in .: CHESSMETTLE_REPAIR_R5_CHANGED_FILES.txt
+Only in .: CHESSMETTLE_REPAIR_R5_CONTENT_TRUST.json
+Only in .: CHESSMETTLE_REPAIR_R5_DEVICE_CAPTURE.md
+Only in .: CHESSMETTLE_REPAIR_R5_DEVICE_EVIDENCE_TEMPLATE.json
+Only in .: CHESSMETTLE_REPAIR_R5_HANDOFF.md
+Only in .: CHESSMETTLE_REPAIR_R5_LIVE_AUDIT.sh
+Only in .: CHESSMETTLE_REPAIR_R5_OLD_BACKEND_DIFF.txt
+Only in .: CHESSMETTLE_REPAIR_R5_OLD_BASELINE.sha256
+Only in .: CHESSMETTLE_REPAIR_R5_SOURCE_AUDIT.json
+Only in .: CHESSMETTLE_REPAIR_R5_STATUS.json
+Only in .: CHESSMETTLE_REPAIR_R5_TYPESCRIPT_PARSE.json
+Only in .: CHESSMETTLE_REPAIR_R5_VALIDATE_USERLAND.sh
+Only in .: CHESSMETTLE_REPAIR_R5_VALIDATION_SUMMARY.txt
+MULTILINGUAL_SOURCE_AUDIT.json -> MULTILINGUAL_SOURCE_AUDIT.json
+src/frontend/package.json -> src/frontend/package.json
+src/frontend/public/sw.js -> src/frontend/public/sw.js
+src/frontend/scripts/activation-polish-phase3-audit.mjs -> src/frontend/scripts/activation-polish-phase3-audit.mjs
+src/frontend/scripts/performance-budget.mjs -> src/frontend/scripts/performance-budget.mjs
+src/frontend/scripts/phase7-search-mobile-audit.mjs -> src/frontend/scripts/phase7-search-mobile-audit.mjs
+src/frontend/scripts/prerender-public-routes.mjs -> src/frontend/scripts/prerender-public-routes.mjs
+Only in ./src/frontend/scripts: repair-r5-content-trust-audit.cjs
+Only in ./src/frontend/scripts: repair-r5-device-evidence-audit.mjs
+Only in ./src/frontend/scripts: repair-r5-launch-source-audit.mjs
+Only in ./src/frontend/src/__tests__: repair-r5-content-trust.test.ts
+src/frontend/src/components/editorial/ContactIssueForm.tsx -> src/frontend/src/components/editorial/ContactIssueForm.tsx
+src/frontend/src/data/editorial-pages.ts -> src/frontend/src/data/editorial-pages.ts
+src/frontend/src/data/i18n/multilingual-registry.json -> src/frontend/src/data/i18n/multilingual-registry.json
+src/frontend/src/data/phase7-worked-lessons.ts -> src/frontend/src/data/phase7-worked-lessons.ts
+src/frontend/src/hooks/use-stockfish.ts -> src/frontend/src/hooks/use-stockfish.ts
+Only in ./src/frontend/src/lib: observability
+src/frontend/src/main.tsx -> src/frontend/src/main.tsx
+src/frontend/src/pages/PlayComputerPage.tsx -> src/frontend/src/pages/PlayComputerPage.tsx

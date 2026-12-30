@@ -1,0 +1,50 @@
+PASS  board defines eight equal grid rows
+PASS  board buttons fill each grid cell
+PASS  starter/due task renders before daily status
+PASS  daily status is a compact mobile rail
+PASS  analysis optional recall uses mobile disclosure
+PASS  analysis PGN input is compact on phones
+PASS  home primary training action moved into page header
+PASS  home has only one primary training CTA marker
+PASS  whole shell reserves mobile task-bar clearance
+PASS  focus scrolling reserves fixed-bar space
+PASS  footer attribution is persistently underlined
+PASS  rail accessibility helper is mounted globally
+PASS  mobile rails become keyboard focusable
+PASS  mobile rails have accessible region naming
+PASS  mobile rail arrow-key scrolling implemented
+PASS  mobile rail Home/End keyboard support implemented
+PASS  mobile rails expose visible focus treatment
+PASS  localized home active state uses semantic route identity
+PASS  localized product hub active states use semantic identity
+PASS  quick task labels come from localized chrome copy
+PASS  language menu maps root home into localized semantic route
+PASS  language switcher maps root home into localized semantic route
+PASS  header keeps product locale outside prefixed routes
+PASS  mobile nav keeps product locale outside prefixed routes
+PASS  footer keeps product locale outside prefixed routes
+PASS  advanced Intelligence/Reference chrome is localized
+PASS  Intelligence page shell uses locale-aware copy
+PASS  Intelligence directory controls use locale-aware copy
+PASS  non-English directory prose avoids raw English evidence notes
+PASS  global feature search controls use locale-aware copy
+PASS  Intelligence locale file covers four published locales
+PASS  localized Intelligence breadcrumb returns to locale home
+PASS  desktop intelligence shortcut carries locale
+PASS  R1 behavioral suite retained
+PASS  R1 truth audit retained
+PASS  Phase 5 corpus audit retained
+PASS  en: R2 chrome copy complete
+PASS  en: generated runtime carries R2 chrome copy
+PASS  en: compact recall copy localized
+PASS  fr: R2 chrome copy complete
+PASS  fr: generated runtime carries R2 chrome copy
+PASS  fr: compact recall copy localized
+PASS  ru: R2 chrome copy complete
+PASS  ru: generated runtime carries R2 chrome copy
+PASS  ru: compact recall copy localized
+PASS  zh-hans: R2 chrome copy complete
+PASS  zh-hans: generated runtime carries R2 chrome copy
+PASS  zh-hans: compact recall copy localized
+
+Repair R2 access/UX audit: 48/48 PASS

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "phase": "48A",
+  "mode": "source",
+  "generatedAt": "2026-10-04T09:53:18.672Z",
+  "counts": {
+    "sources": 4,
+    "approvedSources": 3,
+    "shards": 0,
+    "ingestionRuns": 0
+  },
+  "passes": [
+    "bulk corpus explicitly excluded from application package",
+    "zero bulk shards in Phase 48A",
+    "zero ingestion runs claimed",
+    "only approved Lichess standard/puzzle/evaluation source classes enabled",
+    "Lichess Broadcast isolated from approved corpus ingestion",
+    "required typed corpus structures present",
+    "game and position record field contracts checked",
+    "no bulk corpus payload detected in application source",
+    "artifact present: src/frontend/src/corpus/licensing.ts",
+    "artifact present: src/frontend/src/corpus/storage.ts",
+    "artifact present: src/frontend/src/pages/DataSourcesPage.tsx",
+    "artifact present: docs/phase48a/ARCHITECTURE.md"
+  ],
+  "failures": []
+}

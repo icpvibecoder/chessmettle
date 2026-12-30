@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "corpusVersion": "phase48c-pilot-v1",
+  "createdAt": "2026-10-03T00:00:00Z",
+  "targetGames": 1000000,
+  "minimumPilotGames": 950000,
+  "maximumPilotGames": 1050000,
+  "gameShardSize": 75000,
+  "positionPartitions": 16,
+  "allowedTimeControls": ["classical", "rapid", "blitz"],
+  "yearBands": [
+    {"id":"historical-2013-2016","min":2013,"max":2016},
+    {"id":"growth-2017-2020","min":2017,"max":2020},
+    {"id":"modern-2021-2023","min":2021,"max":2023},
+    {"id":"recent-2024-plus","min":2024,"max":9999}
+  ],
+  "sampling": {
+    "strategy": "sqrt-balanced-composite-strata-v1",
+    "dimensions": ["yearBand","ratingBucket","timeControl","result","ecoFamily"]
+  },
+  "allowSmallPilotForTesting": false
+}

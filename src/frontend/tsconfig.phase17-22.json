@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": [],
+    "skipLibCheck": true,
+    "noEmit": true
+  },
+  "include": [
+    "src/lib/training/evidence-ledger.ts",
+    "src/lib/training/endgame-mastery.ts",
+    "src/lib/training/calculation-profiler.ts",
+    "src/lib/repertoire/repertoire-intelligence.ts",
+    "src/lib/training/adversarial-sparring-v2.ts",
+    "src/lib/training/retention-engine.ts",
+    "src/lib/player/capability-model-v2.ts"
+  ]
+}

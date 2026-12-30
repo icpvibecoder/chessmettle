@@ -1,0 +1,27 @@
+ChessAnvil Repair R2 validation summary
+======================================
+Baseline: cumulative Repair R1 source
+Status: R2_SOURCE_REPAIRED / R3_RELEASE_INTEGRITY_PENDING / PRODUCTION_BLOCKED
+
+PASS — R2 access/UX source audit: 48/48
+PASS — R1 behavioral chess-truth regression: 19/19
+PASS — R1 source truth regression: 32/32
+PASS — TypeScript/TSX parser: 394 files / 0 syntax errors
+PASS — Phase 1 mobile structural guard: 38/38
+PASS — Phase 2 intelligence structural guard: 39/39
+PASS — Phase 3 activation/native polish guard: 96/96
+PASS — Phase 4 engine structural guard: 15/15
+PASS — Phase 5 corpus/reference structural guard: 20/20
+PASS — Search/mobile regression: 143/143
+PASS — Multilingual SEO source audit: 4 published locales / 96 localized URLs / 24 semantic clusters
+PASS — Release source inventory: 336 public URLs preserved
+PASS — Phase 48D/48E/48F/48G/48H architecture regressions
+PASS — Backend byte-diff vs R1: unchanged
+PASS — .old stable backend baseline hash unchanged
+
+REVIEW/BLOCK UNTIL R3/R4:
+- Dependency-backed pnpm typecheck, Biome and full official Vitest are not certified in this build environment.
+- Dependency advisory remediation/triage is R3.
+- Physical Android/iPhone board/focus/viewport measurements are not reproduced here.
+- Caffeine Candid parity, stable-state upgrade rehearsal, identity continuity and live route refresh are R4.
+- Native editorial review of every deep diagnostic paragraph remains launch-certification work.

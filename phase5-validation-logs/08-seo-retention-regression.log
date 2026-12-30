@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "phase": "SEO_ACTIVATION_RETENTION_REPAIR",
+  "registry": {
+    "localeCount": 4,
+    "semanticClusters": 24,
+    "localizedUrls": 96
+  },
+  "checks": {
+    "registryBackedTaskTargets": true,
+    "registryBackedProductLocaleCopy": true,
+    "featureContentDistinctive": true,
+    "concreteFenExamples": true,
+    "crawlDepthAtMost3": true,
+    "nativeTaskHandoff": true,
+    "firstValueOrdering": true,
+    "analyticsSemantics": true,
+    "staticSocialMetadata": true,
+    "newerRoutesPreserved": true,
+    "bulkCorpusBundled": false
+  },
+  "failures": [],
+  "notes": []
+}

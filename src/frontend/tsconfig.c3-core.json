@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "baseUrl": ".",
+    "paths": {"@/*": ["src/*"]}
+  },
+  "include": [
+    "src/lib/chess/engine-semantics.ts",
+    "src/lib/chess/engine-search-scheduler.ts",
+    "src/lib/chess/stockfish-adapter.ts",
+    "src/lib/chess/multipv.ts",
+    "src/lib/chess/practical-intelligence.ts",
+    "src/lib/phase45/types.ts",
+    "src/lib/phase45/engine-profiles.ts",
+    "src/lib/phase45/phase45-engine.ts",
+    "src/lib/phase45/analysis-controller.ts",
+    "src/lib/player/automated-review.ts"
+  ]
+}

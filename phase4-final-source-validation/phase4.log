@@ -1,0 +1,149 @@
+{
+  "status": "PASS",
+  "phase": 4,
+  "checks": 28,
+  "passed": 28,
+  "failures": [],
+  "details": [
+    {
+      "name": "backend-event-enum",
+      "ok": true,
+      "detail": "fixed aggregate metric variants present in backend type contract"
+    },
+    {
+      "name": "backend-state-migration",
+      "ok": true,
+      "detail": "20261004_105500.mo"
+    },
+    {
+      "name": "historical-migrations-preserved",
+      "ok": true,
+      "detail": "00000000_000000.mo, 20260930_071500.mo, 20261004_105500.mo"
+    },
+    {
+      "name": "actor-stable-fields-type-only",
+      "ok": true,
+      "detail": "new durable fields are declared type-only in actor"
+    },
+    {
+      "name": "anonymous-aggregate-write",
+      "ok": true,
+      "detail": "collector does not persist or branch on caller identity"
+    },
+    {
+      "name": "bounded-aggregate-storage",
+      "ok": true,
+      "detail": "rolling retention plus unique-row cap"
+    },
+    {
+      "name": "admin-read-protection",
+      "ok": true,
+      "detail": "aggregate reporting is admin-only"
+    },
+    {
+      "name": "server-day-derived",
+      "ok": true,
+      "detail": "server derives observation day; metric contract contains no path/principal field"
+    },
+    {
+      "name": "candid-bindings",
+      "ok": true,
+      "detail": "frontend bindings include additive metrics API"
+    },
+    {
+      "name": "aggregate-payload-minimal",
+      "ok": true,
+      "detail": "browser aggregate payload exposes only event/locale/entry/cohortDay"
+    },
+    {
+      "name": "query-stripped-local",
+      "ok": true,
+      "detail": "local diagnostic path strips query/hash"
+    },
+    {
+      "name": "semantic-entry-sanitized",
+      "ok": true,
+      "detail": "semantic entries are bounded/sanitized before queueing"
+    },
+    {
+      "name": "offline-queue",
+      "ok": true,
+      "detail": "bounded best-effort queue survives temporary offline state"
+    },
+    {
+      "name": "bridge-mounted",
+      "ok": true,
+      "detail": "site-wide first-party aggregate bridge mounted"
+    },
+    {
+      "name": "session-denominator",
+      "ok": true,
+      "detail": "one aggregate session start per browser session"
+    },
+    {
+      "name": "activation-cohort",
+      "ok": true,
+      "detail": "first usable analysis/training completion establishes local activation cohort"
+    },
+    {
+      "name": "honest-retention-windows",
+      "ok": true,
+      "detail": "D7/D30 labels match explicit observation windows"
+    },
+    {
+      "name": "sign-in-attempts-separated",
+      "ok": true,
+      "detail": "navigation records attempts, not premature successes"
+    },
+    {
+      "name": "sign-in-success-confirmed",
+      "ok": true,
+      "detail": "success only follows authenticated state after an attempt"
+    },
+    {
+      "name": "valid-import-only",
+      "ok": true,
+      "detail": "paste and remote imports count only when valid games exist"
+    },
+    {
+      "name": "analysis-start-result-separated",
+      "ok": true,
+      "detail": "analysis start and usable completion are separate"
+    },
+    {
+      "name": "mistake-save-explicit",
+      "ok": true,
+      "detail": "mistake save counts only after stored positions exist"
+    },
+    {
+      "name": "trainer-lifecycle-hooks",
+      "ok": true,
+      "detail": "trainer exposes reveal/abandon lifecycle without chess payload"
+    },
+    {
+      "name": "training-outcomes-separated",
+      "ok": true,
+      "detail": "failed/revealed/abandoned/completed drill outcomes are distinct"
+    },
+    {
+      "name": "localized-landing-attribution",
+      "ok": true,
+      "detail": "localized SEO landings carry safe semantic page ID and locale"
+    },
+    {
+      "name": "admin-dashboard",
+      "ok": true,
+      "detail": "noindex account surface exposes admin-only aggregate funnel"
+    },
+    {
+      "name": "privacy-disclosure",
+      "ok": true,
+      "detail": "privacy page describes aggregate scope and windows"
+    },
+    {
+      "name": "no-new-public-route",
+      "ok": true,
+      "detail": "reporting reuses noindex account surface; no indexable analytics route added"
+    }
+  ]
+}

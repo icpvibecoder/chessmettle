@@ -1,0 +1,65 @@
+{
+  "createdFrom": "supplied 2026-11-19 ChessMettle source archive dist; pre-change snapshot",
+  "protectedFields": [
+    "canonical",
+    "robots",
+    "title",
+    "h1"
+  ],
+  "pages": {
+    "/learn/backward-pawn": {
+      "file": "learn/backward-pawn/index.html",
+      "canonical": "https://chessmettle.com/learn/backward-pawn",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Backward Pawn in Chess: Definition, Weaknesses & How to Attack It — ChessMettle",
+      "h1": "Backward Pawn in Chess: Definition, Weaknesses & How to Attack It",
+      "originalDescription": "Learn what a backward pawn is, why it becomes a long-term target, how to attack it on the semi-open file, and practical ways to play with or against one. Includes examples and FAQs.",
+      "expectedDescription": "Learn to identify a backward pawn, understand the weak square in front of it, and build practical plans to attack or defend this common chess pawn structure."
+    },
+    "/learn/can-you-castle-out-of-check": {
+      "file": "learn/can-you-castle-out-of-check/index.html",
+      "canonical": "https://chessmettle.com/learn/can-you-castle-out-of-check",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Can You Castle Out of Check? Rules & Common Mistakes — ChessMettle",
+      "h1": "Can You Castle Out of Check? Rules & Common Mistakes",
+      "originalDescription": "No. Learn why castling is illegal while in check, which squares are tested, and how the rule is applied in practice.",
+      "expectedDescription": "No. Learn why castling is illegal while in check, which squares are tested, and how the rule is applied in practice."
+    },
+    "/learn/can-king-capture-a-piece": {
+      "file": "learn/can-king-capture-a-piece/index.html",
+      "canonical": "https://chessmettle.com/learn/can-king-capture-a-piece",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Can the King Capture Pieces in Chess? Rules & Examples — ChessMettle",
+      "h1": "Can the King Capture Pieces in Chess? Rules & Examples",
+      "originalDescription": "Yes. Learn exactly when a king can capture an enemy piece, the safety rules that apply, and common situations where the capture is illegal.",
+      "expectedDescription": "Yes. Learn exactly when a king can capture an enemy piece, the safety rules that apply, and common situations where the capture is illegal."
+    },
+    "/learn/bishop-on-long-diagonal": {
+      "file": "learn/bishop-on-long-diagonal/index.html",
+      "canonical": "https://chessmettle.com/learn/bishop-on-long-diagonal",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Bishops on long diagonals — ChessMettle",
+      "h1": "Bishops on long diagonals",
+      "originalDescription": "Learn how a fianchettoed bishop can influence the centre and enemy king from a distance.",
+      "expectedDescription": "Learn how bishops control long diagonals, when a fianchetto bishop becomes powerful, and how pawn breaks, exchanges and tactics change its influence."
+    },
+    "/learn/rook-lift": {
+      "file": "learn/rook-lift/index.html",
+      "canonical": "https://chessmettle.com/learn/rook-lift",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Rook Lift in Chess: How It Works and When to Use It — ChessMettle",
+      "h1": "Rook Lift in Chess: How It Works and When to Use It",
+      "originalDescription": "Learn what a rook lift is, why players use it to join an attack, and how to prepare the lift safely. Practical guide with common mistakes.",
+      "expectedDescription": "Learn what a rook lift is, why players use it to join an attack, and how to prepare the lift safely. Practical guide with common mistakes."
+    },
+    "/learn/threefold-repetition": {
+      "file": "learn/threefold-repetition/index.html",
+      "canonical": "https://chessmettle.com/learn/threefold-repetition",
+      "robots": "index,follow,max-image-preview:large",
+      "title": "Threefold repetition in chess — ChessMettle",
+      "h1": "Threefold repetition in chess",
+      "originalDescription": "Understand repetition draws and what must repeat for the position to count as the same.",
+      "expectedDescription": "Learn the chess threefold repetition rule, what makes a position identical, how to claim a draw, and when repetition becomes automatic."
+    }
+  }
+}

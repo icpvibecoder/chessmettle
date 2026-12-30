@@ -1,0 +1,641 @@
+{
+  "schema": "chessmettle.repair-c3.runtime-probes.v1",
+  "generatedAt": "2026-10-31T22:24:25.250Z",
+  "methodology": "Pure-source TypeScript execution against C3 engine parsers, scheduler, cache semantics, Phase45 session, Stockfish adapter and C1 review boundary. No browser/network required.",
+  "checks": [
+    {
+      "name": "bound parser recognizes lowerbound",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "bound parser recognizes upperbound",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "Phase45 retains typed cp/bound",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "cp",
+            "cp": 42,
+            "bound": "lowerbound"
+          },
+          "scoreCpSideToMove": 42,
+          "scoreCpWhite": 42,
+          "mateSideToMove": null,
+          "mateWhite": null,
+          "wdlSideToMove": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "wdlWhite": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "depth": 18,
+          "selDepth": 24,
+          "nodes": 12345,
+          "nps": 99999,
+          "pv": [
+            "e2e4",
+            "e7e5"
+          ],
+          "bestMove": "e2e4"
+        }
+      }
+    },
+    {
+      "name": "Phase45 retains WDL",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "cp",
+            "cp": 42,
+            "bound": "lowerbound"
+          },
+          "scoreCpSideToMove": 42,
+          "scoreCpWhite": 42,
+          "mateSideToMove": null,
+          "mateWhite": null,
+          "wdlSideToMove": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "wdlWhite": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "depth": 18,
+          "selDepth": 24,
+          "nodes": 12345,
+          "nps": 99999,
+          "pv": [
+            "e2e4",
+            "e7e5"
+          ],
+          "bestMove": "e2e4"
+        }
+      }
+    },
+    {
+      "name": "Phase45 retains typed mate/bound",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "mate",
+            "mateIn": 4,
+            "bound": "upperbound"
+          },
+          "scoreCpSideToMove": null,
+          "scoreCpWhite": null,
+          "mateSideToMove": 4,
+          "mateWhite": 4,
+          "wdlSideToMove": null,
+          "wdlWhite": null,
+          "depth": 20,
+          "selDepth": null,
+          "nodes": null,
+          "nps": null,
+          "pv": [
+            "h5h7",
+            "g8f8"
+          ],
+          "bestMove": "h5h7"
+        }
+      }
+    },
+    {
+      "name": "unavailable Phase45 score never becomes 0cp legacy evidence",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "incomplete history is cache-ineligible",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "complete startpos history is cache-eligible",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "cache identity includes repetition history",
+      "pass": true,
+      "detail": {
+        "keyA": "phase45-rule-v2|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|startpos|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|811c9dc5|e40c292c|complete",
+        "keyB": "phase45-rule-v2|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|startpos|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|811c9dc5|2fc0013c|complete"
+      }
+    },
+    {
+      "name": "legacy MultiPV selects deepest complete depth only",
+      "pass": true,
+      "detail": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 30,
+              "bound": "exact"
+            },
+            "scoreCp": 30,
+            "mateIn": null,
+            "depth": 12,
+            "bestMove": "e2e4",
+            "pv": [
+              "e2e4"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 20,
+              "bound": "exact"
+            },
+            "scoreCp": 20,
+            "mateIn": null,
+            "depth": 12,
+            "bestMove": "d2d4",
+            "pv": [
+              "d2d4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Phase45 MultiPV selects deepest complete depth only",
+      "pass": true,
+      "detail": [
+        {
+          "rank": 1,
+          "rootMove": "e2e4",
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 40,
+              "bound": "exact"
+            },
+            "scoreCpSideToMove": 40,
+            "scoreCpWhite": 40,
+            "mateSideToMove": null,
+            "mateWhite": null,
+            "wdlSideToMove": null,
+            "wdlWhite": null,
+            "depth": 14,
+            "selDepth": null,
+            "nodes": null,
+            "nps": null,
+            "pv": [
+              "e2e4"
+            ],
+            "bestMove": "e2e4"
+          }
+        },
+        {
+          "rank": 2,
+          "rootMove": "d2d4",
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 25,
+              "bound": "exact"
+            },
+            "scoreCpSideToMove": 25,
+            "scoreCpWhite": 25,
+            "mateSideToMove": null,
+            "mateWhite": null,
+            "wdlSideToMove": null,
+            "wdlWhite": null,
+            "depth": 14,
+            "selDepth": null,
+            "nodes": null,
+            "nps": null,
+            "pv": [
+              "d2d4"
+            ],
+            "bestMove": "d2d4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "legacy MultiPV preserves typed mate rather than only fake cp",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "mate",
+            "mateIn": 3,
+            "bound": "upperbound"
+          },
+          "wdl": {
+            "win": 900,
+            "draw": 80,
+            "loss": 20
+          },
+          "scoreCp": 10000,
+          "mateIn": 3,
+          "depth": 14,
+          "bestMove": "h5h7",
+          "pv": [
+            "h5h7",
+            "g8f8"
+          ]
+        }
+      }
+    },
+    {
+      "name": "legacy MultiPV retains WDL",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "mate",
+            "mateIn": 3,
+            "bound": "upperbound"
+          },
+          "wdl": {
+            "win": 900,
+            "draw": 80,
+            "loss": 20
+          },
+          "scoreCp": 10000,
+          "mateIn": 3,
+          "depth": 14,
+          "bestMove": "h5h7",
+          "pv": [
+            "h5h7",
+            "g8f8"
+          ]
+        }
+      }
+    },
+    {
+      "name": "heuristic MultiPV fallback remains unscored",
+      "pass": true,
+      "detail": [
+        {
+          "rank": 1,
+          "rootMove": "d2d4",
+          "evaluation": null,
+          "source": "fallback"
+        },
+        {
+          "rank": 2,
+          "rootMove": "e2e4",
+          "evaluation": null,
+          "source": "fallback"
+        },
+        {
+          "rank": 3,
+          "rootMove": "c2c4",
+          "evaluation": null,
+          "source": "fallback"
+        }
+      ]
+    },
+    {
+      "name": "offline heuristic cannot become objective evaluation",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "offline play remains usable with labelled fallback",
+      "pass": true,
+      "detail": {
+        "bestMove": "h2h4",
+        "score": {
+          "kind": "unavailable",
+          "reason": "heuristic-fallback:stockfish-unavailable"
+        }
+      }
+    },
+    {
+      "name": "terminal checkmate remains exact when Stockfish is offline",
+      "pass": true,
+      "detail": {
+        "score": {
+          "kind": "terminal",
+          "outcome": {
+            "kind": "checkmate",
+            "winner": "white"
+          }
+        },
+        "scoreCp": -100000,
+        "mateIn": -1,
+        "depth": 0,
+        "bestMove": null,
+        "pv": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": null,
+          "net": null,
+          "source": "rules",
+          "historyComplete": false,
+          "fallback": false
+        }
+      }
+    },
+    {
+      "name": "Phase45 checkmate bypasses UCI",
+      "pass": true,
+      "detail": {
+        "readiness": "pass",
+        "terminal": {
+          "kind": "checkmate",
+          "winner": "white"
+        },
+        "available": true,
+        "stale": false,
+        "cancelled": false,
+        "cacheHit": false,
+        "bestMove": null,
+        "lines": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": "19.0.0",
+          "net": null,
+          "assetVariant": "full-single",
+          "workerUrl": "/assets/stockfish/stockfish-19-single.js",
+          "budget": {
+            "modeRequested": "deep",
+            "modeActual": "deep",
+            "intent": "best-move",
+            "threads": 1,
+            "hashMb": 64,
+            "depth": 19,
+            "moveTimeMs": 1800,
+            "multiPv": 1,
+            "reasons": [
+              "MultiPV=1 reserved for strongest best-move search."
+            ]
+          },
+          "cacheKey": "phase45-rule-v2|7k/6Q1/6K1/8/8/8/8/8 b - - 0 1|unknown||811c9dc5|811c9dc5|current-fen-only|stockfish-19-full-single|engine:19.0.0|net:unknown|deep|best-move|1|64|19|1800|1|searchmoves:",
+          "historyComplete": false,
+          "requestId": 1,
+          "elapsedMs": null,
+          "completedDepth": null,
+          "nodes": null,
+          "actualFallback": null,
+          "uciOptionsAdvertised": [],
+          "uciOptionsApplied": [],
+          "searchMoves": []
+        },
+        "reviewReasons": [
+          "Full pre-FEN repetition history was not supplied; current six-field FEN is exact but prior repetition state cannot be reconstructed for engine search.",
+          "Position is terminal by the ChessMettle rules engine; no UCI search was required."
+        ]
+      }
+    },
+    {
+      "name": "terminal result is not deep-verified",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "dead position is explicit terminal draw",
+      "pass": true,
+      "detail": {
+        "readiness": "pass",
+        "terminal": {
+          "kind": "draw",
+          "winner": null,
+          "reason": "dead-position"
+        },
+        "available": true,
+        "stale": false,
+        "cancelled": false,
+        "cacheHit": false,
+        "bestMove": null,
+        "lines": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": "19.0.0",
+          "net": null,
+          "assetVariant": "full-single",
+          "workerUrl": "/assets/stockfish/stockfish-19-single.js",
+          "budget": {
+            "modeRequested": "deep",
+            "modeActual": "deep",
+            "intent": "best-move",
+            "threads": 1,
+            "hashMb": 64,
+            "depth": 19,
+            "moveTimeMs": 1800,
+            "multiPv": 1,
+            "reasons": [
+              "MultiPV=1 reserved for strongest best-move search."
+            ]
+          },
+          "cacheKey": "phase45-rule-v2|7k/8/8/8/8/4B3/8/2B1K3 w - - 0 1|unknown||811c9dc5|811c9dc5|current-fen-only|stockfish-19-full-single|engine:19.0.0|net:unknown|deep|best-move|1|64|19|1800|1|searchmoves:",
+          "historyComplete": false,
+          "requestId": 1,
+          "elapsedMs": null,
+          "completedDepth": null,
+          "nodes": null,
+          "actualFallback": null,
+          "uciOptionsAdvertised": [],
+          "uciOptionsApplied": [],
+          "searchMoves": []
+        },
+        "reviewReasons": [
+          "Full pre-FEN repetition history was not supplied; current six-field FEN is exact but prior repetition state cannot be reconstructed for engine search.",
+          "Position is terminal by the ChessMettle rules engine; no UCI search was required."
+        ]
+      }
+    },
+    {
+      "name": "75-move terminal draw bypasses UCI",
+      "pass": true,
+      "detail": {
+        "readiness": "pass",
+        "terminal": {
+          "kind": "draw",
+          "winner": null,
+          "reason": "seventy-five-move"
+        },
+        "available": true,
+        "stale": false,
+        "cancelled": false,
+        "cacheHit": false,
+        "bestMove": null,
+        "lines": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": "19.0.0",
+          "net": null,
+          "assetVariant": "full-single",
+          "workerUrl": "/assets/stockfish/stockfish-19-single.js",
+          "budget": {
+            "modeRequested": "deep",
+            "modeActual": "deep",
+            "intent": "best-move",
+            "threads": 1,
+            "hashMb": 64,
+            "depth": 19,
+            "moveTimeMs": 1800,
+            "multiPv": 1,
+            "reasons": [
+              "MultiPV=1 reserved for strongest best-move search."
+            ]
+          },
+          "cacheKey": "phase45-rule-v2|4k3/8/8/8/8/8/R7/4K3 w - - 150 76|unknown||811c9dc5|811c9dc5|current-fen-only|stockfish-19-full-single|engine:19.0.0|net:unknown|deep|best-move|1|64|19|1800|1|searchmoves:",
+          "historyComplete": false,
+          "requestId": 1,
+          "elapsedMs": null,
+          "completedDepth": null,
+          "nodes": null,
+          "actualFallback": null,
+          "uciOptionsAdvertised": [],
+          "uciOptionsApplied": [],
+          "searchMoves": []
+        },
+        "reviewReasons": [
+          "Full pre-FEN repetition history was not supplied; current six-field FEN is exact but prior repetition state cannot be reconstructed for engine search.",
+          "Position is terminal by the ChessMettle rules engine; no UCI search was required."
+        ]
+      }
+    },
+    {
+      "name": "complete-history result is cache reusable",
+      "pass": true,
+      "detail": {
+        "factories": 1,
+        "c1": false,
+        "c2": true
+      }
+    },
+    {
+      "name": "unknown-history result is never cross-request cached",
+      "pass": true,
+      "detail": {
+        "factories": 3
+      }
+    },
+    {
+      "name": "real Stockfish evaluation carries canonical cp semantics",
+      "pass": true,
+      "detail": {
+        "score": {
+          "kind": "cp",
+          "cp": 31,
+          "bound": "exact"
+        },
+        "scoreCp": 31,
+        "mateIn": null,
+        "depth": 14,
+        "bestMove": "e2e4",
+        "pv": [
+          "e2e4",
+          "e7e5"
+        ],
+        "wdl": {
+          "win": 550,
+          "draw": 300,
+          "loss": 150
+        },
+        "provenance": {
+          "providerId": "stockfish-19-lite",
+          "engineName": "Stockfish 19 C3 Probe",
+          "engineVersion": "19.0.0",
+          "net": null,
+          "source": "stockfish",
+          "historyComplete": false,
+          "fallback": false
+        }
+      }
+    },
+    {
+      "name": "real Stockfish evaluation carries WDL/provenance",
+      "pass": true,
+      "detail": {
+        "score": {
+          "kind": "cp",
+          "cp": 31,
+          "bound": "exact"
+        },
+        "scoreCp": 31,
+        "mateIn": null,
+        "depth": 14,
+        "bestMove": "e2e4",
+        "pv": [
+          "e2e4",
+          "e7e5"
+        ],
+        "wdl": {
+          "win": 550,
+          "draw": 300,
+          "loss": 150
+        },
+        "provenance": {
+          "providerId": "stockfish-19-lite",
+          "engineName": "Stockfish 19 C3 Probe",
+          "engineVersion": "19.0.0",
+          "net": null,
+          "source": "stockfish",
+          "historyComplete": false,
+          "fallback": false
+        }
+      }
+    },
+    {
+      "name": "bound-only Stockfish score is not consumed as exact objective evidence",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "shared scheduler prevents overlapping local engine searches",
+      "pass": true,
+      "detail": {
+        "maxActive": 1,
+        "order": [
+          "start-1",
+          "end-1",
+          "start-2",
+          "end-2",
+          "start-3",
+          "end-3"
+        ]
+      }
+    },
+    {
+      "name": "scheduler drains cleanly",
+      "pass": true,
+      "detail": {
+        "active": 0,
+        "queued": 0
+      }
+    },
+    {
+      "name": "C1 fail-closed review still rejects missing objective evaluation",
+      "pass": true,
+      "detail": {}
+    }
+  ],
+  "passed": 29,
+  "total": 29,
+  "pass": true
+}

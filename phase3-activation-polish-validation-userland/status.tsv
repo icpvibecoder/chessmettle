@@ -1,0 +1,20 @@
+PASS	tool-node	/opt/nvm/versions/node/v22.16.0/bin/node
+PASS	tool-sha256sum	/usr/bin/sha256sum
+PASS	tool-python3	/opt/pyvenv/bin/python3
+PASS	01-phase3-polish	completed
+PASS	02-phase2-intelligence	completed
+PASS	03-phase1-mobile	completed
+PASS	04-release-integrity	completed
+PASS	05-deployment-baseline	completed
+PASS	06-final-source	completed
+PASS	07-security-source	completed
+PASS	08-seo-retention-source	completed
+PASS	09-multilingual-source	completed
+PASS	10-native-activation	completed
+PASS	11-product-metrics	completed
+PASS	12-monetization	completed
+PASS	13-search-mobile	completed
+PASS	14-phase48h	completed
+REVIEW	tool-pnpm	pnpm missing; use the project's supported pnpm before dependency-backed certification
+REVIEW	tool-caffeine	Caffeine CLI missing; caffeine check/preview/build remain deployment-environment gates
+REVIEW	40-live-pwa	set CHESSANVIL_ORIGIN after deployment to certify manifest/service-worker/offline/true-404 behavior

@@ -1,0 +1,2 @@
+9710173121f88d5130795f5366cdf618b8c35acc1c0fdd10a56710b705ac17a5  /mnt/data/ChessAnvil-Phase45-Training-Sources.md
+ea3f23b36e1452bd7e1b3b570523d80d2e7b089f4ce60c8a4bd8e6379f3f7581  /mnt/data/ChessAnvil-Phase45-Major-Engine-Upgrade-Prompt.md

@@ -1,0 +1,56 @@
+PASS Root Caffeine project display name is ChessMettle
+PASS Caffeine workspace structure remains intact
+PASS Frontend remains a Caffeine assets canister
+PASS Site identity names ChessMettle
+PASS Site tagline matches the approved identity
+PASS Social image uses ChessMettle branding
+PASS Existing production origin is preserved instead of inventing a new domain
+PASS Brand asset exists: chessmettle-primary-lockup.png
+PASS Brand asset exists: chessmettle-primary-lockup-dark.png
+PASS Brand asset exists: chessmettle-mark.png
+PASS Brand asset exists: chessmettle-brand-identity-board.jpg
+PASS Brand asset exists: chessmettle-logo.dim_192x192.png
+PASS Brand asset exists: chessmettle-logo.dim_512x512.png
+PASS Brand asset exists: chessmettle-og.dim_1200x630.jpg
+PASS Brand asset exists: favicon.ico
+PASS Internet Identity logo is below the 1 MiB limit
+PASS Primary logo component renders the approved mark asset
+PASS Wordmark uses the approved primary lockups
+PASS Compact wordmark names ChessMettle
+PASS Base document uses ChessMettle title
+PASS Base document uses ChessMettle social card
+PASS Base document uses ChessMettle touch icon
+PASS Structured data logo is ChessMettle
+PASS Structured data social fallback is ChessMettle
+PASS PWA manifest is rebranded
+PASS PWA manifest uses ChessMettle icons
+PASS PWA shortcuts use ChessMettle icons
+PASS Service worker caches the new brand icons
+PASS Service worker migrates old cache namespaces
+PASS Internet Identity metadata is rebranded
+PASS Internet Identity metadata uses a relative same-origin raster logo
+PASS II metadata stays within name/description limits
+PASS Asset rules preserve .well-known uploads
+PASS II metadata has JSON/CORS headers
+PASS II logo has CORS header rule
+PASS Rebrand does not change II derivation origin
+PASS Intelligence receives a private noindex direct-load shell
+PASS Reference Explorer receives a private noindex direct-load shell
+PASS Private route shells are kept out of sitemaps
+PASS Portable export uses the ChessMettle schema
+PASS Legacy ChessAnvil coaching exports remain import-compatible
+PASS Legacy browser storage namespace is intentionally retained
+PASS R4 audit is part of the frontend build gate
+PASS R4 audit has a direct package script
+PASS R4 deployment asset copier is retained after Vite build
+PASS Connected UserLAnd validator ships with the candidate
+PASS Live-origin deployment audit ships with the candidate
+PASS Current project guidance names ChessMettle
+PASS Current design brief uses the ChessMettle corporate palette
+PASS Security checklist targets Repair R4
+PASS R3 source gate is still retained
+PASS R2 and R1 source gates are still retained
+PASS Real prior stable backend baseline remains present
+PASS No player-facing ChessAnvil brand strings remain in runtime/public text
+
+Repair R4 brand/deployment source audit: 54/54 PASS

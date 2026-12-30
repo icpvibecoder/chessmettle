@@ -1,0 +1,9 @@
+{
+  "schema": "chessmettle.repair-c5-operator-audit.v1",
+  "generatedAt": "2026-10-31T22:24:27.711Z",
+  "status": "BLOCK",
+  "issues": [
+    "operator evidence missing: /tmp/c5-host-qlCFhQ/missing-operator.json"
+  ],
+  "review": []
+}

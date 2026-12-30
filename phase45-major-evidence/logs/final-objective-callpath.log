@@ -1,0 +1,8 @@
+[phase45-callpath] PASS adapter-ownership — all app-side StockfishAdapter construction remains centralized in use-stockfish.ts
+[phase45-callpath] PASS objective-default — objective evaluate() defaults to the Phase45 Deep tier; Lite is an explicitly identified full-strength fallback, while non-Maximum sparring stays level-limited
+[phase45-callpath] PASS analysis-history — PGN analysis propagates chronological UCI history; standalone FEN imports remain history-incomplete and provenance is surfaced
+[phase45-callpath] PASS import-review — imported game review reaches the Deep objective path with reconstructed rule/history context
+[phase45-callpath] PASS independent-benchmark — isolated benchmark evaluation uses centralized evaluate(); its FEN-only context correctly remains history-unknown under the hook default
+[phase45-callpath] PASS position-tool — standalone position tool explicitly selects Deep and does not invent pre-FEN history
+[phase45-callpath] PASS play-context — play requests preserve start FEN, chronological moves and repetition evidence; Maximum can use the Phase45 full tier while ordinary sparring remains intentionally level-limited
+[phase45-callpath] PASS — objective engine consumers route through the centralized Phase45-aware path without inventing rule history.

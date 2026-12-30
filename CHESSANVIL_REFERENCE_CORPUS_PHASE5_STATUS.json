@@ -1,0 +1,17 @@
+{
+  "phase": 5,
+  "status": "SOURCE_READY_PRODUCTION_CORPUS_UNMOUNTED",
+  "referenceExplorer": true,
+  "analysisReferencePanel": true,
+  "runtimeCorpusRepository": true,
+  "runtimeQueryGateway": true,
+  "releaseTiersPrepared": ["10M", "25M", "50M", "100M_PLUS"],
+  "productionCorpusCertified": false,
+  "exactAccessibleGames": null,
+  "qualifiedTier": "NONE",
+  "mayClaim100MCorpus": false,
+  "bulkCorpusBundled": false,
+  "playerFacingImplementationNotesRemoved": true,
+  "backendChanged": false,
+  "oldStableBaselinePreserved": true
+}

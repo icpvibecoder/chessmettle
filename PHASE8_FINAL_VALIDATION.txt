@@ -1,0 +1,14 @@
+ChessAnvil Phase 8 final validation
+UTC: 2026-10-01T09:48:03Z
+Node: v20.20.2
+pnpm: 12.8.1
+Caffeine: @caffeineai/cli 0.1.0-dev.51
+Project: 01a0eede-0034-73f9-b74b-97f65dbe4fde / ChessAnvil
+Public indexable route invariant: 197
+Child sitemap invariant: 8
+Phase 8A: persistent player intelligence + error fingerprint
+Phase 8B: practical difficulty/fragility + counterfactual Stockfish
+Phase 8C: calculation trainer + weekly coach + adaptive sparring
+Phase 8D: explicit import + bounded local auto-review automation
+Privacy: review ledger/import queue/mistake positions remain device-local
+Result: all 39 validation gates passed

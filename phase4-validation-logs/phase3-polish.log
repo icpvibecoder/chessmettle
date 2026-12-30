@@ -1,0 +1,98 @@
+PASS  analysis starts without pretending sample PGN is user data
+PASS  explicit demo analysis exists
+PASS  demo activation is instrumented
+PASS  analysis loading/error states are explicit
+PASS  analysis empty input states are explicit
+PASS  starter completion persists locally
+PASS  starter activation is instrumented
+PASS  play engine startup/fallback states are explicit
+PASS  compact language menu is persistent on all routes
+PASS  full language switcher is persistent on all routes
+PASS  header always exposes language access
+PASS  mobile drawer always exposes language access
+PASS  localized analysis copy en:demoEyebrow
+PASS  localized analysis copy en:demoTitle
+PASS  localized analysis copy en:demoBody
+PASS  localized analysis copy en:demoButton
+PASS  localized analysis copy en:engineStarting
+PASS  localized analysis copy en:analysisErrorTitle
+PASS  localized analysis copy en:retryDemo
+PASS  localized analysis copy en:clearInput
+PASS  localized analysis copy en:emptyInput
+PASS  localized analysis copy en:emptyFen
+PASS  localized analysis copy en:intelligence
+PASS  localized play copy en:engineStartingBody
+PASS  localized play copy en:engineFallbackBody
+PASS  localized play copy en:intelligence
+PASS  localized training intelligence copy en
+PASS  localized analysis copy fr:demoEyebrow
+PASS  localized analysis copy fr:demoTitle
+PASS  localized analysis copy fr:demoBody
+PASS  localized analysis copy fr:demoButton
+PASS  localized analysis copy fr:engineStarting
+PASS  localized analysis copy fr:analysisErrorTitle
+PASS  localized analysis copy fr:retryDemo
+PASS  localized analysis copy fr:clearInput
+PASS  localized analysis copy fr:emptyInput
+PASS  localized analysis copy fr:emptyFen
+PASS  localized analysis copy fr:intelligence
+PASS  localized play copy fr:engineStartingBody
+PASS  localized play copy fr:engineFallbackBody
+PASS  localized play copy fr:intelligence
+PASS  localized training intelligence copy fr
+PASS  localized analysis copy ru:demoEyebrow
+PASS  localized analysis copy ru:demoTitle
+PASS  localized analysis copy ru:demoBody
+PASS  localized analysis copy ru:demoButton
+PASS  localized analysis copy ru:engineStarting
+PASS  localized analysis copy ru:analysisErrorTitle
+PASS  localized analysis copy ru:retryDemo
+PASS  localized analysis copy ru:clearInput
+PASS  localized analysis copy ru:emptyInput
+PASS  localized analysis copy ru:emptyFen
+PASS  localized analysis copy ru:intelligence
+PASS  localized play copy ru:engineStartingBody
+PASS  localized play copy ru:engineFallbackBody
+PASS  localized play copy ru:intelligence
+PASS  localized training intelligence copy ru
+PASS  localized analysis copy zh-hans:demoEyebrow
+PASS  localized analysis copy zh-hans:demoTitle
+PASS  localized analysis copy zh-hans:demoBody
+PASS  localized analysis copy zh-hans:demoButton
+PASS  localized analysis copy zh-hans:engineStarting
+PASS  localized analysis copy zh-hans:analysisErrorTitle
+PASS  localized analysis copy zh-hans:retryDemo
+PASS  localized analysis copy zh-hans:clearInput
+PASS  localized analysis copy zh-hans:emptyInput
+PASS  localized analysis copy zh-hans:emptyFen
+PASS  localized analysis copy zh-hans:intelligence
+PASS  localized play copy zh-hans:engineStartingBody
+PASS  localized play copy zh-hans:engineFallbackBody
+PASS  localized play copy zh-hans:intelligence
+PASS  localized training intelligence copy zh-hans
+PASS  PWA/offline status is mounted globally
+PASS  PWA component exposes install/update/offline states
+PASS  service-worker update handoff targets waiting worker
+PASS  service worker supports safe version activation
+PASS  PWA manifest provides four core task shortcuts
+PASS  PWA shortcuts cover Play/Analyze/Train/Intelligence
+PASS  offline page stays non-indexable
+PASS  private/core workflows stay outside navigation cache
+PASS  coming-soon entitlement does not unlock unshipped future features
+PASS  premium availability has an explicit launch notice
+PASS  account plan card explains current launch access
+PASS  aggregate funnel separates analysis starts
+PASS  aggregate funnel separates training starts
+PASS  aggregate funnel separates play starts
+PASS  aggregate funnel reports completion ratios by task
+PASS  real .old backend baseline preserved
+PASS  superseded extra migration remains removed
+PASS  folded migration remains present
+PASS  preserved phase45-engine.ts
+PASS  preserved maximum-review.ts
+PASS  preserved repository.ts
+PASS  preserved evidence.ts
+PASS  preserved position-evidence.ts
+PASS  preserved personal-intelligence.ts
+
+Phase 3 activation/native polish audit: 96/96 PASS

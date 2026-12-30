@@ -1,0 +1,26 @@
+CHESSANVIL PHASES 40-44 — SOURCE BUILD SUMMARY
+
+Base: Phase 37-39 source-ready package
+Status: SOURCE-READY; UserLAnd production validation required before deployment
+
+40  Chess World Model / Future Map
+41  Autonomous Training Laboratory
+42  Unified Player Representation Model / Player Map
+43  Competitive Simulation + Tournament Intelligence + Synthetic Opponent
+44  Intelligence OS + hypotheses + decision traces + calibration + self-audit
+
+Integration:
+- private /intelligence route
+- Intelligence Center shortcut in unprotected AppShell
+- no public SEO route added
+
+Guardrails:
+- 90/90 Phase 37-39 protected source hashes preserved
+- no backend or Stockfish replacement
+- no required remote AI/LLM/API/WebSocket dependency
+- bounded versioned device-local state
+- uncertainty/evidence language enforced
+- no psychological/medical inference
+- existing tests untouched
+
+Before upload: run ./PHASE40_44_VALIDATE_USERLAND.sh in UserLAnd.

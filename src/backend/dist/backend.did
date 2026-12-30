@@ -1,0 +1,117 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserState = 
+ record {
+   createdAt: int;
+   displayName: text;
+   entitlement: text;
+   snapshotJson: text;
+   updatedAt: int;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type Result__1 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type ProductMetricInput = 
+ record {
+   cohortDay: opt nat;
+   entry: text;
+   event: ProductMetricEvent;
+   locale: text;
+ };
+type ProductMetricEvent = 
+ variant {
+   activation_cohort;
+   ad_request_failed;
+   ad_request_started;
+   ad_slot_eligible;
+   analysis_completed;
+   landing_view;
+   mistake_saved;
+   return_d30_window;
+   return_d7_window;
+   session_started;
+   sign_in_attempted;
+   sign_in_succeeded;
+   task_started;
+   training_abandoned;
+   training_attempt_failed;
+   training_completed;
+   training_revealed;
+   training_started;
+   valid_import;
+ };
+type ProductMetricCount = 
+ record {
+   cohortDay: opt nat;
+   count: nat;
+   day: nat;
+   entry: text;
+   event: ProductMetricEvent;
+   locale: text;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result__1);
+  _internet_identity_sign_in_start: () -> (blob);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  deleteMyChessData: () -> ();
+  ensureMyAccount: (displayName: text) -> (UserState);
+  execute: (qJson: text) -> (Result) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getMyAccount: () -> (opt UserState) query;
+  getProductMetricAcceptedTotal: () -> (nat) query;
+  getProductMetricCounts: (sinceDay: nat, limit: nat) ->
+   (vec ProductMetricCount) query;
+  isCallerAdmin: () -> (bool) query;
+  recordProductMetric: (input: ProductMetricInput) -> (bool);
+  saveMySnapshot: (snapshotJson: text) -> (UserState);
+  schema: () -> (text) query;
+  setMyDisplayName: (displayName: text) -> (UserState);
+}

@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "phase": 47,
+  "revision": "phase47-multilingual-seo-2026-10-03",
+  "baseline": {
+    "complete_source": "phase33-extreme-validation-ready",
+    "sha256": "a17abecf107b89b8c12dd74bed5439843b1d177cea111e7a1b7306dd1f96f6e8",
+    "phase45_archive_bytes_available": false,
+    "phase45_documented_checksum": "ecb972b7cf47590f24dc779b539fa9e1e5d7e74d8245cd07249bec20bc8ac44c"
+  },
+  "counts": {
+    "semantic_page_ids": 24,
+    "localized_published_routes": 96,
+    "locales": 4,
+    "legacy_seo_urls_preserved": 240,
+    "aggregate_discovery_urls": 336,
+    "terminology_concepts": 12
+  },
+  "pass": [
+    "96 localized route records",
+    "24 stable semantic page IDs",
+    "localized routes unique",
+    "self canonicals + reciprocal locale clusters encoded",
+    "hreflang reciprocity",
+    "localized body, metadata and breadcrumbs populated",
+    "locale sitemaps match registry",
+    "robots sitemap declaration",
+    "crawlable non-forced language switcher",
+    "runtime html lang + hreflang support",
+    "multilingual terminology registry",
+    "96-static-prerender-artifacts-audited",
+    "phase28-32-source-audit",
+    "final-release-source-audit",
+    "stockfish-integrity",
+    "deployment-baseline",
+    "typescript-parser-validation",
+    "node-script-syntax"
+  ],
+  "review": [
+    "dependency-backed-typecheck",
+    "biome",
+    "vitest",
+    "real-vite-production-build",
+    "caffeine-check",
+    "caffeine-build",
+    "deployed-http-status-smoke",
+    "search-engine-ingestion"
+  ],
+  "block": [
+    "claiming-unavailable-phase45-code-is-included",
+    "publishing-incomplete-translations",
+    "forced-browser-language-redirects",
+    "cross-language-canonicalization"
+  ]
+}

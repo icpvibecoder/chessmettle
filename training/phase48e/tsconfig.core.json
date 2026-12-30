@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": "../../src/frontend/src",
+    "paths": { "@/*": ["*"] },
+    "rootDir": "../../src/frontend/src/corpus",
+    "outDir": ".runtime/corpus",
+    "declaration": false,
+    "sourceMap": false,
+    "noEmitOnError": true
+  },
+  "include": [
+    "../../src/frontend/src/corpus/types.ts",
+    "../../src/frontend/src/corpus/evidence.ts"
+  ]
+}

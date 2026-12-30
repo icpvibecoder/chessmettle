@@ -1,0 +1,46 @@
+ChessMettle C5.6B validation summary — 2026-10-06
+
+IMPLEMENTATION
+R05 durable exposure under truncation/import/version/solution changes: FIXED
+R05 calculation trace qualification uses durable attempt event: FIXED
+R06 force-mate outcome grading against every legal defence: FIXED
+R06 Rc1/Rd1/Re1 equivalent mate-in-two moves: FIXED
+R06 unsupported any-winning/hold-draw intents: FAIL CLOSED pending objective verifier
+R07 shared real-game evidence persistence boundary: FIXED
+R07 bishop square-color promotion budget: FIXED
+R08 PGN result/termination boundary: FIXED
+R09 unavoidable mate causality attribution: FIXED
+R10 endgame mastery remains unmeasured/deferred: PRESERVED
+
+C5.6B GATES
+Source audit: 22/22 PASS
+Executable residual probes: 12/12 PASS
+
+INHERITED GATES
+C5 source: 53/53 PASS
+C5.4/C5.5 source: 33/33 PASS
+C5.4/C5.5 runtime: 16/16 PASS
+C5.6A regressions: 7/7 PASS
+C5 adversarial: 23/23 PASS
+R1 source: 32/32 PASS
+R1 behavior: 19/19 PASS
+R2: 48/48 PASS
+R3/R4/R5: PASS
+Phase 8 source: 8/8 PASS
+Engine activation: 15/15 PASS
+Corpus/reference: 20 PASS / 0 BLOCK
+Search/mobile: 143/143 PASS
+Ads configuration: PASS
+Stockfish assets: PASS
+TS/TSX parser sweep: 404 files / 0 syntax errors
+Predecessor backend baseline: 1899 bytes
+Predecessor SHA-256: 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+
+OFFICIAL DEPENDENCY-BACKED GATES
+pnpm typecheck: NOT RUN HERE — Corepack registry DNS EAI_AGAIN
+pnpm test: NOT RUN HERE — same
+pnpm check: NOT RUN HERE — same
+pnpm build: NOT RUN HERE — same
+
+RELEASE DECISION: BLOCK
+C5.6B evidence/assessment repair is complete at source/runtime-probe level. Official green build and C5.6C production evidence remain required.

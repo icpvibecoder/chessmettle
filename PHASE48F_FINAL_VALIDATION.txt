@@ -1,0 +1,48 @@
+CHESSANVIL PHASE 48F — FINAL VALIDATION
+Date: 2026-10-03
+
+RESULT: 18 PASS / 7 REVIEW / 0 BLOCK
+
+PASS
+1. Phase 48F source architecture audit.
+2. Executable position-evidence fixture.
+3. Phase 48F TypeScript core no-emit compile.
+4. Exact aggregate filtering by rating cohort/time control/year/result.
+5. Transposition-aware shared position graph.
+6. Indexed representative-game pagination.
+7. User-vs-corpus empirical frequency comparison.
+8. Human-corpus and engine-evaluation evidence separation.
+9. Collision-safe Phase 48E evaluation lookup.
+10. Graceful UNAVAILABLE/NOT_FOUND/HASH_COLLISION fallback states.
+11. Phase 48E source audit preserved.
+12. Phase 48D source audit preserved.
+13. Phase 48C source audit preserved.
+14. Phase 48B source audit preserved.
+15. Phase 48A source audit preserved.
+16. Phase 47 multilingual SEO source audit preserved.
+17. Stockfish vendor asset integrity preserved.
+18. Deployment stable-baseline source audit preserved; Phase 48E baseline files byte-identical except intentional package/index exports.
+
+Fixture evidence
+- Indexed games at root position: 8
+- Human top move: e2e4, 5/8 games (62.5%)
+- Strong-player (2400+) filter: 3 games
+- Rapid filter: 3 games
+- Recent (2024+) filter: 3 games
+- Transposition detection: PASS
+- Phase 48E engine evidence: separate ENGINE_EVALUATION layer, PASS
+- 100-query fixture benchmark p95: ~1.2 ms in this container
+
+REVIEW
+1. Real 10M+ Phase 48F external evidence-index build was not executed here.
+2. Real 10M+ index byte size/build duration/production query latency are unmeasured here.
+3. Full pnpm project typecheck unavailable (pnpm not installed).
+4. Biome full-project check unavailable (pnpm not installed).
+5. Vitest full-project suite unavailable (pnpm not installed).
+6. Production Vite/prerender build unavailable; therefore dist/seo-route-manifest.json gate remains REVIEW.
+7. Caffeine CLI check/build unavailable in this environment.
+
+BLOCK
+None.
+
+No raw PGN or generated production evidence index is bundled in the CaffeineAI source ZIP.

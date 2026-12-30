@@ -1,0 +1,119 @@
+{
+  "schema": "chessmettle.c5.6b.source-audit.v1",
+  "generatedAt": "2026-10-31T22:24:26.220Z",
+  "pass": true,
+  "passed": 22,
+  "total": 22,
+  "checks": [
+    {
+      "name": "R05 durable exposure index key exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R05 bounded detail log is separate from non-evicting durable index",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R05 history consults durable position identity independent of task version",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R05 append updates durable state before bounded detail log",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R05 portable export includes exposure index",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R05 portable restore migrates before merge and reconciles after",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R05 calculation trace uses durable attempt qualification",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R05 attempt event precedes failure measurement callback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R06 force-mate predicate proves against every defence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R06 force-mate task calls objective proof",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R06 unsupported outcome intents fail closed instead of exact-line masquerading",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R06 known equivalent rook mates are documented",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R07 reachability accounts for bishop square-color promotion demand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R07 shared real-game persistence gate exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R07 automatic review uses shared evidence gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R07 review ledger uses shared evidence gate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R07 manual player-model and mistake persistence require eligible review",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R08 PGN validates Result tag domain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R08 PGN rejects multiple termination markers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R08 PGN rejects movetext after termination",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R09 mate attribution compares pre-existing forced loss",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R10 endgame mastery remains explicitly unmeasured rather than fabricated",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

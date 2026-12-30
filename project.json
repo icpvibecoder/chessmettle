@@ -1,0 +1,21 @@
+{
+  "overview": "ChessAnvil is a Stockfish-powered chess platform for playing, analyzing, and training — forge a stronger game.",
+  "features": [
+    "Play full chess games against Stockfish at eight difficulty levels",
+    "Choose to play as White, Black, or random",
+    "Drag-and-drop or click-to-move with legal move highlights",
+    "Move list in algebraic notation with captured material and clocks",
+    "Copy or export PGN and copy or import FEN positions",
+    "Recent games saved locally so you can revisit them",
+    "Foundry-inspired premium interface that works on desktop and mobile"
+  ],
+  "category": "chess-game",
+  "tags": [
+    "chess",
+    "stockfish",
+    "game",
+    "training",
+    "board-game"
+  ],
+  "last_updated": "2026-09-29T20:36:04.388Z"
+}

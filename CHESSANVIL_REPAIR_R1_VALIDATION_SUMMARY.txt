@@ -1,0 +1,42 @@
+ChessAnvil Repair R1 — validation summary
+Date: 2026-10-05
+Status: R1_SOURCE_REPAIRED / PRODUCTION_BLOCKED
+
+PERFORMED IN THIS ENVIRONMENT
+- R1 source audit: 32/32 PASS
+- R1 pure-source behavioral smoke: 19/19 PASS
+- Fool's Mate Qh4# reproduction: PASS (0cp loss, quality=best, no missed-mate classification)
+- selected-player evidence isolation: PASS
+- effective en-passant repetition: PASS
+- 50-move threshold while giving check: PASS
+- loaded insufficient-material adjudication: PASS
+- ambiguous opening-prefix behavior: PASS
+- audited unsound seed puzzles removed from active rotation: PASS
+- active puzzle/endgame/tactic starts + stored solutions legality smoke: PASS
+- empty core player profile scores/mastery: suppressed until evidence
+- zero-evidence Chess MRI / Meta-Coach / player representation / PlayerOS outputs: suppressed
+- TypeScript/TSX parser: 392 files, 0 parse errors
+- cumulative feature/source guards: Phase 1–5 PASS
+- public URL release integrity: 336 URLs preserved
+- multilingual source audit: PASS
+- Phase 48H source architecture: PASS
+- Phase 48D–H fixture/regression tests: PASS
+- bundled Stockfish Lite asset verifier: PASS
+- deployment baseline source guard: PASS
+- backend tree: byte-for-byte unchanged from Phase 5 baseline
+- .old tree: byte-for-byte unchanged from Phase 5 baseline
+- real .old backend.most: 1,899 bytes; SHA-256 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+
+REVIEW / NOT CERTIFIED HERE
+- production security scanner final-output pass: requires dist/ from a real production build
+- pnpm typecheck: locked workspace dependencies are not installed in this container
+- pnpm check (Biome): not certified here
+- full pnpm test: not certified here
+- pnpm build: not certified here
+- Caffeine compilation/check: Caffeine CLI not available here
+- authoritative Candid parity / real stable-state upgrade rehearsal: R4
+- physical Android/iPhone browser/device validation: R2/R4
+- dependency advisory remediation/triage: R3
+- full-engine / real external corpus qualification: R5 / production-data work
+
+The included CHESSANVIL_REPAIR_R1_VALIDATE_USERLAND.sh intentionally runs the missing dependency-backed gates and must pass before this source can move toward deployment certification.

@@ -1,0 +1,216 @@
+{
+  "schema": 4,
+  "phase": 45,
+  "spec_revision": "major-engine-strength-release-2026-10-02",
+  "source_handoff": {
+    "full_stockfish_acquisition_attempted": true,
+    "full_stockfish_acquisition_result": "REVIEW",
+    "full_stockfish_acquisition_detail": "Direct source-environment acquisition was attempted again and failed at api.github.com DNS resolution (EAI_AGAIN). Full single/multithread Stockfish 19 assets remain unacquired here; UserLAnd vendor/local-asset paths remain available. No binary was fabricated or marked acquired.",
+    "gpu_training_run": false,
+    "live_browser_multithread_tested": false,
+    "strength_gain_measured": false,
+    "major_engine_upgrade_source_implemented": true,
+    "native_gateway_runtime_tested": false,
+    "ui_to_full_engine_live_path_tested": false
+  },
+  "providers": [
+    {
+      "id": "stockfish-19-lite",
+      "status": "PASS",
+      "stages": {
+        "acquired": true,
+        "weights_loaded": true,
+        "runtime_tested": true,
+        "benchmarked": false,
+        "approved": true
+      },
+      "reason": "Existing pinned Quick asset and worker path preserved."
+    },
+    {
+      "id": "stockfish-19-full-single",
+      "status": "REVIEW",
+      "stages": {
+        "acquired": false,
+        "weights_loaded": false,
+        "runtime_tested": false,
+        "benchmarked": false,
+        "approved": false
+      },
+      "reason": "Deep provider/handshake/search code is implemented, but full v19 JS/WASM assets could not be acquired in this source environment."
+    },
+    {
+      "id": "stockfish-19-full-multi",
+      "status": "REVIEW",
+      "stages": {
+        "acquired": false,
+        "weights_loaded": false,
+        "runtime_tested": false,
+        "benchmarked": false,
+        "approved": false
+      },
+      "reason": "Maximum provider code is implemented. Requires full assets plus deployed cross-origin isolation/SharedArrayBuffer and live worker evidence."
+    },
+    {
+      "id": "stockfish-19-native-optional",
+      "status": "REVIEW",
+      "stages": {
+        "acquired": false,
+        "weights_loaded": false,
+        "runtime_tested": false,
+        "benchmarked": false,
+        "approved": false
+      },
+      "reason": "Owned native Stockfish UCI gateway, same-origin client and deployment mapping are implemented; a pinned native binary, trusted gateway deployment, live health/inference and benchmark evidence are not present."
+    },
+    {
+      "id": "lc0",
+      "status": "REVIEW",
+      "stages": {
+        "acquired": false,
+        "weights_loaded": false,
+        "runtime_tested": false,
+        "benchmarked": false,
+        "approved": false
+      },
+      "reason": "Maximum candidate path is wired; BT4-it332 is an acquisition/comparison candidate but no compatible Lc0 checkpoint/runtime/backend has been acquired or live-qualified."
+    },
+    {
+      "id": "maia3-79m",
+      "status": "REVIEW",
+      "stages": {
+        "acquired": false,
+        "weights_loaded": false,
+        "runtime_tested": false,
+        "benchmarked": false,
+        "approved": false
+      },
+      "reason": "Target Maximum human-prediction model. Checkpoint/runtime/terms and held-out accuracy are unverified."
+    },
+    {
+      "id": "maia3-23m-5m",
+      "status": "REVIEW",
+      "stages": {
+        "acquired": false,
+        "weights_loaded": false,
+        "runtime_tested": false,
+        "benchmarked": false,
+        "approved": false
+      },
+      "reason": "Fallback comparison candidates only; no weights/runtime benchmarks have been run."
+    },
+    {
+      "id": "allie-oxi",
+      "status": "REVIEW",
+      "reason": "Research comparators only pending weights/runtime/licence/cost and complementary-benefit checks."
+    },
+    {
+      "id": "chessmimic",
+      "status": "BLOCK",
+      "reason": "Noncommercial research artifacts remain excluded from commercial release/teacher use absent separate permission."
+    },
+    {
+      "id": "clock-error-risk",
+      "status": "REVIEW",
+      "reason": "Training/evaluation contract exists; no adequate audited clock data or trained checkpoint."
+    },
+    {
+      "id": "personal-adaptation",
+      "status": "REVIEW",
+      "reason": "No adequate chronological player dataset/checkpoint."
+    },
+    {
+      "id": "teaching-model",
+      "status": "REVIEW",
+      "reason": "No rights-cleared expert-labelled corpus/trained checkpoint/blind review."
+    },
+    {
+      "id": "learning-outcome-model",
+      "status": "REVIEW",
+      "reason": "No controlled Phase 41 matched-time outcome data/trained checkpoint."
+    },
+    {
+      "id": "learned-analysis-controller",
+      "status": "REVIEW",
+      "reason": "Deterministic scheduler remains champion; no learned controller has beaten equal-resource full Stockfish allocation."
+    }
+  ],
+  "evidence": {
+    "acquired_training_files": 0,
+    "trained_new_models": 0,
+    "expert_reviewed_benchmark_positions": 0,
+    "controlled_player_trials": 0,
+    "competitor_parity_measured": false
+  },
+  "followup_experiments": {
+    "nnue_stage_a": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Config/runner present; audited binpack/trainer/compute/checkpoint absent."
+    },
+    "nnue_stage_b": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Requires selected Stage A checkpoint, compatible converted Lc0-derived data, verified hard cases and ordinary replay."
+    },
+    "nnue_export_runtime_parity": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "No actual .nnue challenger exists; native/WASM EvalFile smoke not run."
+    },
+    "native_speed_profiles": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Build/benchmark commands present; pinned Stockfish source/target-device measurements absent."
+    },
+    "wasm_speed_profiles": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Requires full browser assets, deployed isolation where applicable and repeated target-browser runs."
+    },
+    "search_spsa": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Harness present; placeholder parameter names intentionally block execution until source-compatible bounds are reviewed."
+    },
+    "independent_search_validation": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "No balanced opening-pair short/target/long validation or prespecified SPRT evidence yet."
+    },
+    "teacher_generation_pilot": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Legal bounded generator implemented; requires a pinned permitted engine and actual execution/output audit."
+    },
+    "native_stockfish_gateway": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Runnable service/client/deployment mapping implemented; requires pinned Stockfish binary, trusted-proxy auth and live inference."
+    },
+    "ui_to_full_engine_live_path": {
+      "status": "REVIEW",
+      "executed": false,
+      "reason": "Source call paths are wired, but full browser assets and live target-runtime evidence are still absent."
+    }
+  },
+  "source_validation": {
+    "phase45_followup_audit": "PASS",
+    "phase40_44_protected": "COMPAT_PASS_101_OF_102_PLUS_REQUIRED_ANALYSIS_OVERLAY",
+    "phase37_39_source": "PASS",
+    "phase40_44_source": "PASS",
+    "stockfish_lite_integrity": "PASS",
+    "deployment_baseline": "PASS",
+    "release_source": "PASS",
+    "phase45_core_typescript": "PASS",
+    "security_built_dist": "REVIEW",
+    "full_regression_build_caffeine": "REVIEW",
+    "major_engine_source_upgrade": "PASS",
+    "native_gateway_source": "PASS",
+    "live_native_gateway": "REVIEW",
+    "live_full_browser_engine": "REVIEW",
+    "phase45_major_source": "PASS",
+    "objective_callpath_audit": "PASS",
+    "phase40_44_historical_manifest_rewritten": false,
+    "phase40_44_historical_audit": "REVIEW_EXPECTED_HASH_MISMATCH_ANALYSISPAGE_ONLY"
+  }
+}

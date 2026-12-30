@@ -1,0 +1,19 @@
+{
+  "phase": 7,
+  "mode": "built",
+  "passed": 10,
+  "failed": 0,
+  "passes": [
+    "PWA worker emitted",
+    "offline fallback emitted",
+    "localized route manifest emitted",
+    "all localized routes emitted",
+    "native French editorial review emitted",
+    "static depth:learn/what-is-en-passant/index.html",
+    "static depth:openings/london-system/index.html",
+    "static depth:openings/caro-kann/index.html",
+    "static depth:openings/sicilian-defense/index.html",
+    "no visitor-facing phase labels in emitted HTML"
+  ],
+  "failures": []
+}

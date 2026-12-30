@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "phase": "48D",
+  "targetGames": 10000000,
+  "minimumProductionGames": 10000000,
+  "gameShardSize": 75000,
+  "bulkCorpusBundled": false,
+  "normalBuildRunsCorpus": false,
+  "incrementalImmutableReleases": true
+}

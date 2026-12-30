@@ -1,0 +1,3 @@
+===== 13-full-asset-verify =====
+[phase45-engine-assets] REVIEW — full Stockfish assets have not been vendored. Quick remains available; Deep/Maximum must report unavailable or explicit full-single fallback only after that full asset exists.
+EXIT=2

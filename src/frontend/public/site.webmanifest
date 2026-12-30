@@ -1,0 +1,87 @@
+{
+  "name": "ChessMettle",
+  "short_name": "ChessMettle",
+  "description": "Personal chess intelligence and evidence-led training.",
+  "start_url": "/?source=pwa",
+  "display": "standalone",
+  "background_color": "#0B0F14",
+  "theme_color": "#0078FF",
+  "icons": [
+    {
+      "src": "/assets/generated/chessmettle-logo.dim_192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/generated/chessmettle-logo.dim_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "id": "/",
+  "scope": "/",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "categories": [
+    "games",
+    "education"
+  ],
+  "shortcuts": [
+    {
+      "name": "Play",
+      "short_name": "Play",
+      "description": "Play Stockfish in the browser.",
+      "url": "/play/computer?source=pwa-shortcut",
+      "icons": [
+        {
+          "src": "/assets/generated/chessmettle-logo.dim_192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Analyze",
+      "short_name": "Analyze",
+      "description": "Analyze a PGN or FEN.",
+      "url": "/analysis?source=pwa-shortcut",
+      "icons": [
+        {
+          "src": "/assets/generated/chessmettle-logo.dim_192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Train",
+      "short_name": "Train",
+      "description": "Open your ChessMettle training loop.",
+      "url": "/training?source=pwa-shortcut",
+      "icons": [
+        {
+          "src": "/assets/generated/chessmettle-logo.dim_192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Intelligence",
+      "short_name": "Intelligence",
+      "description": "Open the Intelligence Center.",
+      "url": "/intelligence?source=pwa-shortcut",
+      "icons": [
+        {
+          "src": "/assets/generated/chessmettle-logo.dim_192x192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

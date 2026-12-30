@@ -1,0 +1,5 @@
+[phase2] PASS localized generator no longer replaces an assumed-empty root
+[phase2] PASS localized pages and 404 are rendered from a pristine shared shell
+[phase2] PASS Vite final-output gates run after localized prerender
+[phase2] PASS official package build explicitly certifies final localized output
+[phase2] PASS — source localized output repair

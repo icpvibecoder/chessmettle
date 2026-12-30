@@ -1,0 +1,24 @@
+PASS	tool-node	/opt/nvm/versions/node/v22.16.0/bin/node
+PASS	tool-sha256sum	/usr/bin/sha256sum
+PASS	tool-zip	/usr/bin/zip
+PASS	tool-python3	/opt/pyvenv/bin/python3
+PASS	01-phase1-integrity	completed
+PASS	02-phase2-source	completed
+PASS	03-phase3-native-activation	completed
+PASS	04-phase4-product-metrics	completed
+PASS	05-phase5-monetization	completed
+PASS	06-phase36-source	completed
+PASS	07-multilingual-source	completed
+PASS	08-seo-retention-regression	completed
+PASS	09-deployment-baseline	completed
+PASS	10-final-release-source	completed
+PASS	11-stockfish-lite-integrity	completed
+PASS	12-security-source	completed
+PASS	13-phase48h	completed
+REVIEW	tool-caffeine	missing
+REVIEW	tool-pnpm	missing
+REVIEW	15-caffeine-check-fix	caffeine CLI missing; Motoko migration and generated Candid parity not proven
+REVIEW	18-34-dependency-gates	pnpm or installed frontend dependencies missing
+REVIEW	35-caffeine-preview-build	caffeine CLI missing
+
+PASS=17 REVIEW=5 BLOCK=0

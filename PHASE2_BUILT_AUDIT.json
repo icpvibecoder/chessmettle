@@ -1,0 +1,16 @@
+{
+  "phase": 2,
+  "name": "MULTILINGUAL_HTML_SEO_OUTPUT_REPAIR",
+  "mode": "built",
+  "generatedAt": "2026-10-04T13:02:24.991Z",
+  "passes": [
+    "localized generator no longer replaces an assumed-empty root",
+    "localized pages and 404 are rendered from a pristine shared shell",
+    "Vite final-output gates run after localized prerender",
+    "official package build explicitly certifies final localized output",
+    "96/96 localized bodies carry exact semantic/locale identity",
+    "96/96 localized pages carry only their page identity schema",
+    "404 body is genuine and carries no canonical/page schema"
+  ],
+  "failures": []
+}

@@ -1,0 +1,8 @@
+ChessAnvil Repair R1 baseline preservation
+backend current:  3907287ba30fd4d5ab54476a6cbd7c04b82ed1b6571a0a35908a5ec06da8597d
+backend baseline: 3907287ba30fd4d5ab54476a6cbd7c04b82ed1b6571a0a35908a5ec06da8597d
+backend exact:    True
+.old current:     da26fa926a6458ac9124a5776774c53c1a8f597d3dfd3dad2f156e289ba0726e
+.old baseline:    da26fa926a6458ac9124a5776774c53c1a8f597d3dfd3dad2f156e289ba0726e
+.old exact:       True
+backend.most:     4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c

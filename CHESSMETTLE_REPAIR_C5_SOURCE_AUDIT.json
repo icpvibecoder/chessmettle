@@ -1,0 +1,221 @@
+{
+  "schema": "chessmettle.repair-c5-source-audit.v1",
+  "generatedAt": "2026-10-31T22:24:25.571Z",
+  "pass": true,
+  "passCount": 53,
+  "total": 53,
+  "checks": [
+    {
+      "name": "C1-C4 source gates retained",
+      "pass": true
+    },
+    {
+      "name": "C5 source gate is in normal build",
+      "pass": true
+    },
+    {
+      "name": "C5 adversarial probes are in normal build",
+      "pass": true
+    },
+    {
+      "name": "C5 built gate is after Vite output",
+      "pass": true
+    },
+    {
+      "name": "test setup self-heals matchMedia",
+      "pass": true
+    },
+    {
+      "name": "host scan uses endpoint extraction",
+      "pass": true
+    },
+    {
+      "name": "host scan no longer blocks free-text preview regex",
+      "pass": true
+    },
+    {
+      "name": "host scan no longer blocks free-text staging regex",
+      "pass": true
+    },
+    {
+      "name": "production corpus claim remains fail-closed",
+      "pass": true
+    },
+    {
+      "name": "100M claim remains fail-closed",
+      "pass": true
+    },
+    {
+      "name": "Deep claim remains fail-closed",
+      "pass": true
+    },
+    {
+      "name": "Maximum claim remains fail-closed",
+      "pass": true
+    },
+    {
+      "name": "device evidence gate exists",
+      "pass": true
+    },
+    {
+      "name": "operator evidence gate exists",
+      "pass": true
+    },
+    {
+      "name": "C5 deployed operator evidence gate exists",
+      "pass": true
+    },
+    {
+      "name": "live PWA gate exists",
+      "pass": true
+    },
+    {
+      "name": "security gate retained",
+      "pass": true
+    },
+    {
+      "name": "deployment baseline gate retained",
+      "pass": true
+    },
+    {
+      "name": "performance budget retained",
+      "pass": true
+    },
+    {
+      "name": "forbidden-host gate retained",
+      "pass": true
+    },
+    {
+      "name": "source maps remain forbidden in build security",
+      "pass": true
+    },
+    {
+      "name": "backend stable baseline exists",
+      "pass": true
+    },
+    {
+      "name": "Caffeine manifests retained",
+      "pass": true
+    },
+    {
+      "name": "Caffeine package imports retained",
+      "pass": true
+    },
+    {
+      "name": "C5 UserLAnd validator ships",
+      "pass": true
+    },
+    {
+      "name": "C5 operator evidence template ships",
+      "pass": true
+    },
+    {
+      "name": "adaptive mistake-pattern aggregation preserves the ReviewPattern union",
+      "pass": true
+    },
+    {
+      "name": "review ledger stores qualified opportunity denominators",
+      "pass": true
+    },
+    {
+      "name": "digital twin requires qualified calculation dimensions",
+      "pass": true
+    },
+    {
+      "name": "player representation omits unknown calculation dimensions",
+      "pass": true
+    },
+    {
+      "name": "Meta-Coach marks unqualified generalization explicitly",
+      "pass": true
+    },
+    {
+      "name": "scenario resizing preserves null forecasts",
+      "pass": true
+    },
+    {
+      "name": "C5.1 official gate runner covers typecheck/test/check/build",
+      "pass": true
+    },
+    {
+      "name": "release status requires official gate report",
+      "pass": true
+    },
+    {
+      "name": "deployment hook emits env before built audit",
+      "pass": true
+    },
+    {
+      "name": "objective review requires semantically comparable scores",
+      "pass": true
+    },
+    {
+      "name": "manual review aborts unqualified engine sequence",
+      "pass": true
+    },
+    {
+      "name": "automated review aborts unavailable/unqualified sentinel",
+      "pass": true
+    },
+    {
+      "name": "review ledger refuses unqualified writes",
+      "pass": true
+    },
+    {
+      "name": "training evidence persists durable task identity",
+      "pass": true
+    },
+    {
+      "name": "trainer consults durable history on mount",
+      "pass": true
+    },
+    {
+      "name": "portable coaching includes exposure histories",
+      "pass": true
+    },
+    {
+      "name": "portable restore conservatively merges append-only evidence",
+      "pass": true
+    },
+    {
+      "name": "calculation response locks before feedback and uses durable attempt qualification",
+      "pass": true
+    },
+    {
+      "name": "calculation candidate quality accepts near-equal MultiPV roots",
+      "pass": true
+    },
+    {
+      "name": "repeated endgame practice cannot become stable mastery",
+      "pass": true
+    },
+    {
+      "name": "terminal game states are absorbing",
+      "pass": true
+    },
+    {
+      "name": "Move Lab handles terminal outcomes before reply search",
+      "pass": true
+    },
+    {
+      "name": "mate-in-two task carries an equivalent Rb1 line",
+      "pass": true
+    },
+    {
+      "name": "opposition and king-pawn practice carry equivalent first moves",
+      "pass": true
+    },
+    {
+      "name": "finish-development seed accepts d3 alternative",
+      "pass": true
+    },
+    {
+      "name": "trainer preserves shared-prefix alternative candidates",
+      "pass": true
+    },
+    {
+      "name": "trainer requires explicit promotion choice",
+      "pass": true
+    }
+  ]
+}

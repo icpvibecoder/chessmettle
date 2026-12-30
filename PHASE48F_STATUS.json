@@ -1,0 +1,28 @@
+{
+  "phase": "48F",
+  "name": "Position + Opening Evidence Engine",
+  "validation": {"pass": 18, "review": 7, "block": 0},
+  "sourceStatus": "PASS",
+  "production10MStatus": "REVIEW",
+  "fixture": {
+    "indexedGames": 8,
+    "topHumanMove": "e2e4",
+    "topHumanMoveGames": 5,
+    "topHumanMoveFrequency": 0.625,
+    "strong2400PlusGames": 3,
+    "rapidGames": 3,
+    "recent2024PlusGames": 3,
+    "transpositionAware": true,
+    "engineEvidenceSeparated": true,
+    "benchmarkQueries": 100,
+    "benchmarkP95MsApprox": 1.2
+  },
+  "humanEngineEvidenceSeparated": true,
+  "sharedPositionGraph": true,
+  "transpositionAware": true,
+  "rawPgnScanAtRequestTime": false,
+  "bulkCorpusBundled": false,
+  "filters": ["ratingBucket", "timeControl", "year", "result"],
+  "fallbackStates": ["UNAVAILABLE", "NOT_FOUND", "HASH_COLLISION"],
+  "productionClaims": {"tenMillionIndexBuilt": false, "tenMillionLatencyMeasured": false}
+}

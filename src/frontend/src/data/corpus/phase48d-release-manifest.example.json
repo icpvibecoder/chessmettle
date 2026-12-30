@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "phase": "48D",
+  "corpusId": "chessanvil-intelligence-corpus",
+  "releaseVersion": "v1",
+  "parentVersion": null,
+  "status": "STAGING",
+  "totalAccessibleGames": 0,
+  "activeSegments": [],
+  "changes": {
+    "addedSegments": [],
+    "retiredSegments": [],
+    "replacedSegments": []
+  },
+  "note": "Schema/example only. Real 10M+ release manifests and corpus shards live outside the CaffeineAI source artifact."
+}

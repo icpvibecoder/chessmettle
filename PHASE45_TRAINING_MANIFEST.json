@@ -1,0 +1,91 @@
+{
+  "schema": 4,
+  "phase": 45,
+  "seed": 450019,
+  "spec_revision": "major-engine-strength-release-2026-10-02",
+  "max_records_default": 250000,
+  "max_records_semantics": "ingestion safety cap only; not an adequate universal training size or quality claim",
+  "actual_acquired_records": 0,
+  "actual_trained_models": 0,
+  "steps": [
+    "acquire_bounded_version_pinned_shards",
+    "audit_rights_revisions_checksums_teacher_settings",
+    "normalize_legal_standard_chess_with_full_rule_state_and_history",
+    "deduplicate_game_player_time_near_duplicate_position_families",
+    "separate_objective_human_clock_teaching_learning_targets",
+    "freeze_holdouts_before_iterative_mining",
+    "bounded_pilot_training_on_native_gpu_only_when_available",
+    "mine_verified_failures_plus_ordinary_positions_without_touching_final_holdout",
+    "evaluate_task_metrics_equal_resource_and_extra_compute_separately",
+    "export_versioned_compatible_artifact_and_compare_native_export_parity",
+    "challenger_promotion_or_rollback",
+    "run_stage_a_broad_nnue_pilot",
+    "run_stage_b_hardcase_with_ordinary_replay",
+    "compare_broad_mixed_staged_under_declared_training_budgets",
+    "export_and_smoke_actual_nnue_in_native_and_wasm",
+    "benchmark_native_cpu_pgo_and_wasm_separately",
+    "run_bounded_isolated_spsa_then_independent_balanced_validation",
+    "activate_verified_full_stockfish19_official_champion_before_experimental_promotion",
+    "generate_bounded_legal_teacher_positions_with_exact_history_and_teacher_settings",
+    "run_optional_owned_native_stockfish_gateway_with_real_identity_and_syzygy_hits",
+    "qualify_ui_to_selected_engine_live_path_before_operational_release"
+  ],
+  "benchmark": {
+    "target_reviewed_positions_min": 1000,
+    "target_reviewed_positions_max": 3000,
+    "actual_reviewed_positions": 0,
+    "status": "review"
+  },
+  "prohibitions": [
+    "no fabricated counts or downloads",
+    "no automatic full-corpus download",
+    "no objective-human score averaging or majority voting",
+    "no incompatible weight merging",
+    "no human-likelihood pruning of objectively sound moves",
+    "no ChessMimic commercial artifact/teacher use without permission",
+    "no canister GPU training",
+    "no silent live retraining or automatic upload/billing"
+  ],
+  "experiments": {
+    "nnue_stage_a": {
+      "status": "review",
+      "config": "training/phase45/configs/nnue-stage-a.json",
+      "executed": false
+    },
+    "nnue_stage_b": {
+      "status": "review",
+      "config": "training/phase45/configs/nnue-stage-b.json",
+      "executed": false
+    },
+    "nnue_comparison": {
+      "status": "review",
+      "config": "training/phase45/configs/nnue-comparison.json",
+      "executed": false
+    },
+    "runtime_speed": {
+      "status": "review",
+      "config": "training/phase45/configs/runtime-benchmark.json",
+      "executed": false
+    },
+    "search_spsa": {
+      "status": "review",
+      "config": "training/phase45/configs/spsa-search-tuning.json",
+      "executed": false
+    },
+    "teacher_generation_pilot": {
+      "status": "review",
+      "script": "training/phase45/scripts/generate_teacher_positions.py",
+      "executed": false
+    },
+    "native_stockfish_gateway": {
+      "status": "review",
+      "script": "training/phase45/scripts/native_stockfish_gateway.py",
+      "executed": false
+    },
+    "ui_to_full_engine_live_path": {
+      "status": "review",
+      "executed": false,
+      "reason": "requires full assets plus live target browser/deployed-origin evidence"
+    }
+  }
+}

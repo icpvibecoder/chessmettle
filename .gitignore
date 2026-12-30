@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.mops/
+.old/
+.platform/
+.pnpm-store/
+.cache/
+.icp/
+# Phase 48: bulk corpus data must remain external to source/Git/CaffeineAI ZIPs.
+corpus/
+external-corpus/
+phase48-corpus/
+*.pgn
+*.pgn.zst
+*.sqlite
+*.sqlite3
+*.parquet
+*.arrow
+*.zst

@@ -1,0 +1,22 @@
+ChessAnvil Phase 36 — Brand + Landing Page + Launch Entitlements
+
+Launch policy:
+FREE = all current Phase 1–35 capabilities, ad-supported when a provider is explicitly enabled.
+PREMIUM_COMING_SOON = locked/non-purchasable, billing disabled, ad-free, reserved for future professional-depth capabilities.
+No automatic billing. No automatic paid conversion. Existing player history is preserved across future plan changes.
+
+Built:
+- controlled-maximalist landing page
+- product story + intelligence stack
+- Chess MRI / Personal Chess Graph demo visuals
+- Phase 34–35 positioning
+- onboarding, FAQ, trust, final CTA
+- logo/wordmark variants, app manifest and optimized brand visual
+- centralized entitlements and Free-only ad policy
+- SEO-to-product contextual CTAs
+- privacy-conscious analytics hooks
+- SoftwareApplication structured data
+- Phase 36 audits and UserLAnd validation script
+
+Source verification: PASS.
+Dependency-backed production validation: pending UserLAnd.

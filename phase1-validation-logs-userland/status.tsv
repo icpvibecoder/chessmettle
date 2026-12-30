@@ -1,0 +1,12 @@
+PASS	tool-node	/opt/nvm/versions/node/v22.16.0/bin/node
+PASS	tool-sha256sum	/usr/bin/sha256sum
+PASS	tool-python3	/opt/pyvenv/bin/python3
+PASS	01-phase1-source	completed
+PASS	02-deployment-baseline	completed
+PASS	03-final-source	completed
+PASS	04-security-source	completed
+PASS	05-seo-retention-source	completed
+PASS	06-multilingual-source	completed
+PASS	07-phase48h-source	completed
+REVIEW	tool-pnpm	pnpm missing; install/activate the project's supported pnpm before dependency-backed certification
+REVIEW	tool-caffeine	Caffeine CLI missing; caffeine check/build remain deployment-environment gates

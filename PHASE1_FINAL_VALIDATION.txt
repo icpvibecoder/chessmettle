@@ -1,0 +1,46 @@
+CHESSANVIL — PHASE 1: RELEASE INTEGRITY + BUILD GATES
+Date: 2026-10-04
+
+IMPLEMENTATION STATUS: PASS
+FULL DEPENDENCY-BACKED CERTIFICATION IN THIS CONTAINER: REVIEW
+
+PASS / VERIFIED HERE
+- Restored the real predecessor .old backend.most from the preserved Phase 40–44 source archive.
+- Restored baseline size: 1,899 bytes.
+- Restored baseline SHA-256: 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c.
+- deployment-baseline-audit: PASS.
+- final-release source audit: PASS.
+- Phase 1 dedicated source audit: PASS (10 checks).
+- 336 sitemap leaf URLs reconcile to the authoritative policy: 240 legacy + 96 localized.
+- SiteHeader/MobileNav route-vs-hash typing repaired with explicit discriminated entries.
+- LocalizedBreadcrumb repaired as a true readonly two-element tuple.
+- Three audited AnalyzedMove fixtures now carry required UCI fields.
+- Two sitemap test expectations are derived from authoritative legacy + localized inventories and accept nested locale sitemap paths.
+- Invalid-FEN test keeps the behavior assertion that the board is not mutated while matching current copy.
+- Training-title test accepts the current typographic apostrophe without weakening the route assertion.
+- Phase 45 history test now independently asserts correct en-passant FEN state (e3 after e2e4; c6 after c7c5) and reconstruction.
+- Dependency-free chess rule subset compiled with TypeScript 5.8.3 and independently reconstructed the expected en-passant FEN used by the Phase 45 history test.
+- Frontend implementation TS/TSX syntax/transpile scan: 359 files, 0 syntax errors.
+- Existing SEO/activation/retention source repair audit: PASS.
+- Existing multilingual source audit: PASS.
+- Phase 48H source architecture audit: PASS when run from its expected frontend working directory.
+
+REVIEW / NOT EXECUTABLE HERE
+- Full project TypeScript typecheck: project dependency tree/pnpm unavailable in this container.
+- Biome full check: project dependency tree/pnpm unavailable in this container.
+- Full Vitest suite: project dependency tree/pnpm unavailable in this container.
+- Direct Vite production bundle: project dependency tree/pnpm unavailable in this container.
+- Caffeine check/build: Caffeine CLI unavailable in this container.
+
+IMPORTANT PHASE BOUNDARY
+The package-level frontend build continues after Vite into localized HTML generation. The audit identified that generator interaction as a separate P0 defect assigned to Phase 2. Phase 1 does not mask or silently repair that Phase 2 issue. Therefore a full package-level production build is not claimed PASS here even though the missing .old baseline itself is repaired.
+
+HISTORICAL AUDIT NOTE
+The old Phase 45 prior-compatibility hash audit reports later multilingual/retention files as changes because the current tree intentionally includes Phases 47/48 and the resumed repair. Its historical manifest is preserved rather than rewritten. Treat that old cumulative-incompatible hash gate as REVIEW; current feature-specific preservation audits remain authoritative for later phases.
+
+USERLAND
+Run:
+  chmod +x PHASE1_VALIDATE_USERLAND.sh
+  ./PHASE1_VALIDATE_USERLAND.sh
+
+The validator re-runs source/baseline gates, then runs full typecheck, Biome, Vitest and direct Vite when pnpm/dependencies are available, and runs Caffeine checks when the CLI is available.

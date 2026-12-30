@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "experiment_id": "phase45-nnue-comparison",
+  "phase": 45,
+  "status": "review",
+  "challengers": [
+    "broad-data-only",
+    "mixed-data-single-stage",
+    "staged-a-then-b"
+  ],
+  "comparability": {
+    "same_architecture_features": true,
+    "same_frozen_validation_and_final_tests": true,
+    "declare_total_examples": true,
+    "declare_optimizer_steps": true,
+    "declare_wall_time_and_hardware": true,
+    "declare_teacher_settings": true
+  },
+  "promotion_requires": [
+    "actual_nnue_export",
+    "native_stockfish19_evalfile_smoke",
+    "intended_wasm_build_smoke",
+    "frozen_holdout_metrics",
+    "equal_budget_playing_test",
+    "ordinary_position_non_regression",
+    "rollback_artifact"
+  ]
+}

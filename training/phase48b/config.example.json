@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lichess-standard-games",
+  "datasetVersion": "REPLACE_WITH_DATASET_VERSION",
+  "retrievedAt": "2026-10-03T00:00:00Z",
+  "createdAt": "2026-10-03T00:00:00Z",
+  "corpusVersion": "REPLACE_WITH_CORPUS_VERSION",
+  "transformVersion": "phase48b-ingest-v1",
+  "shardGames": 75000,
+  "checkpointEvery": 250,
+  "zstdLevel": 10,
+  "filters": {
+    "minimumPlies": 10,
+    "requireRatings": false,
+    "minimumPlayerRating": null,
+    "maximumPlayerRating": null,
+    "minimumYear": null,
+    "maximumYear": null,
+    "allowedTimeControls": ["classical", "rapid", "blitz", "bullet", "other"],
+    "excludeBots": true,
+    "allowedTerminations": [],
+    "allowCustomStart": false
+  },
+  "ecoBook": null
+}

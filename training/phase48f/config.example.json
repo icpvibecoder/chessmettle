@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "evidenceVersion": "position-evidence-v1",
+  "createdAt": "2026-10-03T00:00:00Z",
+  "positionPartitions": 16,
+  "openingAssociationMaxPly": 30,
+  "recentTrendYears": 5,
+  "representativeGamesPerPage": 20,
+  "cacheEntries": 512
+}

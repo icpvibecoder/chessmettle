@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "corpusVersion": "v1",
+  "transformVersion": "phase48e-v1",
+  "createdAt": "2026-10-03T00:00:00Z",
+  "zstdLevel": 10,
+  "puzzles": {
+    "sourceId": "lichess-puzzles",
+    "datasetVersion": "REPLACE_WITH_DATASET_VERSION",
+    "retrievedAt": "REPLACE_WITH_TIMESTAMP",
+    "license": "CC0-1.0",
+    "maxRecords": 3000000,
+    "shardRecords": 100000,
+    "minimumPopularity": -100,
+    "minimumPlays": 0
+  },
+  "evaluations": {
+    "sourceId": "lichess-evaluations",
+    "datasetVersion": "REPLACE_WITH_DATASET_VERSION",
+    "retrievedAt": "REPLACE_WITH_TIMESTAMP",
+    "license": "CC0-1.0",
+    "maxRecords": 5000000,
+    "shardRecords": 100000,
+    "minimumDepth": 16,
+    "positionFrequencyFile": "/external/path/to/phase48d-position-frequency.ndjson",
+    "allowUnprioritizedForTesting": false,
+    "minimumEncounterCount": 2,
+    "deterministicBackgroundSamplePermille": 5
+  }
+}

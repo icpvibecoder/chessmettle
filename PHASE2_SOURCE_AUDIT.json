@@ -1,0 +1,13 @@
+{
+  "phase": 2,
+  "name": "MULTILINGUAL_HTML_SEO_OUTPUT_REPAIR",
+  "mode": "source-only",
+  "generatedAt": "2026-10-05T16:52:43.178Z",
+  "passes": [
+    "localized generator no longer replaces an assumed-empty root",
+    "localized pages and 404 are rendered from a pristine shared shell",
+    "Vite final-output gates run after localized prerender",
+    "official package build explicitly certifies final localized output"
+  ],
+  "failures": []
+}

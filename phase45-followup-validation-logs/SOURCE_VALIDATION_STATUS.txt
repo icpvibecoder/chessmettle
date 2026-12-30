@@ -1,0 +1,1 @@
+PASS: source/static gates complete; REVIEW: built-dist security and dependency/Caffeine/runtime empirical gates remain.

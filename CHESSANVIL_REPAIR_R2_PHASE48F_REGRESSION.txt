@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "phase": "48F",
+  "checks": 11,
+  "humanEngineEvidenceSeparated": true,
+  "rawPgnScanAtRequestTime": false,
+  "bulkCorpusBundled": false,
+  "sharedPositionGraph": true,
+  "exactFilterCube": true
+}

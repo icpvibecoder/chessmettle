@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-10-05T00:00:00Z",
+  "segmentGames": 1000000,
+  "gameShardSize": 75000,
+  "positionPartitions": 64,
+  "requireRatings": true,
+  "allowedTimeControls": [
+    "classical",
+    "rapid",
+    "blitz"
+  ],
+  "thresholds": {
+    "strongMinRating": 2200,
+    "intermediateMinRating": 1600,
+    "intermediateMaxRating": 2199,
+    "lowerMaxRating": 1599,
+    "recentMinYear": 2024,
+    "recentHighQualityMinRating": 1900
+  },
+  "yearBands": [
+    {
+      "id": "historical-2013-2016",
+      "min": 2013,
+      "max": 2016
+    },
+    {
+      "id": "growth-2017-2020",
+      "min": 2017,
+      "max": 2020
+    },
+    {
+      "id": "modern-2021-2023",
+      "min": 2021,
+      "max": 2023
+    },
+    {
+      "id": "recent-2024-plus",
+      "min": 2024,
+      "max": 9999
+    }
+  ],
+  "diversity": {
+    "ecoFamilySoftMaxSharePerLane": 0.45,
+    "yearBandSoftMaxSharePerLane": 0.7
+  },
+  "allowSmallScaleForTesting": false,
+  "releaseVersion": "chessanvil-25m-v1",
+  "targetTotalGames": 25000000,
+  "minimumProductionGames": 25000000,
+  "compositionTargets": {
+    "strong": 10000000,
+    "intermediate": 5000000,
+    "lower": 2500000,
+    "rapid": 2500000,
+    "blitz": 2500000,
+    "recentHighQuality": 2500000
+  }
+}

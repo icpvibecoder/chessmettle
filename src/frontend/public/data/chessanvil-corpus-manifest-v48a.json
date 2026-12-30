@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "phase": "48A",
+  "corpusId": "chessanvil-intelligence-corpus",
+  "displayName": "ChessMettle Intelligence Corpus",
+  "architectureVersion": "48a-2026-10-03",
+  "capacity": {
+    "initialReferenceGames": 10000000,
+    "growthTargets": [
+      25000000,
+      50000000,
+      100000000
+    ],
+    "bulkDataBundledWithApplication": false
+  },
+  "versions": [
+    {
+      "corpusVersion": "48a-architecture-2026-10-03",
+      "state": "ARCHITECTURE_ONLY",
+      "createdAt": "2026-10-03T00:00:00Z",
+      "description": "Architecture and licensing registry only. No bulk corpus data was ingested or bundled in Phase 48A."
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "lichess-standard-games",
+      "source": "Lichess standard game database",
+      "sourceUrl": "https://database.lichess.org/",
+      "datasetKind": "STANDARD_GAMES",
+      "enabledForIngestion": true,
+      "license": {
+        "id": "cc0-1.0",
+        "name": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "APPROVED",
+        "redistributionAllowed": true,
+        "commercialUseAllowed": true,
+        "attributionRequired": false,
+        "isolationRequired": false,
+        "notes": "Approved source class for future ingestion. Exact retrieved files still require per-dataset provenance and checksum records."
+      },
+      "notes": "Primary future reference-game source. Phase 48A retrieves zero game files."
+    },
+    {
+      "sourceId": "lichess-puzzles",
+      "source": "Lichess puzzle database",
+      "sourceUrl": "https://database.lichess.org/#puzzles",
+      "datasetKind": "PUZZLES",
+      "enabledForIngestion": true,
+      "license": {
+        "id": "cc0-1.0",
+        "name": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "APPROVED",
+        "redistributionAllowed": true,
+        "commercialUseAllowed": true,
+        "attributionRequired": false,
+        "isolationRequired": false,
+        "notes": "Approved source class for future puzzle ingestion with exact dataset provenance."
+      },
+      "notes": "Phase 48A retrieves zero puzzle files."
+    },
+    {
+      "sourceId": "lichess-evaluations",
+      "source": "Lichess evaluation database",
+      "sourceUrl": "https://database.lichess.org/#evals",
+      "datasetKind": "EVALUATIONS",
+      "enabledForIngestion": true,
+      "license": {
+        "id": "cc0-1.0",
+        "name": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "approval": "APPROVED",
+        "redistributionAllowed": true,
+        "commercialUseAllowed": true,
+        "attributionRequired": false,
+        "isolationRequired": false,
+        "notes": "Approved source class for future cached evaluation ingestion with exact dataset provenance."
+      },
+      "notes": "Phase 48A retrieves zero evaluation files."
+    },
+    {
+      "sourceId": "lichess-broadcast-isolated",
+      "source": "Lichess official Broadcast game database",
+      "sourceUrl": "https://database.lichess.org/#broadcasts",
+      "datasetKind": "BROADCAST_GAMES",
+      "enabledForIngestion": false,
+      "license": {
+        "id": "cc-by-sa-4.0",
+        "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "approval": "ISOLATED_REVIEW_REQUIRED",
+        "redistributionAllowed": true,
+        "commercialUseAllowed": true,
+        "attributionRequired": true,
+        "isolationRequired": true,
+        "notes": "Official Lichess Broadcast games use CC BY-SA 4.0 rather than the main open database CC0 license. Keep them in a separately versioned/licensed corpus track so attribution and ShareAlike obligations are not mixed into the CC0 main corpus."
+      },
+      "notes": "Isolation record only; not enabled for the main CC0 corpus ingestion path."
+    }
+  ],
+  "shards": [],
+  "ingestionRuns": []
+}

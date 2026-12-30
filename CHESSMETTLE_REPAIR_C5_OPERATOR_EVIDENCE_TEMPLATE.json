@@ -1,0 +1,28 @@
+{
+  "schema": "chessmettle.repair-c5-operator-evidence.v1",
+  "release": "replace-with-C5-zip-sha256-or-deployment-id",
+  "deployedOrigin": "https://chessmettle.example",
+  "browserMatrix": [
+    {"platform":"android","engine":"chromium","browser":"Chrome","version":"","device":"","pass":false},
+    {"platform":"desktop","engine":"chromium","browser":"Chrome/Edge","version":"","os":"","pass":false},
+    {"platform":"desktop","engine":"non-chromium","browser":"Firefox/Safari","version":"","os":"","pass":false}
+  ],
+  "account": {
+    "internetIdentitySignInPass": false,
+    "anonymousProtectedCallRejected": false,
+    "snapshotRoundTripPass": false,
+    "deleteRoundTripPass": false,
+    "crossPrincipalIsolationPass": false
+  },
+  "accessibility": {
+    "keyboardNavigationPass": false,
+    "focusVisiblePass": false,
+    "reducedMotionPass": false,
+    "screenReaderSmokePass": false
+  },
+  "pwa": {"installPass":false,"offlineResumePass":false,"updateRecoveryPass":false},
+  "engine": {"quickWorkerLivePass":false,"cancelRecoveryPass":false,"terminalOutcomePass":false},
+  "support": {"deliveryPass":false},
+  "persistence": {"localRoundTripPass":false,"exportImportRoundTripPass":false},
+  "notes": []
+}

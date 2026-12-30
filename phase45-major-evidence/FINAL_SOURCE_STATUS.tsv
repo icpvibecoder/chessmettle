@@ -1,0 +1,17 @@
+PASS	phase45-source	exit=0
+PASS	objective-callpath	exit=0
+PASS	prior-compat	exit=0
+PASS	manifests	exit=0
+PASS	followup	exit=0
+PASS	lite-assets	exit=0
+PASS	deployment-baseline	exit=0
+PASS	phase37-source	exit=0
+PASS	release-source	exit=0
+PASS	core-typescript	exit=0
+PASS	python-syntax	exit=0
+PASS	shell-syntax	exit=0
+PASS	phase45-protected	exit=0
+REVIEW	full-asset-verify	exit=2
+REVIEW	security-built-required	exit=1
+REVIEW	historical-phase40-hash	exit=1
+REVIEW	historical-phase40-audit	exit=1

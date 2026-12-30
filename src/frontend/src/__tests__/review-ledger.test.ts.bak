@@ -1,0 +1,57 @@
+import { type AnalyzedMove, replayPgn } from "@/lib/chess/analysis";
+import { buildGameReview } from "@/lib/chess/game-review";
+import {
+  buildReviewLedgerRecord,
+  extractClockTelemetry,
+  upsertReviewRecord,
+} from "@/lib/player/review-ledger";
+import { describe, expect, it } from "vitest";
+
+const PGN = `[Event "Clock test"]\n[White "Player"]\n[Black "Opponent"]\n[Result "1-0"]\n[TimeControl "600+5"]\n\n1. e4 {[%clk 0:09:55]} e5 {[%clk 0:09:52]} 2. Nf3 {[%clk 0:09:50]} Nc6 {[%clk 0:09:45]} 1-0`;
+
+function analyzed(): AnalyzedMove[] {
+  const replayed = replayPgn(PGN);
+  if (replayed.error) throw new Error(replayed.error);
+  return replayed.moves.map((move, index) => ({
+    ...move,
+    beforeEvaluation: {
+      scoreCp: index ? 20 : 30,
+      mateIn: null,
+      depth: 10,
+      bestMove: "e2e4",
+      pv: ["e2e4"],
+    },
+    afterEvaluation: {
+      scoreCp: 15,
+      mateIn: null,
+      depth: 10,
+      bestMove: "e7e5",
+      pv: ["e7e5"],
+    },
+    lossCp: index === 2 ? 160 : 10,
+    quality: index === 2 ? "mistake" : "best",
+  }));
+}
+
+describe("Phase 8A review ledger", () => {
+  it("extracts bounded clock telemetry from PGN comments", () => {
+    const moves = analyzed();
+    const summary = buildGameReview(moves);
+    const clock = extractClockTelemetry(PGN, summary);
+    expect(clock.samples).toBe(4);
+    expect(clock.averageMoveSeconds).not.toBeNull();
+  });
+
+  it("upserts one stable review record rather than duplicating the same game", () => {
+    const moves = analyzed();
+    const summary = buildGameReview(moves);
+    const record = buildReviewLedgerRecord({
+      analysis: moves,
+      summary,
+      pgn: PGN,
+      playerColor: "white",
+    });
+    expect(record.playerResult).toBe("win");
+    expect(upsertReviewRecord([record], record)).toHaveLength(1);
+  });
+});

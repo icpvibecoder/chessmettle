@@ -1,0 +1,154 @@
+{
+  "schema": "chessmettle.c5.6c.source-audit.v1",
+  "generatedAt": "2026-10-31T22:24:27.444Z",
+  "pass": true,
+  "passed": 29,
+  "total": 29,
+  "checks": [
+    {
+      "name": "C5.6C normal C5 source gate invokes final source audit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 /games has substantive static sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 /learn has substantive static sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 /puzzles has substantive static sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 /data has substantive static sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 public hub links are emitted into raw HTML",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 games raw shell links directly to study items",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 learn raw shell links directly to lesson items",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 puzzle raw shell links to daily and difficulty surfaces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R11 data raw shell links methodology and source licensing",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "service-worker cache namespace advanced for C5.6C",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "official gate report records source identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live-origin certification checks final HTTPS origin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live-origin certification checks true HTTP 404",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live-origin certification checks canonical and reciprocal x-default",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live-origin certification checks robots and sitemap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live-origin certification checks deployed env contract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "release evidence binder hashes every evidence file",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final certification binds official source identity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final certification verifies evidence-file hashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final certification requires official four-gate pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final certification requires built-output pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final certification requires physical-device pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final certification requires account/operator pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "final certification requires live-origin pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "real predecessor baseline retained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Caffeine project structure retained",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C5.6C operator evidence template ships",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C5.6C UserLAnd validator ships",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

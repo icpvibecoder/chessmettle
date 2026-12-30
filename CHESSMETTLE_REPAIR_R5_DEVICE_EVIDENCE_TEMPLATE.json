@@ -1,0 +1,20 @@
+{
+  "release": "replace-with-final-zip-sha256-or-deployment-id",
+  "device": "physical phone model and browser version",
+  "network": "describe Wi-Fi/mobile conditions",
+  "samples": [
+    {
+      "schema": "chessmettle.performance-evidence.v1",
+      "capturedAt": "",
+      "path": "/training",
+      "userAgent": "",
+      "viewport": { "width": 390, "height": 844, "devicePixelRatio": 1 },
+      "effectiveType": "4g",
+      "lcpMs": null,
+      "cls": null,
+      "inpMs": null,
+      "firstTaskCompletedMs": null,
+      "engineReadyMs": null
+    }
+  ]
+}

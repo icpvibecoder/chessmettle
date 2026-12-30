@@ -1,0 +1,36 @@
+{
+  "phase": "48G",
+  "title": "Personal Intelligence Integration",
+  "status": "SOURCE_READY_RUNTIME_REVIEW",
+  "validation": { "pass": 20, "review": 7, "block": 0 },
+  "privacy": {
+    "userDataScope": "LOCAL_ONLY",
+    "corpusDataScope": "GLOBAL_AGGREGATE",
+    "uploadedPlayerData": false,
+    "crossUserProfileSharing": false
+  },
+  "fixture": {
+    "assessments": 3,
+    "trainingItems": 2,
+    "integrationTargets": 14,
+    "smallSampleGate": "PASS"
+  },
+  "classifications": [
+    "UNCOMMON_MOVE",
+    "STATISTICALLY_UNDERPERFORMING_MOVE",
+    "ENGINE_INFERIOR_MOVE",
+    "PERSONALLY_UNSUCCESSFUL_MOVE",
+    "MISUNDERSTOOD_POSITION",
+    "DELIBERATE_VIABLE_ALTERNATIVE",
+    "INSUFFICIENT_EVIDENCE"
+  ],
+  "productionReview": [
+    "real external Phase48F/48E corpus provider not exercised against production-scale data in this container",
+    "full project typecheck unavailable because project dependencies are not installed",
+    "Biome unavailable because project dependencies are not installed",
+    "Vitest unavailable because project dependencies are not installed",
+    "Vite/prerender production build not run",
+    "built-dist final-release manifest unavailable before build",
+    "Caffeine CLI not available in this environment"
+  ]
+}

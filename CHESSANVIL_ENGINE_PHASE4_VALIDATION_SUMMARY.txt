@@ -1,0 +1,30 @@
+ChessAnvil Roadmap Phase 4 — Engine Activation Validation Summary
+
+PASS source/regression gates:
+- Phase 1 mobile UX: PASS
+- Phase 2 intelligence discovery: PASS
+- Phase 3 activation/native polish: PASS
+- Phase 4 engine activation source audit: PASS 15/15
+- Release integrity / 336 public URLs: PASS
+- Deployment baseline: PASS
+- Final source audit: PASS
+- Multilingual SEO source audit: PASS
+- Native activation: PASS 241/241
+- Product metrics: PASS 28/28
+- Monetization: PASS 24/24
+- Search/mobile: PASS 143/143
+- Phase 48H source-only architecture: PASS 18/18
+- Bundled Stockfish 19 Lite integrity: PASS
+- TypeScript/TSX syntax parse: PASS 387 files / 0 parse errors
+- Phase 3 -> Phase 4 backend diff: empty
+- .old backend stable baseline SHA-256 unchanged
+
+REVIEW runtime/deployment gates:
+- Full Stockfish 19 single-thread JS/WASM not bundled in this build environment
+- Full Stockfish 19 multithread JS/WASM not bundled in this build environment
+- Deep and Maximum therefore use explicit fallback until vendored/verified
+- Lc0 checkpoint/runtime not bundled or qualified
+- Maia checkpoint/runtime not bundled or qualified
+- Maximum live browser COOP/COEP/SharedArrayBuffer evidence pending deployed-origin smoke
+- Dependency-backed `tsc --noEmit` cannot run here because project node/vite type packages are not installed
+- pnpm Biome/Vitest/Vite production build and caffeine check remain UserLAnd/deployment gates

@@ -1,0 +1,1272 @@
+===== node training/phase48d/tests/run-scale-tests.mjs =====
+[phase48b] rules runtime built from existing ChessAnvil code at /mnt/data/chessanvil_p5_build/chessanvil_p4_build/training/phase48b/.runtime/chess
+[phase48b] finalized shard 000001: 2 games
+[phase48b] COMPLETE: processed=5 accepted=2 rejected=3
+[phase48b] output=/tmp/chessanvil-phase48d-test-6QjWWM/seed
+{"ECO":"B20","blackBot":false,"blackRating":1688,"corpusVersion":"phase48b-fixture-v1","date":"2025.01.02","gameHash":"ff0bbc33cd9fa39759754ecc317017d4035fe9f2fb2505987207f0732ec3aa59","license":"cc0-1.0","moves":["e2e4","c7c5","g1f3","d7d6","d2d4","c5d4","f3d4","g8f6","b1c3","a7a6","c1e3","e7e5","d4f3","f8e7","f1c4","e8g8","e1g1","c8e6","c4b3"],"opening":"Sicilian Defense","positionHashes":["05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c","7c53dea8af10e728bbf57edf7ebc8275f0a29735bb0c9c852ee96533064271dc","404b39863de3b89ba1275a7e75077d548d00c5bb56b0c5956ba9de216f8f3022","9c51e3518a95da58094aca42d510d326285f67a6927e844cf2f73eb5c8dbda0f","3c39fd6df26326cca800b154bca5fb7751613ddc52cff61f0ca8a7b8ce6f2670","fcaacf211d5ace0b0367d5e902b6bcea1ace73dc870631b63f4629faf098df24","cbf03f260e5dc9c71ae5e7d17545192c04ace86826c4d67b4bcaec28da689562","956199cfdc6382def2130f43f85f2588efd3b895aa336ec67ace0f1277923a79","354619fc01bdd7ffaf32803b05997ef1a94fe8f64f25252d8b5db481b464e696","b056ddaecc910fff304b5a55cd9d7b6b32faf3baf865ac433abe9d53c5b67294","c0194a71a3c27ab2d003a40a9965f8fef5eb5e0ec716f9c1460e8e55df106b41","4fed1e671e5f486e48ac51525363d2e6ccbfa5416afc3525a29b12315e189829","c9e7ba11d75e66c1c0f609205427ceb942eef7867ce1338c766c9524ffbefee9","06e807483e94bfbab59414899df3ab28e275785dc908bb7630edcfbd42512325","829394ab5f0ed0c696e4dd21cb3b272ffc2939c9acafbd761a5b1fdad51a90c5","fdab31c7b92fd4fdeef5a6123783d448306fc97faa5e11403b028b9f841ff563","bc6e83c9799bd0f29371c3136b36499cb6d9477496765ba15b42f645185ae110","80cd1005d5f9fef7f0769a7ceb6534284a0a04fa3407b354e613e4990c1c40a2","d243967c577640c2ea88a13c1c5c21840a66225ed64b20f47e8d7aa0afa87c3d","2922a850479bb5231a68c75cad9f7098b14c648617bf9fdf52e96e15ad64a7b1"],"result":"1-0","sourceGameId":"fixtureA1","sourceId":"lichess-standard-games","termination":"Normal","timeControl":"600+5","timeControlBucket":"rapid","whiteBot":false,"whiteRating":1712}
+{"ECO":"C50","blackBot":false,"blackRating":1988,"corpusVersion":"phase48b-fixture-v1","date":"2024.06.12","gameHash":"b82110274d4e82d75599c4ab0544440531870f2876b2cfe8239d5f4a92f54892","license":"cc0-1.0","moves":["e2e4","e7e5","g1f3","b8c6","f1c4","f8c5","e1g1","g8f6","d2d3","d7d6","c2c3","e8g8","f1e1","a7a6","c4b3","c5a7","b1d2","f8e8","d2f1"],"opening":"Italian Game","positionHashes":["05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c","7c53dea8af10e728bbf57edf7ebc8275f0a29735bb0c9c852ee96533064271dc","d2345603f23672266091c618744f164774727e6ad5c34885cf5c28490ce6edd6","a8d5998865a9743f0e1b90e78e602a005c5e964363ff0ebb83bf35d33f4c6bd3","3b994defadf48bfb8f463ab02c4587b0e05332a7afeffc79903cea58d27b90b2","3f14009766c2959c45a4f33c2564efa614fc53ac7b1ec77e6908a6919b1fcca2","b7e4f4d1a15b3950507cb0bcd781d7e45a03a64e67bda89575546fec96bebce9","635875fa57a692f2247861421d0c78b8f6597cd583c08991dea4840b80d9a182","a4f113d792e04dacd69fadd0e7c815d2cf4974cdec8000c15cd6b79d16e907f6","e135e1f3c04b88b72b8a59ba17b4b109aae2c67ee51b12b645b672300238f974","03a5ac46a0e1f6853919be40b416bf8dc5e3b0c9d42c6231f6ce48242d2db993","ebb626df16e216c5f5fe30a04cbb91d375adb35db8172addf03c84aacf6997c3","a2d1507573498e5e9573e3d7a45c86f1ee72fa2eeed4edb517776a7023913354","b36403fb877fd7ab3e96fa24dc697fbd431e8e287d4ee61fe5ac2083e5adfbba","ae98ca55ac36767a4f94f5404b182b5f3691472cda35f7f2149a24c03405344d","93bf391834a9e9787bfac9c0794b2b47a92b4b85d59a3cf8c257ab56c193c9ad","2efeb8a161c2344b8101e1a4d64dfbe099af55502121bb0125c608e079b882ed","c5e66ed5e04bbf39c22c90cf5673f1651fbb9ae41a54e0c38a443624581b4e5e","7c0830685f5e2c4aece0f5f6da99fb71691da6abda455758a885be4184635242","deb653314f28054da1982dbc039e55765acd654980b9c61f394f55f95720d064"],"result":"1/2-1/2","sourceGameId":"fixtureB2","sourceId":"lichess-standard-games","termination":"Normal","timeControl":"180+2","timeControlBucket":"blitz","whiteBot":false,"whiteRating":2021}
+[phase48d] BUILT release=v1 total=120 new=120 segments=3 status=TEST_ONLY
+[phase48d] PASS_TEST release=v1 exactGames=120 segments=3 duplicates=0
+[phase48d] PUBLISHED catalog activeRelease=v1 status=PASS_TEST
+[phase48d] BUILT release=v1 total=120 new=120 segments=3 status=TEST_ONLY
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "positionHash": "05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c",
+  "summary": {
+    "games": 120,
+    "whiteWins": 45,
+    "draws": 42,
+    "blackWins": 33
+  },
+  "commonContinuations": [
+    {
+      "move": "e2e4",
+      "games": 120,
+      "whiteWins": 45,
+      "draws": 42,
+      "blackWins": 33
+    }
+  ],
+  "ratingPopularity": [
+    {
+      "bucket": "1600–1899",
+      "games": 53
+    },
+    {
+      "bucket": "2400+",
+      "games": 40
+    },
+    {
+      "bucket": "1200–1599",
+      "games": 15
+    },
+    {
+      "bucket": "1900–2199",
+      "games": 12
+    }
+  ],
+  "timeControlPopularity": [
+    {
+      "bucket": "classical",
+      "games": 84
+    },
+    {
+      "bucket": "blitz",
+      "games": 20
+    },
+    {
+      "bucket": "rapid",
+      "games": 16
+    }
+  ],
+  "yearUsage": [
+    {
+      "year": 2015,
+      "games": 18
+    },
+    {
+      "year": 2016,
+      "games": 14
+    },
+    {
+      "year": 2017,
+      "games": 14
+    },
+    {
+      "year": 2018,
+      "games": 17
+    },
+    {
+      "year": 2019,
+      "games": 8
+    },
+    {
+      "year": 2020,
+      "games": 11
+    },
+    {
+      "year": 2021,
+      "games": 14
+    },
+    {
+      "year": 2022,
+      "games": 12
+    },
+    {
+      "year": 2024,
+      "games": 5
+    },
+    {
+      "year": 2025,
+      "games": 4
+    },
+    {
+      "year": 2026,
+      "games": 3
+    }
+  ],
+  "gamesContainingPosition": {
+    "limit": 15,
+    "results": [
+      {
+        "gameNum": 1,
+        "gameHash": "16ab7df72f7ef9849ce28f5047296eeabd5dff04f0f38ef5b11a8751f992f291",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-0",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 2,
+        "gameHash": "68eca46106405cb24b0817223e0f12856cbb5c73e4bc7e38fd94fc9485c6e5da",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-4",
+        "date": "2019.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 3,
+        "gameHash": "057720c1d83d980f2806f48b3fe05efed32d63035514b0a154258f07e3f81bc1",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-5",
+        "date": "2020.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 4,
+        "gameHash": "1747cd50b511fe24a753379d3d8a4f7ca25cc3b9a2ff97c328f9e23c6c756116",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-8",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 5,
+        "gameHash": "9ff699d03cdee0ffb2ae17833209f2cc8e5f8e1c1dbccefe803132249e4a524b",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-9",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 6,
+        "gameHash": "c4c1b64545e8495d99ba4d878d4f4ac0437ae160f6b457754058861ce66ad74e",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-11",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 7,
+        "gameHash": "667b713ca29db195af3059ddffe8582346ac0de7e609be31bcbd337aa7a58b91",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-14",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 8,
+        "gameHash": "5bde1b3e402a0b95342d954fd18bc7c716ebbd6f2f61984001ccc9338f16559e",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-15",
+        "date": "2022.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 9,
+        "gameHash": "c4707d4604a61baf5b03a1ea47a6c31855c55474174d4da4cb7636160a8d453b",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-16",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 10,
+        "gameHash": "b8312d77d1257cd11e3c972f235376ab86e3e787baf88d57248510d5dc97c595",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-17",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 11,
+        "gameHash": "9bf259dcd9edb1420e0bc6831601de00555d2f6f33a5e46149b7b05a44c98dd9",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-19",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 12,
+        "gameHash": "f3396652027c7d56fed8770eefd61a7ea166d9dec9cf1b00e33f59bdb9f70371",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-22",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 13,
+        "gameHash": "361b39078df70f1852fd7478381133e82f3d358f8ea73f539cdfe40271b2bb27",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-24",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 14,
+        "gameHash": "682a7e31972e4d7267b7ee20c67646e14627bae4c73f944ab58c2f2c42fdbf36",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-25",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 15,
+        "gameHash": "8d89916c1fc58e59c88e3f2701bf1081b25f66298887f169c4b75b609088892c",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-26",
+        "date": "2017.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      }
+    ],
+    "nextCursor": "eyJzZWdtZW50IjowLCJvZmZzZXQiOjE1fQ"
+  },
+  "representativeGames": [
+    {
+      "gameNum": 1,
+      "gameHash": "16ab7df72f7ef9849ce28f5047296eeabd5dff04f0f38ef5b11a8751f992f291",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-0",
+      "date": "2015.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 2,
+      "gameHash": "68eca46106405cb24b0817223e0f12856cbb5c73e4bc7e38fd94fc9485c6e5da",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-4",
+      "date": "2019.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "0-1",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 3,
+      "gameHash": "057720c1d83d980f2806f48b3fe05efed32d63035514b0a154258f07e3f81bc1",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-5",
+      "date": "2020.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 4,
+      "gameHash": "1747cd50b511fe24a753379d3d8a4f7ca25cc3b9a2ff97c328f9e23c6c756116",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-8",
+      "date": "2015.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "D30",
+      "opening": "Queen’s Gambit",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 5,
+      "gameHash": "9ff699d03cdee0ffb2ae17833209f2cc8e5f8e1c1dbccefe803132249e4a524b",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-9",
+      "date": "2016.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 6,
+      "gameHash": "c4c1b64545e8495d99ba4d878d4f4ac0437ae160f6b457754058861ce66ad74e",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-11",
+      "date": "2018.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 7,
+      "gameHash": "667b713ca29db195af3059ddffe8582346ac0de7e609be31bcbd337aa7a58b91",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-14",
+      "date": "2021.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 8,
+      "gameHash": "5bde1b3e402a0b95342d954fd18bc7c716ebbd6f2f61984001ccc9338f16559e",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-15",
+      "date": "2022.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    }
+  ],
+  "segmentCoverage": [
+    {
+      "segmentId": "v1-s0001-479d4912d65d",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0002-8e7fba7782bb",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0003-4c984d7000c7",
+      "games": 40
+    }
+  ],
+  "cache": "MISS"
+}
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "positionHash": "05bd4852088c5cfdb74e9b435432b63d6699f8e7502ddb7f44235aa0b1953c6c",
+  "summary": {
+    "games": 120,
+    "whiteWins": 45,
+    "draws": 42,
+    "blackWins": 33
+  },
+  "commonContinuations": [
+    {
+      "move": "e2e4",
+      "games": 120,
+      "whiteWins": 45,
+      "draws": 42,
+      "blackWins": 33
+    }
+  ],
+  "ratingPopularity": [
+    {
+      "bucket": "1600–1899",
+      "games": 53
+    },
+    {
+      "bucket": "2400+",
+      "games": 40
+    },
+    {
+      "bucket": "1200–1599",
+      "games": 15
+    },
+    {
+      "bucket": "1900–2199",
+      "games": 12
+    }
+  ],
+  "timeControlPopularity": [
+    {
+      "bucket": "classical",
+      "games": 84
+    },
+    {
+      "bucket": "blitz",
+      "games": 20
+    },
+    {
+      "bucket": "rapid",
+      "games": 16
+    }
+  ],
+  "yearUsage": [
+    {
+      "year": 2015,
+      "games": 18
+    },
+    {
+      "year": 2016,
+      "games": 14
+    },
+    {
+      "year": 2017,
+      "games": 14
+    },
+    {
+      "year": 2018,
+      "games": 17
+    },
+    {
+      "year": 2019,
+      "games": 8
+    },
+    {
+      "year": 2020,
+      "games": 11
+    },
+    {
+      "year": 2021,
+      "games": 14
+    },
+    {
+      "year": 2022,
+      "games": 12
+    },
+    {
+      "year": 2024,
+      "games": 5
+    },
+    {
+      "year": 2025,
+      "games": 4
+    },
+    {
+      "year": 2026,
+      "games": 3
+    }
+  ],
+  "gamesContainingPosition": {
+    "limit": 15,
+    "results": [
+      {
+        "gameNum": 16,
+        "gameHash": "a1fb70aa47f925c5c5aaa1d729a99bf2c6f3521aad6c24bc624d40e13cf3afcb",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-27",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 17,
+        "gameHash": "8c61e00f672a88663505b8ad2a364cee7d8ce3a88ed3e89e5f222a153c7f7bd1",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-30",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "A10",
+        "opening": "English Opening",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 18,
+        "gameHash": "b3de8e6647401ef97463e1cb23f3d55ec86d2f222c9a2870d6a6d61258910ea8",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-32",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 19,
+        "gameHash": "c7daec2789f90e7e17254a6eebc357a0f95a61b14290f813b6db766154494459",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-34",
+        "date": "2017.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 20,
+        "gameHash": "4a219766925a0927aabbc82e1fc64a329e4e1a70652688705d559ae57074e229",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-36",
+        "date": "2019.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 21,
+        "gameHash": "f49fc8c297510e173c8b55752a6488977041c1f5b1b678fbb8f4075ac3126323",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-39",
+        "date": "2022.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 22,
+        "gameHash": "ca0b8289b3f7d5f43a498ca2fd0fdd7a5615c496948aa00269b61bec18b885cd",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-41",
+        "date": "2016.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 23,
+        "gameHash": "f4be23e32cec8b67e515bd96d09740ac9f01c833ccac5cf207b8c261115b913e",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-42",
+        "date": "2017.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 24,
+        "gameHash": "d292b19c1045713e386ff2afec1ba3b82b6574518f96ce33a80a153b7b9df6ca",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-43",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "0-1",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 25,
+        "gameHash": "a5b97f0c6780f975f6100fc7567f99598bae62f0deb87bf09a1348e66f4e7ec2",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-44",
+        "date": "2019.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 26,
+        "gameHash": "60e5b405e79318993b79f6e63df7510a2460d3e93fc7a8fff026031e8699a584",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-47",
+        "date": "2022.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "C50",
+        "opening": "Italian Game",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 27,
+        "gameHash": "c01da698254344e3feebc30336b583c404f972098acd8eb61e4a569bd96d65ef",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-48",
+        "date": "2015.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 28,
+        "gameHash": "8edae50ff581ab4d552ed7b48c9c2b56f921b5eae6d4d85cf513c2cc15aade34",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-51",
+        "date": "2018.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "B20",
+        "opening": "Sicilian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 29,
+        "gameHash": "97de4ca98c7cf46fdca3b997ad927c1381d35e6d1667b29f206b1a3fb02c76a3",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-53",
+        "date": "2020.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1/2-1/2",
+        "timeControlBucket": "classical",
+        "ECO": "D30",
+        "opening": "Queen’s Gambit",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      },
+      {
+        "gameNum": 30,
+        "gameHash": "04c3fb254cb100987983566de84208f8c99e3956363127fd907c592e3aec8b05",
+        "sourceId": "lichess-standard-games",
+        "sourceGameId": "phase48d-strong-54",
+        "date": "2021.01.01",
+        "whiteRating": 2450,
+        "blackRating": 2380,
+        "result": "1-0",
+        "timeControlBucket": "classical",
+        "ECO": "E20",
+        "opening": "Nimzo-Indian Defense",
+        "variation": null,
+        "primaryLane": "strong",
+        "ply": 0,
+        "segmentId": "v1-s0001-479d4912d65d"
+      }
+    ],
+    "nextCursor": "eyJzZWdtZW50IjowLCJvZmZzZXQiOjMwfQ"
+  },
+  "representativeGames": [
+    {
+      "gameNum": 16,
+      "gameHash": "a1fb70aa47f925c5c5aaa1d729a99bf2c6f3521aad6c24bc624d40e13cf3afcb",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-27",
+      "date": "2018.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "C50",
+      "opening": "Italian Game",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 17,
+      "gameHash": "8c61e00f672a88663505b8ad2a364cee7d8ce3a88ed3e89e5f222a153c7f7bd1",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-30",
+      "date": "2021.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "A10",
+      "opening": "English Opening",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 18,
+      "gameHash": "b3de8e6647401ef97463e1cb23f3d55ec86d2f222c9a2870d6a6d61258910ea8",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-32",
+      "date": "2015.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "C50",
+      "opening": "Italian Game",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 19,
+      "gameHash": "c7daec2789f90e7e17254a6eebc357a0f95a61b14290f813b6db766154494459",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-34",
+      "date": "2017.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "0-1",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 20,
+      "gameHash": "4a219766925a0927aabbc82e1fc64a329e4e1a70652688705d559ae57074e229",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-36",
+      "date": "2019.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 21,
+      "gameHash": "f49fc8c297510e173c8b55752a6488977041c1f5b1b678fbb8f4075ac3126323",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-39",
+      "date": "2022.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "E20",
+      "opening": "Nimzo-Indian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 22,
+      "gameHash": "ca0b8289b3f7d5f43a498ca2fd0fdd7a5615c496948aa00269b61bec18b885cd",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-41",
+      "date": "2016.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1/2-1/2",
+      "timeControlBucket": "classical",
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    },
+    {
+      "gameNum": 23,
+      "gameHash": "f4be23e32cec8b67e515bd96d09740ac9f01c833ccac5cf207b8c261115b913e",
+      "sourceId": "lichess-standard-games",
+      "sourceGameId": "phase48d-strong-42",
+      "date": "2017.01.01",
+      "whiteRating": 2450,
+      "blackRating": 2380,
+      "result": "1-0",
+      "timeControlBucket": "classical",
+      "ECO": "C50",
+      "opening": "Italian Game",
+      "variation": null,
+      "primaryLane": "strong",
+      "ply": 0,
+      "segmentId": "v1-s0001-479d4912d65d"
+    }
+  ],
+  "segmentCoverage": [
+    {
+      "segmentId": "v1-s0001-479d4912d65d",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0002-8e7fba7782bb",
+      "games": 40
+    },
+    {
+      "segmentId": "v1-s0003-4c984d7000c7",
+      "games": 40
+    }
+  ],
+  "cache": "MISS"
+}
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "results": [
+    {
+      "ECO": "B20",
+      "opening": "Sicilian Defense",
+      "variation": null,
+      "games": 27,
+      "whiteWins": 10,
+      "draws": 11,
+      "blackWins": 6,
+      "ratingPopularity": [
+        {
+          "bucket": "1600–1899",
+          "games": 14
+        },
+        {
+          "bucket": "2400+",
+          "games": 7
+        },
+        {
+          "bucket": "1900–2199",
+          "games": 5
+        },
+        {
+          "bucket": "1200–1599",
+          "games": 1
+        }
+      ],
+      "timeControlPopularity": [
+        {
+          "bucket": "classical",
+          "games": 18
+        },
+        {
+          "bucket": "blitz",
+          "games": 6
+        },
+        {
+          "bucket": "rapid",
+          "games": 3
+        }
+      ],
+      "yearUsage": [
+        {
+          "year": 2015,
+          "games": 4
+        },
+        {
+          "year": 2016,
+          "games": 3
+        },
+        {
+          "year": 2017,
+          "games": 3
+        },
+        {
+          "year": 2018,
+          "games": 5
+        },
+        {
+          "year": 2019,
+          "games": 2
+        },
+        {
+          "year": 2020,
+          "games": 1
+        },
+        {
+          "year": 2021,
+          "games": 3
+        },
+        {
+          "year": 2022,
+          "games": 1
+        },
+        {
+          "year": 2024,
+          "games": 1
+        },
+        {
+          "year": 2025,
+          "games": 1
+        },
+        {
+          "year": 2026,
+          "games": 3
+        }
+      ]
+    }
+  ]
+}
+{
+  "status": "OK",
+  "releaseVersion": "v1",
+  "queries": 100,
+  "p50Ms": 1.537364999999994,
+  "p95Ms": 4.201510999999996,
+  "maxMs": 14.419668999999999
+}
+{
+  "status": "OK",
+  "copied": 65,
+  "skipped": 0,
+  "statePath": "/tmp/chessanvil-phase48d-test-6QjWWM/corpus/.phase48d-upload-state/v1.json",
+  "total": 65
+}
+{
+  "status": "OK",
+  "copied": 0,
+  "skipped": 65,
+  "statePath": "/tmp/chessanvil-phase48d-test-6QjWWM/corpus/.phase48d-upload-state/v1.json",
+  "total": 65
+}
+[phase48d] BUILT release=v1.1 total=160 new=40 segments=4 status=TEST_ONLY
+[phase48d] PASS_TEST release=v1.1 exactGames=160 segments=4 duplicates=0
+[phase48d] PUBLISHED catalog activeRelease=v1.1 status=PASS_TEST
+[phase48d] BUILT release=v1.2 total=160 new=40 segments=4 status=TEST_ONLY
+[phase48d] PASS_TEST release=v1.2 exactGames=160 segments=4 duplicates=0
+[phase48d] PASS scale fixture v1=120 v1.1=160 v1.2=160 segments=4 queryP95Ms=4.202
+PASS: node training/phase48d/tests/run-scale-tests.mjs
+===== node training/phase48e/tests/run-evidence-tests.mjs =====
+(node:17401) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"read":2,"accepted":1,"rejectedIllegal":1,"rejectedMalformed":0}
+(node:17412) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{"read":3,"accepted":2,"rejectedLowDepth":1,"rejectedBackground":0,"rejectedMalformed":0}
+(node:17445) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "PASS": true,
+  "puzzles": {
+    "read": 2,
+    "accepted": 1,
+    "rejectedIllegal": 1,
+    "rejectedMalformed": 0
+  },
+  "evaluations": {
+    "read": 3,
+    "accepted": 2,
+    "rejectedLowDepth": 1,
+    "rejectedBackground": 0,
+    "rejectedMalformed": 0
+  },
+  "collision": "HASH_COLLISION",
+  "liveAuthority": "LIVE",
+  "engineVersionDifference": true,
+  "cacheInvalidation": true
+}
+PASS: node training/phase48e/tests/run-evidence-tests.mjs
+===== node training/phase48f/tests/run-position-evidence-tests.mjs =====
+(node:17478) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17489) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17500) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17511) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17522) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17533) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17544) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17555) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17566) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17577) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17588) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "PASS": true,
+  "games": 8,
+  "topMove": {
+    "move": "e2e4",
+    "nextPositionHash": "449777124b1466a8ed667d0dd4c0620993f59e20fb27b3fa8894e957f8762353",
+    "games": 5,
+    "whiteWins": 4,
+    "draws": 0,
+    "blackWins": 1,
+    "frequency": 0.625
+  },
+  "strongGames": 3,
+  "rapidGames": 3,
+  "recentGames": 3,
+  "transpositionAware": true,
+  "engineSeparated": "ENGINE_EVALUATION",
+  "benchmarkP95Ms": 7.770971000000003
+}
+(node:17467) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASS: node training/phase48f/tests/run-position-evidence-tests.mjs
+===== bash training/phase48g/run-tests.sh =====
+(node:17618) ExperimentalWarning: `--experimental-loader` may be removed in the future; instead use `register()`:
+--import 'data:text/javascript,import { register } from "node:module"; import { pathToFileURL } from "node:url"; register("./.phase48g-test-build/alias-loader.mjs", pathToFileURL("./"));'
+(Use `node --trace-warnings ...` to show where the warning was created)
+{
+  "status": "PASS",
+  "assessments": 3,
+  "trainingItems": 2,
+  "targetIntegrations": 14,
+  "a2a3Classifications": [
+    "UNCOMMON_MOVE",
+    "STATISTICALLY_UNDERPERFORMING_MOVE",
+    "ENGINE_INFERIOR_MOVE",
+    "PERSONALLY_UNSUCCESSFUL_MOVE",
+    "MISUNDERSTOOD_POSITION"
+  ],
+  "smallSampleGate": "PASS",
+  "privacy": {
+    "userDataScope": "LOCAL_ONLY",
+    "corpusDataScope": "GLOBAL_AGGREGATE",
+    "uploadedPlayerData": false,
+    "crossUserProfileSharing": false
+  }
+}
+PASS: bash training/phase48g/run-tests.sh
+===== bash training/phase48h/run-tests.sh =====
+{
+  "status": "PASS",
+  "phase": "48H",
+  "checks": {
+    "repositoryCache": true,
+    "versionInvalidation": true,
+    "corpusOutageContained": true,
+    "degradedMessage": true,
+    "migrationFailover": true,
+    "icpShardedAdapter": true
+  }
+}
+PASS: bash training/phase48h/run-tests.sh
+Phase 48D-H corpus/reference regression tests: PASS

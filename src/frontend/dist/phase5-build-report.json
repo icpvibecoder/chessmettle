@@ -1,0 +1,59 @@
+{
+  "generated": "2026-09-30",
+  "indexableRoutes": 174,
+  "prerenderedRoutes": 174,
+  "childSitemaps": 10,
+  "stockfishExecutables": [
+    "assets/stockfish/stockfish-19-single.js"
+  ],
+  "largestFiles": [
+    {
+      "file": "assets/brand/chessmettle-mark.png",
+      "bytes": 1057293
+    },
+    {
+      "file": "assets/generated/chessmettle-logo.dim_1024x1024.png",
+      "bytes": 431407
+    },
+    {
+      "file": "assets/index-CSBgkmsu.js",
+      "bytes": 373575
+    },
+    {
+      "file": "assets/brand/chessmettle-brand-identity-board.jpg",
+      "bytes": 254224
+    },
+    {
+      "file": "phase47-route-manifest.json",
+      "bytes": 169304
+    },
+    {
+      "file": "assets/generated/chessanvil-logo.dim_512x512.png",
+      "bytes": 117877
+    },
+    {
+      "file": "assets/generated/chessmettle-logo.dim_512x512.png",
+      "bytes": 117877
+    },
+    {
+      "file": "assets/generated/chessmettle-logo-new.jpg",
+      "bytes": 111494
+    },
+    {
+      "file": "multilingual-url-policy.json",
+      "bytes": 107567
+    },
+    {
+      "file": "assets/generated/chessmettle-favicon-source.jpg",
+      "bytes": 103330
+    },
+    {
+      "file": "favicon.ico",
+      "bytes": 59033
+    },
+    {
+      "file": "seo-route-manifest.json",
+      "bytes": 51867
+    }
+  ]
+}

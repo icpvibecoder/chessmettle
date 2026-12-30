@@ -1,0 +1,105 @@
+{
+  "schema": "chessmettle.repair-c5-built-audit.v1",
+  "generatedAt": "2026-10-31T22:24:37.375Z",
+  "pass": true,
+  "passCount": 24,
+  "total": 24,
+  "checks": [
+    {
+      "name": "dist exists",
+      "pass": true
+    },
+    {
+      "name": "index emitted",
+      "pass": true
+    },
+    {
+      "name": "web manifest emitted",
+      "pass": true
+    },
+    {
+      "name": "service worker emitted",
+      "pass": true
+    },
+    {
+      "name": "offline shell emitted",
+      "pass": true
+    },
+    {
+      "name": "env contract emitted",
+      "pass": true
+    },
+    {
+      "name": "no production source maps",
+      "pass": true
+    },
+    {
+      "name": "no temporary/development endpoints in output",
+      "pass": true
+    },
+    {
+      "name": "manifest is valid JSON",
+      "pass": true
+    },
+    {
+      "name": "manifest scope is root",
+      "pass": true
+    },
+    {
+      "name": "manifest has stable id",
+      "pass": true
+    },
+    {
+      "name": "service worker excludes /account",
+      "pass": true
+    },
+    {
+      "name": "service worker excludes /analysis",
+      "pass": true
+    },
+    {
+      "name": "service worker excludes /training",
+      "pass": true
+    },
+    {
+      "name": "service worker excludes /play",
+      "pass": true
+    },
+    {
+      "name": "service worker excludes /mistakes",
+      "pass": true
+    },
+    {
+      "name": "offline shell is noindex",
+      "pass": true
+    },
+    {
+      "name": "performance report emitted",
+      "pass": true
+    },
+    {
+      "name": "performance report has current schema",
+      "pass": true
+    },
+    {
+      "name": "performance report has no source maps",
+      "pass": true
+    },
+    {
+      "name": "app JS within budget",
+      "pass": true
+    },
+    {
+      "name": "largest JS within raw budget",
+      "pass": true
+    },
+    {
+      "name": "largest JS within gzip budget",
+      "pass": true
+    },
+    {
+      "name": "CSS within budget",
+      "pass": true
+    }
+  ]
+}

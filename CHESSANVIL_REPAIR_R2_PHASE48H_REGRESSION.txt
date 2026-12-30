@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "phase": "48H",
+  "checks": 18,
+  "abstractions": [
+    "CorpusRepository",
+    "CorpusIndex",
+    "CorpusStorageAdapter",
+    "CorpusRuntimeCache",
+    "CorpusManifest"
+  ],
+  "storageBackends": [
+    "HTTP_OBJECT",
+    "ICP_SHARDED",
+    "MIGRATING"
+  ],
+  "failureIsolation": true,
+  "versionAwareCaching": true,
+  "heavyCorpusInNormalBuild": false,
+  "bulkCorpusBundled": false,
+  "largestAllowedSourceFileBytes": 26214400,
+  "scannedApplicationAndToolingBytes": 8215533
+}

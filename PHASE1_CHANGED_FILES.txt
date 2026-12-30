@@ -1,0 +1,28 @@
+PHASE 1 — INTENTIONAL SOURCE CHANGES
+
+RESTORED
+.old/src/backend/dist/backend.most
+
+IMPLEMENTATION
+src/frontend/src/components/layout/SiteHeader.tsx
+src/frontend/src/components/layout/MobileNav.tsx
+src/frontend/src/i18n/page-registry.ts
+src/frontend/package.json
+src/frontend/scripts/phase1-release-integrity-audit.mjs
+
+TEST RECONCILIATION
+src/frontend/src/__tests__/game-review.test.ts
+src/frontend/src/__tests__/phase15-16-labs.test.ts
+src/frontend/src/__tests__/phase45-engine.test.ts
+src/frontend/src/__tests__/play-computer-route.test.tsx
+src/frontend/src/__tests__/routing.test.tsx
+src/frontend/src/__tests__/static-assets.test.ts
+
+VALIDATION / HANDOFF
+PHASE1_BASELINE_PROVENANCE.md
+PHASE1_FINAL_VALIDATION.txt
+PHASE1_HANDOFF.md
+PHASE1_STATUS.json
+PHASE1_VALIDATE_USERLAND.sh
+phase1-validation-logs/
+phase1-validation-logs-userland/

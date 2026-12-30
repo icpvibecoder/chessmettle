@@ -1,0 +1,1609 @@
+===== repair-r1-chess-truth-audit.mjs =====
+PASS  terminal mate evaluation is non-neutral
+PASS  repetition uses effective legal en-passant
+PASS  dead positions and FIDE draw thresholds are separated
+PASS  claimable 50-move and threefold conditions do not auto-end before automatic thresholds
+PASS  game review supports player-side scope
+PASS  analysis personal summary is selected-side only
+PASS  import review filters selected player
+PASS  ledger recomputes player-only summary
+PASS  coaching evidence stores are versioned past contaminated v1
+PASS  opening recognition rejects ambiguous families
+PASS  unsound seed removed: center-fork-01
+PASS  unsound seed removed: pin-the-knight-01
+PASS  unsound seed removed: rook-file-01
+PASS  queen-vs-king teaching FEN corrected
+PASS  fork illustration corrected
+PASS  empty skill scores are null
+PASS  empty mastery is null
+PASS  player intelligence UI suppresses unmeasured numbers
+PASS  Chess MRI excludes zero-evidence capability scores
+PASS  Meta-Coach excludes zero-evidence capability scores
+PASS  unified player representation excludes zero-evidence estimates
+PASS  PlayerOS does not surface zero-evidence dimensions
+PASS  closed-loop UI suppresses zero-evidence capability and calculation numbers
+PASS  behavioral regression suite exists
+PASS  regression covers terminal mate/stalemate
+PASS  regression covers effective en-passant repetition
+PASS  regression covers claimable/automatic draw thresholds
+PASS  regression covers selected-player evidence isolation
+PASS  regression covers opening ambiguity
+PASS  Phase 5 corpus/product audit retained
+PASS  real .old backend baseline retained
+PASS  .old backend baseline hash unchanged — 4e13c9b1bfc261c947694a5206745087d6df61d7e32a5588ced062653632107c
+
+Repair R1 chess-truth audit: 32/32 PASS
+===== repair-r2-access-ux-audit.mjs =====
+PASS  board defines eight equal grid rows
+PASS  board buttons fill each grid cell
+PASS  starter/due task renders before daily status
+PASS  daily status is a compact mobile rail
+PASS  analysis optional recall uses mobile disclosure
+PASS  analysis PGN input is compact on phones
+PASS  home primary training action moved into page header
+PASS  home has only one primary training CTA marker
+PASS  whole shell reserves mobile task-bar clearance
+PASS  focus scrolling reserves fixed-bar space
+PASS  footer attribution is persistently underlined
+PASS  rail accessibility helper is mounted globally
+PASS  mobile rails become keyboard focusable
+PASS  mobile rails have accessible region naming
+PASS  mobile rail arrow-key scrolling implemented
+PASS  mobile rail Home/End keyboard support implemented
+PASS  mobile rails expose visible focus treatment
+PASS  localized home active state uses semantic route identity
+PASS  localized product hub active states use semantic identity
+PASS  quick task labels come from localized chrome copy
+PASS  language menu maps root home into localized semantic route
+PASS  language switcher maps root home into localized semantic route
+PASS  header keeps product locale outside prefixed routes
+PASS  mobile nav keeps product locale outside prefixed routes
+PASS  footer keeps product locale outside prefixed routes
+PASS  advanced Intelligence/Reference chrome is localized
+PASS  Intelligence page shell uses locale-aware copy
+PASS  Intelligence directory controls use locale-aware copy
+PASS  non-English directory prose avoids raw English evidence notes
+PASS  global feature search controls use locale-aware copy
+PASS  Intelligence locale file covers four published locales
+PASS  localized Intelligence breadcrumb returns to locale home
+PASS  desktop intelligence shortcut carries locale
+PASS  R1 behavioral suite retained
+PASS  R1 truth audit retained
+PASS  Phase 5 corpus audit retained
+PASS  en: R2 chrome copy complete
+PASS  en: generated runtime carries R2 chrome copy
+PASS  en: compact recall copy localized
+PASS  fr: R2 chrome copy complete
+PASS  fr: generated runtime carries R2 chrome copy
+PASS  fr: compact recall copy localized
+PASS  ru: R2 chrome copy complete
+PASS  ru: generated runtime carries R2 chrome copy
+PASS  ru: compact recall copy localized
+PASS  zh-hans: R2 chrome copy complete
+PASS  zh-hans: generated runtime carries R2 chrome copy
+PASS  zh-hans: compact recall copy localized
+
+Repair R2 access/UX audit: 48/48 PASS
+===== repair-r3-release-integrity-audit.mjs =====
+PASS Training focus pattern uses the mistake/review pattern union
+PASS Vitest setup installs matchMedia
+PASS Vitest setup installs BigInt JSON serialization
+PASS R1 behavioral tests remain in the official suite
+PASS R3 browser/provenance/portability regressions are in Vitest
+PASS Lite fallback provenance names the provider that actually returned the result
+PASS Lite fallback provenance records actual depth
+PASS Failed full-tier reason stays separate from provider identity
+PASS Analysis UI reads runtime provenance rather than a hard-coded depth-nine claim
+PASS Analytics locale dimension is server allowlisted
+PASS Analytics entry dimension is server allowlisted/collapsed
+PASS Analytics cohort dimension is event-window normalized
+PASS Ordinary analytics events cannot carry arbitrary cohort keys
+PASS Anonymous metric bucket has a hard ingestion ceiling
+PASS Metric row cap remains in force
+PASS Portable coaching schema is versioned with legacy import compatibility
+PASS Portable coaching export has an explicit key allowlist
+PASS Portable import rejects unknown keys
+PASS Portable import is bounded
+PASS Portable import rolls back partial writes
+PASS Portable evidence has export/import UI
+PASS Portable evidence is available without requiring cloud sign-in
+PASS Authenticated Account also exposes portable evidence
+PASS Unused frontend dependency removed: react-use
+PASS Unused frontend dependency removed: react-quill-new
+PASS Unused frontend dependency removed: recharts
+PASS Unused root sharp dependency removed
+PASS Sharp build allowlist removed
+PASS Dead recharts chart wrapper removed
+PASS Dependency triage is documented
+PASS Connected-environment dependency refresh script exists
+PASS DeepAnalysisPanel type-only import lint fixed
+PASS Contact form labels are associated
+PASS Contact status uses semantic output
+PASS Intelligence Map icon no longer shadows global Map
+PASS Landing visuals do not use an array index as React key
+PASS Localized SEO regex no longer uses a negated empty character class
+PASS SEO hook directly depends on alternates instead of a synthetic key
+PASS Product analytics uses Number.NaN
+PASS SEO cleanup uses for-of rather than NodeList forEach
+PASS Real prior stable backend baseline remains present
+PASS No R3 stable-state migration was invented
+
+Repair R3 source audit: 42/42 PASS
+===== repair-r4-brand-deployment-audit.mjs =====
+PASS Root Caffeine project display name is ChessMettle
+PASS Caffeine workspace structure remains intact
+PASS Frontend remains a Caffeine assets canister
+PASS Site identity names ChessMettle
+PASS Site tagline matches the approved identity
+PASS Social image uses ChessMettle branding
+PASS Existing production origin is preserved instead of inventing a new domain
+PASS Brand asset exists: chessmettle-primary-lockup.png
+PASS Brand asset exists: chessmettle-primary-lockup-dark.png
+PASS Brand asset exists: chessmettle-mark.png
+PASS Brand asset exists: chessmettle-brand-identity-board.jpg
+PASS Brand asset exists: chessmettle-logo.dim_192x192.png
+PASS Brand asset exists: chessmettle-logo.dim_512x512.png
+PASS Brand asset exists: chessmettle-og.dim_1200x630.jpg
+PASS Brand asset exists: favicon.ico
+PASS Internet Identity logo is below the 1 MiB limit
+PASS Primary logo component renders the approved mark asset
+PASS Wordmark uses the approved primary lockups
+PASS Compact wordmark names ChessMettle
+PASS Base document uses ChessMettle title
+PASS Base document uses ChessMettle social card
+PASS Base document uses ChessMettle touch icon
+PASS Structured data logo is ChessMettle
+PASS Structured data social fallback is ChessMettle
+PASS PWA manifest is rebranded
+PASS PWA manifest uses ChessMettle icons
+PASS PWA shortcuts use ChessMettle icons
+PASS Service worker caches the new brand icons
+PASS Service worker migrates old cache namespaces
+PASS Internet Identity metadata is rebranded
+PASS Internet Identity metadata uses a relative same-origin raster logo
+PASS II metadata stays within name/description limits
+PASS Asset rules preserve .well-known uploads
+PASS II metadata has JSON/CORS headers
+PASS II logo has CORS header rule
+PASS Rebrand does not change II derivation origin
+PASS Intelligence receives a private noindex direct-load shell
+PASS Reference Explorer receives a private noindex direct-load shell
+PASS Private route shells are kept out of sitemaps
+PASS Portable export uses the ChessMettle schema
+PASS Legacy ChessAnvil coaching exports remain import-compatible
+PASS Legacy browser storage namespace is intentionally retained
+PASS R4 audit is part of the frontend build gate
+PASS R4 audit has a direct package script
+PASS R4 deployment asset copier is retained after Vite build
+PASS Connected UserLAnd validator ships with the candidate
+PASS Live-origin deployment audit ships with the candidate
+PASS Current project guidance names ChessMettle
+PASS Current design brief uses the ChessMettle corporate palette
+PASS Security checklist targets Repair R4
+PASS R3 source gate is still retained
+PASS R2 and R1 source gates are still retained
+PASS Real prior stable backend baseline remains present
+PASS No player-facing ChessAnvil brand strings remain in runtime/public text
+
+Repair R4 brand/deployment source audit: 54/54 PASS
+===== repair-r5-content-trust-audit.cjs =====
+Repair R5 content trust: 276/276 PASS
+===== repair-r5-launch-source-audit.mjs =====
+PASS priority Learn examples carry validation metadata
+PASS priority Learn set contains at least 20 worked lessons
+PASS R5 content trust audit exists
+PASS support accepts a configured mailbox
+PASS support accepts a configured HTTPS channel
+PASS unconfigured support preserves a local report
+PASS production support state is described honestly
+PASS performance evidence records current Core Web Vitals fields
+PASS performance evidence records first-task and engine readiness
+PASS performance evidence stays out of normal player UI
+PASS bundle report uses a live generation timestamp
+PASS bundle report includes gzip evidence
+PASS bundle report says device evidence is still required
+PASS editorial policy describes build-time content verification
+PASS English localized Play landing has distinct editorial intent
+PASS direct interactive Play title remains product-action focused
+PASS R4 rebrand/deployment audit remains retained
+PASS R1-R3 repair gates remain retained
+PASS real prior stable backend baseline remains present
+PASS R5 device-evidence audit exists
+PASS R5 launch validator ships with the candidate
+
+Repair R5 launch source audit: 21/21 PASS
+===== repair-c1-evidence-integrity-audit.mjs =====
+PASS trainer validates the complete solution before interaction
+PASS trainer rejects empty solution lines
+PASS trainer checks each solution move against legal moves
+PASS trainer reset identity includes solution and task version
+PASS revealed/corrected completions do not become independent success
+PASS reveal is persisted immediately
+PASS attempt ledger is append-only by immutable event id
+PASS benchmark attempts qualify only first blind distinct items
+PASS predicted effects cannot masquerade as observations
+PASS benchmark exposure is persisted before training display
+PASS benchmark reveal contamination is persisted
+PASS three previously invalid benchmark starts were replaced
+PASS null objective engine result aborts review
+PASS unmeasured endgames stay null
+PASS endgame aggregates no longer fabricate encounter dates
+PASS unmeasured calculation reports insufficient evidence
+PASS unmeasured repertoire dimensions remain null
+PASS empty conversion and defense scores remain null
+PASS retention deadline comes from persisted event schedule
+PASS legacy retention fallback anchors to persisted history
+PASS unknown endgame/repertoire values are excluded from universal evidence
+PASS C1 adversarial regression suite is present
+
+Repair C1 source audit: 22/22 PASS
+===== repair-c2-chess-input-curriculum-audit.mjs =====
+{
+  "schema": "chessmettle.repair-c2.source-audit.v1",
+  "generatedAt": "2026-10-06T16:56:09.140Z",
+  "phase": "C2 — Chess Input & Curriculum Integrity",
+  "checks": [
+    {
+      "name": "shared strict FEN validator exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "strict validator checks castling/en-passant/material invariants",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "player FEN loading uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "engine profile FEN ingress uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "training task ingress uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "trainer supports verified equivalent solution variants",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "PGN FEN header ingress uses shared strict validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "FEN tools use the shared strict validator",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference corpus searches validate positions before hashing/querying",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "king capture cannot be generated as a legal move",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "same-complex bishop dead positions ignore ownership",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "draw state carries typed reasons and claimability",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "threefold/fifty are claims while fivefold/75 are automatic",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "draw UI distinguishes terminal reasons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "play surface exposes draw claim action only to player to move",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "computer claims an available draw rather than searching another move",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "audited opening seed now grades Nxe5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Lucena fixture is a real bridge-building structure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Philidor fixture uses the defensive third-rank structure",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rook-pawn exercise now includes the opposing rook",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 adversarial regression suite is present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C2 executable runtime probe is present",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "pass": true
+}
+===== repair-c2-runtime-probes.cjs =====
+{
+  "schema": "chessmettle.repair-c2.runtime-probes.v1",
+  "generatedAt": "2026-10-06T16:56:09.608Z",
+  "methodology": "Pure-source TypeScript execution against the C2 chess controller, strict FEN validator, trainer validator, and active curriculum. No browser or network required.",
+  "checks": [
+    {
+      "name": "strict FEN rejects missing kings",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "White must have exactly one king.",
+          "Black must have exactly one king."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects adjacent kings",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Kings may not occupy adjacent squares.",
+          "Both kings cannot be in check in a legal position.",
+          "The side that just moved cannot have left its own king in check."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects nine-file rank",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Rank 8 contains an invalid FEN character."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects invalid side",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Side to move must be 'w' or 'b'."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects phantom en-passant",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "En-passant target has no matching pawn that just advanced two squares."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects nonmoving side in check",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "The side that just moved cannot have left its own king in check."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects back-rank pawn",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Pawn on a1 is illegal because pawns cannot remain on the first or eighth rank."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN rejects impossible castling",
+      "pass": true,
+      "detail": {
+        "valid": false,
+        "normalizedFen": null,
+        "errors": [
+          "Castling right K is inconsistent with the king/rook placement."
+        ]
+      }
+    },
+    {
+      "name": "strict FEN accepts standard start",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "strict FEN accepts legal en-passant state",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "king capture is never a legal generated move",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "same-complex bishops owned by one side are dead position",
+      "pass": true,
+      "detail": {
+        "fen": "7k/8/8/8/8/4B3/8/2B1K3 w - - 0 1",
+        "board": {
+          "h8": {
+            "color": "black",
+            "type": "k"
+          },
+          "e3": {
+            "color": "white",
+            "type": "b"
+          },
+          "c1": {
+            "color": "white",
+            "type": "b"
+          },
+          "e1": {
+            "color": "white",
+            "type": "k"
+          }
+        },
+        "turn": "white",
+        "status": "draw",
+        "result": "draw",
+        "drawReason": "dead-position",
+        "drawClaims": [],
+        "history": [],
+        "halfmoveClock": 0,
+        "fullmoveNumber": 1,
+        "checkSquare": null,
+        "lastMove": null,
+        "positionCounts": {
+          "7k/8/8/8/8/4B3/8/2B1K3 w - -": 1
+        }
+      }
+    },
+    {
+      "name": "threefold is claimable not automatic",
+      "pass": true,
+      "detail": {
+        "result": "ongoing",
+        "claims": [
+          "threefold-repetition"
+        ]
+      }
+    },
+    {
+      "name": "threefold claim records typed terminal reason",
+      "pass": true,
+      "detail": {
+        "reason": "claimed-threefold"
+      }
+    },
+    {
+      "name": "fivefold is automatic",
+      "pass": true,
+      "detail": {
+        "reason": "fivefold-repetition"
+      }
+    },
+    {
+      "name": "fifty-move condition is claimable",
+      "pass": true,
+      "detail": {
+        "result": "ongoing",
+        "claims": [
+          "fifty-move"
+        ]
+      }
+    },
+    {
+      "name": "seventy-five-move condition is automatic",
+      "pass": true,
+      "detail": {
+        "reason": "seventy-five-move"
+      }
+    },
+    {
+      "name": "verified equivalent solution lines validate together",
+      "pass": true,
+      "detail": {
+        "valid": true,
+        "reason": null
+      }
+    },
+    {
+      "name": "first audited puzzle now rewards Nxe5",
+      "pass": true,
+      "detail": {
+        "id": "loose-center-01",
+        "title": "Punish the loose center",
+        "theme": "Tactical awareness",
+        "difficulty": "beginner",
+        "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 1 2",
+        "solution": [
+          "f3e5"
+        ],
+        "intent": "any-winning-move",
+        "lesson": "Black's e5 pawn is undefended in this artificial spare-tempo position. Take it with Nxe5 rather than following a memorized development move. Training must reward the concrete position, not a preferred opening script.",
+        "source": "ChessMettle curated training position"
+      }
+    },
+    {
+      "name": "all active puzzle/endgame positions are strict-valid and solution-complete",
+      "pass": true,
+      "detail": {
+        "invalidCurriculum": []
+      }
+    },
+    {
+      "name": "Lucena uses bridge-building structure instead of immediate promotion",
+      "pass": true,
+      "detail": {
+        "slug": "lucena-position",
+        "name": "Lucena Position",
+        "summary": "The Lucena is the essential winning rook-and-pawn technique: build a bridge to shield the king from checks.",
+        "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+        "goal": "Drive the defending king away, then lift the rook to the fourth rank to prepare the bridge.",
+        "solution": [
+          "c1c8",
+          "d8e7",
+          "c8c4"
+        ],
+        "intent": "demonstrate-technique",
+        "principles": [
+          "Place the rook on the fourth rank to block checks later.",
+          "Keep the enemy king cut off from the pawn."
+        ]
+      }
+    },
+    {
+      "name": "Philidor uses third-rank defensive structure",
+      "pass": true,
+      "detail": {
+        "slug": "philidor-position",
+        "name": "Philidor Position",
+        "summary": "The Philidor is a core defensive rook-ending setup that keeps the attacking king off the sixth rank.",
+        "fen": "8/4k3/r7/4PK2/8/8/8/4R3 b - - 0 1",
+        "goal": "Hold the third rank from the defender's side; do not abandon the barrier before the pawn advances.",
+        "solution": [
+          "a6c6"
+        ],
+        "intent": "demonstrate-technique",
+        "principles": [
+          "Hold the third rank while the enemy king has not advanced.",
+          "Once the pawn moves, check from behind when possible."
+        ]
+      }
+    }
+  ],
+  "passed": 22,
+  "total": 22,
+  "pass": true
+}
+===== repair-c3-engine-semantics-audit.mjs =====
+{
+  "schema": "chessmettle.repair-c3.source-audit.v1",
+  "generatedAt": "2026-10-06T16:56:09.677Z",
+  "phase": "C3 — Engine Semantics",
+  "checks": [
+    {
+      "name": "canonical score union distinguishes cp/mate/terminal/unavailable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical score carries exact/lower/upper bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canonical provenance distinguishes Stockfish/rules/fallback",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 evaluation requires canonical typed score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 parser retains bound and WDL semantics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy conversion refuses unavailable scores rather than fabricating 0cp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "bounded Phase45 scores cannot masquerade as exact legacy evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stockfish UCI parser retains typed score bounds and WDL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "heuristic fallback is explicitly unavailable as an objective score",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective adapter rejects heuristic/untyped output",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective adapter rejects non-exact score bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "derived comparison consumers require comparable exact engine evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "shared engine scheduler exists",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Stockfish adapter uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 session uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "MultiPV uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate verification uses shared scheduler",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "incomplete repetition history is cache-ineligible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cache identity still includes move/repetition history",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Phase45 MultiPV requires one complete depth snapshot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy MultiPV requires one complete depth snapshot",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal outcomes are resolved by chess rules before UCI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "fivefold history can produce an explicit terminal draw",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective hook uses fail-closed Lite evaluation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "objective hook preserves Phase45 terminal semantics",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Deep Analysis reports explicit terminal states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal results do not request unnecessary deep verification",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C3 adversarial regression suite is present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "C3 executable runtime probe is present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "normal build gate executes both C3 source and runtime audits",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "passed": 30,
+  "total": 30,
+  "pass": true
+}
+===== repair-c3-runtime-probes.cjs =====
+{
+  "schema": "chessmettle.repair-c3.runtime-probes.v1",
+  "generatedAt": "2026-10-06T16:56:10.376Z",
+  "methodology": "Pure-source TypeScript execution against C3 engine parsers, scheduler, cache semantics, Phase45 session, Stockfish adapter and C1 review boundary. No browser/network required.",
+  "checks": [
+    {
+      "name": "bound parser recognizes lowerbound",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "bound parser recognizes upperbound",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "Phase45 retains typed cp/bound",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "cp",
+            "cp": 42,
+            "bound": "lowerbound"
+          },
+          "scoreCpSideToMove": 42,
+          "scoreCpWhite": 42,
+          "mateSideToMove": null,
+          "mateWhite": null,
+          "wdlSideToMove": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "wdlWhite": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "depth": 18,
+          "selDepth": 24,
+          "nodes": 12345,
+          "nps": 99999,
+          "pv": [
+            "e2e4",
+            "e7e5"
+          ],
+          "bestMove": "e2e4"
+        }
+      }
+    },
+    {
+      "name": "Phase45 retains WDL",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "cp",
+            "cp": 42,
+            "bound": "lowerbound"
+          },
+          "scoreCpSideToMove": 42,
+          "scoreCpWhite": 42,
+          "mateSideToMove": null,
+          "mateWhite": null,
+          "wdlSideToMove": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "wdlWhite": {
+            "win": 600,
+            "draw": 250,
+            "loss": 150
+          },
+          "depth": 18,
+          "selDepth": 24,
+          "nodes": 12345,
+          "nps": 99999,
+          "pv": [
+            "e2e4",
+            "e7e5"
+          ],
+          "bestMove": "e2e4"
+        }
+      }
+    },
+    {
+      "name": "Phase45 retains typed mate/bound",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "mate",
+            "mateIn": 4,
+            "bound": "upperbound"
+          },
+          "scoreCpSideToMove": null,
+          "scoreCpWhite": null,
+          "mateSideToMove": 4,
+          "mateWhite": 4,
+          "wdlSideToMove": null,
+          "wdlWhite": null,
+          "depth": 20,
+          "selDepth": null,
+          "nodes": null,
+          "nps": null,
+          "pv": [
+            "h5h7",
+            "g8f8"
+          ],
+          "bestMove": "h5h7"
+        }
+      }
+    },
+    {
+      "name": "unavailable Phase45 score never becomes 0cp legacy evidence",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "incomplete history is cache-ineligible",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "complete startpos history is cache-eligible",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "cache identity includes repetition history",
+      "pass": true,
+      "detail": {
+        "keyA": "phase45-rule-v2|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|startpos|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|811c9dc5|e40c292c|complete",
+        "keyB": "phase45-rule-v2|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|startpos|rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1|811c9dc5|2fc0013c|complete"
+      }
+    },
+    {
+      "name": "legacy MultiPV selects deepest complete depth only",
+      "pass": true,
+      "detail": [
+        {
+          "rank": 1,
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 30,
+              "bound": "exact"
+            },
+            "scoreCp": 30,
+            "mateIn": null,
+            "depth": 12,
+            "bestMove": "e2e4",
+            "pv": [
+              "e2e4"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 20,
+              "bound": "exact"
+            },
+            "scoreCp": 20,
+            "mateIn": null,
+            "depth": 12,
+            "bestMove": "d2d4",
+            "pv": [
+              "d2d4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Phase45 MultiPV selects deepest complete depth only",
+      "pass": true,
+      "detail": [
+        {
+          "rank": 1,
+          "rootMove": "e2e4",
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 40,
+              "bound": "exact"
+            },
+            "scoreCpSideToMove": 40,
+            "scoreCpWhite": 40,
+            "mateSideToMove": null,
+            "mateWhite": null,
+            "wdlSideToMove": null,
+            "wdlWhite": null,
+            "depth": 14,
+            "selDepth": null,
+            "nodes": null,
+            "nps": null,
+            "pv": [
+              "e2e4"
+            ],
+            "bestMove": "e2e4"
+          }
+        },
+        {
+          "rank": 2,
+          "rootMove": "d2d4",
+          "evaluation": {
+            "score": {
+              "kind": "cp",
+              "cp": 25,
+              "bound": "exact"
+            },
+            "scoreCpSideToMove": 25,
+            "scoreCpWhite": 25,
+            "mateSideToMove": null,
+            "mateWhite": null,
+            "wdlSideToMove": null,
+            "wdlWhite": null,
+            "depth": 14,
+            "selDepth": null,
+            "nodes": null,
+            "nps": null,
+            "pv": [
+              "d2d4"
+            ],
+            "bestMove": "d2d4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "legacy MultiPV preserves typed mate rather than only fake cp",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "mate",
+            "mateIn": 3,
+            "bound": "upperbound"
+          },
+          "wdl": {
+            "win": 900,
+            "draw": 80,
+            "loss": 20
+          },
+          "scoreCp": 10000,
+          "mateIn": 3,
+          "depth": 14,
+          "bestMove": "h5h7",
+          "pv": [
+            "h5h7",
+            "g8f8"
+          ]
+        }
+      }
+    },
+    {
+      "name": "legacy MultiPV retains WDL",
+      "pass": true,
+      "detail": {
+        "rank": 1,
+        "evaluation": {
+          "score": {
+            "kind": "mate",
+            "mateIn": 3,
+            "bound": "upperbound"
+          },
+          "wdl": {
+            "win": 900,
+            "draw": 80,
+            "loss": 20
+          },
+          "scoreCp": 10000,
+          "mateIn": 3,
+          "depth": 14,
+          "bestMove": "h5h7",
+          "pv": [
+            "h5h7",
+            "g8f8"
+          ]
+        }
+      }
+    },
+    {
+      "name": "heuristic MultiPV fallback remains unscored",
+      "pass": true,
+      "detail": [
+        {
+          "rank": 1,
+          "rootMove": "d2d4",
+          "evaluation": null,
+          "source": "fallback"
+        },
+        {
+          "rank": 2,
+          "rootMove": "e2e4",
+          "evaluation": null,
+          "source": "fallback"
+        },
+        {
+          "rank": 3,
+          "rootMove": "c2c4",
+          "evaluation": null,
+          "source": "fallback"
+        }
+      ]
+    },
+    {
+      "name": "offline heuristic cannot become objective evaluation",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "offline play remains usable with labelled fallback",
+      "pass": true,
+      "detail": {
+        "bestMove": "h2h4",
+        "score": {
+          "kind": "unavailable",
+          "reason": "heuristic-fallback:stockfish-unavailable"
+        }
+      }
+    },
+    {
+      "name": "terminal checkmate remains exact when Stockfish is offline",
+      "pass": true,
+      "detail": {
+        "score": {
+          "kind": "terminal",
+          "outcome": {
+            "kind": "checkmate",
+            "winner": "white"
+          }
+        },
+        "scoreCp": -100000,
+        "mateIn": -1,
+        "depth": 0,
+        "bestMove": null,
+        "pv": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": null,
+          "net": null,
+          "source": "rules",
+          "historyComplete": false,
+          "fallback": false
+        }
+      }
+    },
+    {
+      "name": "Phase45 checkmate bypasses UCI",
+      "pass": true,
+      "detail": {
+        "readiness": "pass",
+        "terminal": {
+          "kind": "checkmate",
+          "winner": "white"
+        },
+        "available": true,
+        "stale": false,
+        "cancelled": false,
+        "cacheHit": false,
+        "bestMove": null,
+        "lines": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": "19.0.0",
+          "net": null,
+          "assetVariant": "full-single",
+          "workerUrl": "/assets/stockfish/stockfish-19-single.js",
+          "budget": {
+            "modeRequested": "deep",
+            "modeActual": "deep",
+            "intent": "best-move",
+            "threads": 1,
+            "hashMb": 64,
+            "depth": 19,
+            "moveTimeMs": 1800,
+            "multiPv": 1,
+            "reasons": [
+              "MultiPV=1 reserved for strongest best-move search."
+            ]
+          },
+          "cacheKey": "phase45-rule-v2|7k/6Q1/6K1/8/8/8/8/8 b - - 0 1|unknown||811c9dc5|811c9dc5|current-fen-only|stockfish-19-full-single|engine:19.0.0|net:unknown|deep|best-move|1|64|19|1800|1|searchmoves:",
+          "historyComplete": false,
+          "requestId": 1,
+          "elapsedMs": null,
+          "completedDepth": null,
+          "nodes": null,
+          "actualFallback": null,
+          "uciOptionsAdvertised": [],
+          "uciOptionsApplied": [],
+          "searchMoves": []
+        },
+        "reviewReasons": [
+          "Full pre-FEN repetition history was not supplied; current six-field FEN is exact but prior repetition state cannot be reconstructed for engine search.",
+          "Position is terminal by the ChessMettle rules engine; no UCI search was required."
+        ]
+      }
+    },
+    {
+      "name": "terminal result is not deep-verified",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "dead position is explicit terminal draw",
+      "pass": true,
+      "detail": {
+        "readiness": "pass",
+        "terminal": {
+          "kind": "draw",
+          "winner": null,
+          "reason": "dead-position"
+        },
+        "available": true,
+        "stale": false,
+        "cancelled": false,
+        "cacheHit": false,
+        "bestMove": null,
+        "lines": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": "19.0.0",
+          "net": null,
+          "assetVariant": "full-single",
+          "workerUrl": "/assets/stockfish/stockfish-19-single.js",
+          "budget": {
+            "modeRequested": "deep",
+            "modeActual": "deep",
+            "intent": "best-move",
+            "threads": 1,
+            "hashMb": 64,
+            "depth": 19,
+            "moveTimeMs": 1800,
+            "multiPv": 1,
+            "reasons": [
+              "MultiPV=1 reserved for strongest best-move search."
+            ]
+          },
+          "cacheKey": "phase45-rule-v2|7k/8/8/8/8/4B3/8/2B1K3 w - - 0 1|unknown||811c9dc5|811c9dc5|current-fen-only|stockfish-19-full-single|engine:19.0.0|net:unknown|deep|best-move|1|64|19|1800|1|searchmoves:",
+          "historyComplete": false,
+          "requestId": 1,
+          "elapsedMs": null,
+          "completedDepth": null,
+          "nodes": null,
+          "actualFallback": null,
+          "uciOptionsAdvertised": [],
+          "uciOptionsApplied": [],
+          "searchMoves": []
+        },
+        "reviewReasons": [
+          "Full pre-FEN repetition history was not supplied; current six-field FEN is exact but prior repetition state cannot be reconstructed for engine search.",
+          "Position is terminal by the ChessMettle rules engine; no UCI search was required."
+        ]
+      }
+    },
+    {
+      "name": "75-move terminal draw bypasses UCI",
+      "pass": true,
+      "detail": {
+        "readiness": "pass",
+        "terminal": {
+          "kind": "draw",
+          "winner": null,
+          "reason": "seventy-five-move"
+        },
+        "available": true,
+        "stale": false,
+        "cancelled": false,
+        "cacheHit": false,
+        "bestMove": null,
+        "lines": [],
+        "provenance": {
+          "providerId": "chessmettle-rules",
+          "engineName": null,
+          "engineVersion": "19.0.0",
+          "net": null,
+          "assetVariant": "full-single",
+          "workerUrl": "/assets/stockfish/stockfish-19-single.js",
+          "budget": {
+            "modeRequested": "deep",
+            "modeActual": "deep",
+            "intent": "best-move",
+            "threads": 1,
+            "hashMb": 64,
+            "depth": 19,
+            "moveTimeMs": 1800,
+            "multiPv": 1,
+            "reasons": [
+              "MultiPV=1 reserved for strongest best-move search."
+            ]
+          },
+          "cacheKey": "phase45-rule-v2|4k3/8/8/8/8/8/R7/4K3 w - - 150 76|unknown||811c9dc5|811c9dc5|current-fen-only|stockfish-19-full-single|engine:19.0.0|net:unknown|deep|best-move|1|64|19|1800|1|searchmoves:",
+          "historyComplete": false,
+          "requestId": 1,
+          "elapsedMs": null,
+          "completedDepth": null,
+          "nodes": null,
+          "actualFallback": null,
+          "uciOptionsAdvertised": [],
+          "uciOptionsApplied": [],
+          "searchMoves": []
+        },
+        "reviewReasons": [
+          "Full pre-FEN repetition history was not supplied; current six-field FEN is exact but prior repetition state cannot be reconstructed for engine search.",
+          "Position is terminal by the ChessMettle rules engine; no UCI search was required."
+        ]
+      }
+    },
+    {
+      "name": "complete-history result is cache reusable",
+      "pass": true,
+      "detail": {
+        "factories": 1,
+        "c1": false,
+        "c2": true
+      }
+    },
+    {
+      "name": "unknown-history result is never cross-request cached",
+      "pass": true,
+      "detail": {
+        "factories": 3
+      }
+    },
+    {
+      "name": "real Stockfish evaluation carries canonical cp semantics",
+      "pass": true,
+      "detail": {
+        "score": {
+          "kind": "cp",
+          "cp": 31,
+          "bound": "exact"
+        },
+        "scoreCp": 31,
+        "mateIn": null,
+        "depth": 14,
+        "bestMove": "e2e4",
+        "pv": [
+          "e2e4",
+          "e7e5"
+        ],
+        "wdl": {
+          "win": 550,
+          "draw": 300,
+          "loss": 150
+        },
+        "provenance": {
+          "providerId": "stockfish-19-lite",
+          "engineName": "Stockfish 19 C3 Probe",
+          "engineVersion": "19.0.0",
+          "net": null,
+          "source": "stockfish",
+          "historyComplete": false,
+          "fallback": false
+        }
+      }
+    },
+    {
+      "name": "real Stockfish evaluation carries WDL/provenance",
+      "pass": true,
+      "detail": {
+        "score": {
+          "kind": "cp",
+          "cp": 31,
+          "bound": "exact"
+        },
+        "scoreCp": 31,
+        "mateIn": null,
+        "depth": 14,
+        "bestMove": "e2e4",
+        "pv": [
+          "e2e4",
+          "e7e5"
+        ],
+        "wdl": {
+          "win": 550,
+          "draw": 300,
+          "loss": 150
+        },
+        "provenance": {
+          "providerId": "stockfish-19-lite",
+          "engineName": "Stockfish 19 C3 Probe",
+          "engineVersion": "19.0.0",
+          "net": null,
+          "source": "stockfish",
+          "historyComplete": false,
+          "fallback": false
+        }
+      }
+    },
+    {
+      "name": "bound-only Stockfish score is not consumed as exact objective evidence",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "shared scheduler prevents overlapping local engine searches",
+      "pass": true,
+      "detail": {
+        "maxActive": 1,
+        "order": [
+          "start-1",
+          "end-1",
+          "start-2",
+          "end-2",
+          "start-3",
+          "end-3"
+        ]
+      }
+    },
+    {
+      "name": "scheduler drains cleanly",
+      "pass": true,
+      "detail": {
+        "active": 0,
+        "queued": 0
+      }
+    },
+    {
+      "name": "C1 fail-closed review still rejects missing objective evaluation",
+      "pass": true,
+      "detail": {}
+    }
+  ],
+  "passed": 29,
+  "total": 29,
+  "pass": true
+}
+===== repair-c4-learning-science-audit.mjs =====
+PASS calculation requires qualified pre-reveal traces
+PASS candidate count proxy removed
+PASS intended-line length proxy removed
+PASS calculation dimensions can remain null
+PASS conversion uses opportunity denominator
+PASS defense uses opportunity denominator
+PASS empty opportunity sets remain null
+PASS training events distinguish evidence kind
+PASS interventions carry stable IDs
+PASS outcomes carry explicit stage
+PASS MRI ignores ordinary practice as intervention evidence
+PASS MRI requires intervention id
+PASS MRI requires explicit outcome score
+PASS MRI rejects assisted intervention outcomes
+PASS MetaCoach does not synthesize transfer
+PASS MetaCoach reads explicit transfer only
+PASS MetaCoach scenarios can remain unqualified
+PASS forecast horizons can remain null
+PASS scenario forecasts are labelled forecast-only
+PASS structural diversity no longer becomes generalization evidence
+PASS causal hypotheses are capped provisional pre-intervention
+PASS prediction errors tolerate absent predictions
+PASS transfer observations still require real held-out attempts
+PASS predicted effects still cannot become transfer observations
+
+Repair C4 source audit: 24/24 PASS
+===== repair-c4-runtime-probes.cjs =====
+PASS legacy verbose trace is not measured
+PASS qualified pre-reveal trace produces measured fingerprint
+PASS three distinct blind items establish trustworthy benchmark
+PASS repeat does not add independent transfer
+PASS predicted effects never become observations
+PASS ordinary practice creates no intervention effect
+PASS qualified intervention outcomes create effect record
+PASS effect keeps explicit transfer stage
+
+Repair C4 runtime probes: 8/8 PASS
+===== repair-c5-release-source-audit.mjs =====
+PASS C1-C4 source gates retained
+PASS C5 source gate is in normal build
+PASS C5 adversarial probes are in normal build
+PASS C5 built gate is after Vite output
+PASS test setup self-heals matchMedia
+PASS host scan uses endpoint extraction
+PASS host scan no longer blocks free-text preview regex
+PASS host scan no longer blocks free-text staging regex
+PASS production corpus claim remains fail-closed
+PASS 100M claim remains fail-closed
+PASS Deep claim remains fail-closed
+PASS Maximum claim remains fail-closed
+PASS device evidence gate exists
+PASS operator evidence gate exists
+PASS C5 deployed operator evidence gate exists
+PASS live PWA gate exists
+PASS security gate retained
+PASS deployment baseline gate retained
+PASS performance budget retained
+PASS forbidden-host gate retained
+PASS source maps remain forbidden in build security
+PASS backend stable baseline exists
+PASS Caffeine manifests retained
+PASS Caffeine package imports retained
+PASS C5 UserLAnd validator ships
+PASS C5 operator evidence template ships
+PASS adaptive mistake-pattern aggregation preserves the ReviewPattern union
+PASS review ledger stores qualified opportunity denominators
+PASS digital twin requires qualified calculation dimensions
+PASS player representation omits unknown calculation dimensions
+PASS Meta-Coach marks unqualified generalization explicitly
+PASS scenario resizing preserves null forecasts
+PASS C5.1 official gate runner covers typecheck/test/check/build
+PASS release status requires official gate report
+PASS deployment hook emits env before built audit
+PASS objective review requires semantically comparable scores
+PASS manual review aborts unqualified engine sequence
+PASS automated review aborts unavailable/unqualified sentinel
+PASS review ledger refuses unqualified writes
+PASS training evidence persists durable task identity
+PASS trainer consults durable history on mount
+PASS portable coaching includes exposure histories
+PASS portable restore conservatively merges append-only evidence
+PASS calculation response locks before feedback
+PASS calculation candidate quality accepts near-equal MultiPV roots
+PASS repeated endgame practice cannot become stable mastery
+PASS terminal game states are absorbing
+PASS Move Lab handles terminal outcomes before reply search
+PASS mate-in-two task carries an equivalent Rb1 line
+PASS opposition and king-pawn practice carry equivalent first moves
+PASS finish-development seed accepts d3 alternative
+PASS trainer preserves shared-prefix alternative candidates
+PASS trainer requires explicit promotion choice
+
+Repair C5 source audit: 53/53 PASS
+===== repair-c5-adversarial-probes.cjs =====
+PASS benign preview/staging prose is allowed
+PASS Caffeine draft host is blocked
+PASS localhost URL is blocked
+PASS staging host is blocked
+PASS preview host is blocked
+PASS CLI host scan accepts benign prose
+PASS CLI host scan rejects real preview endpoint
+PASS unqualified corpus cannot be claimed
+PASS uncertified full engines cannot be claimed
+PASS missing required physical-device evidence blocks
+PASS missing deployed operator evidence blocks
+PASS test harness repairs matchMedia after each test
+PASS adaptive training focus type is tied to stored mistake schema
+PASS scenario scaling preserves unknown forecasts
+PASS unknown calculation dimensions do not become representation scores
+PASS unknown candidate-generation score cannot create candidate-entropy prediction
+PASS unavailable objective sentinel is not comparable
+PASS unavailable sentinel cannot manufacture a perfect review
+PASS terminal rules state is absorbing
+PASS equivalent mate-in-two Rb1 line validates
+PASS ten repetitions cannot create stable concept mastery
+PASS reveal survives task alias/remount identity
+PASS portable restore preserves local and imported exposure history
+
+Repair C5 adversarial probes: 23/23 PASS
+[phase8-final] PASS release-runner: strict Caffeine/build/live/device evidence chain is present
+[phase8-final] PASS stable-baseline: 1899 byte predecessor baseline retained
+[phase8-final] PASS migration-history: October 5 folded metrics migration retained for real upgrade check
+[phase8-final] PASS url-inventory: 336 unique public URLs preserved
+[phase8-final] PASS capability-honesty: corpus tier NONE; 100M claim=false
+[phase8-final] PASS pwa-boundary: private product routes excluded from runtime cache
+[phase8-final] PASS ads-honesty: no fabricated publisher id committed
+[phase8-final] PASS evidence-template: manual/runtime fields default to unproven
+[phase8-final] PASS 8/8
+[PASS] Quick/Deep/Maximum remain separate engine identities — No Lite-as-full relabelling.
+[PASS] Deep explicitly falls back to Quick — Deep remains usable without misrepresenting the provider.
+[PASS] Maximum has full fallback chain — Maximum → Deep → Quick is explicit in provenance.
+[PASS] Requested mode preserved in fallback provenance — UI/analytics can distinguish requested vs actual tier.
+[PASS] Readiness preflight validates local full-asset manifest — Large WASM is not downloaded merely to paint readiness.
+[PASS] Maximum checks browser isolation/threading — Maximum cannot claim readiness on unsupported browsers/devices.
+[PASS] Engine readiness UI is wired into real deep analysis — Status is user-visible in the actual analysis surface.
+[PASS] Full Stockfish vendor script remains pinned — Acquisition is deterministic/pinned.
+[PASS] Static full-engine integrity verifier remains present — Production promotion requires local hash evidence.
+[PASS] Optional Lc0/Maia remain same-origin/checksum gated — No frontend secrets or unqualified checkpoint activation.
+[PASS] Optional models cannot override Stockfish authority — Lc0/Maia remain supplementary.
+[PASS] Phase 4 package scripts are available — UserLAnd can acquire, verify and audit explicitly.
+[PASS] Real .old upgrade baseline preserved — Deployment repair baseline is still present.
+[PASS] Phase 48 production architecture preserved — Engine work did not overwrite corpus architecture.
+[PASS] Phase 1/2/3 handoffs preserved — Cumulative package provenance remains intact.
+
+Phase 4 source audit: 15/15 PASS.
+[RUNTIME-ASSETS REVIEW] Full Stockfish binaries are not bundled in this source environment. Quick is operational; Deep/Maximum use explicit fallback until UserLAnd vendoring + verification completes.
+PASS Reference Explorer page exists
+PASS Reference position panel exists
+PASS Runtime corpus repository exists
+PASS HTTP corpus query gateway exists
+PASS Reference route registered
+PASS Analysis exposes reference evidence
+PASS Intelligence directory exposes Reference Explorer
+PASS Runtime requires storage and query endpoints
+PASS Runtime hashes normalized FEN
+PASS 10m production config exists
+PASS 25m production config exists
+PASS 50m production config exists
+PASS 100m production config exists
+PASS No fabricated production corpus claim
+PASS Bulk corpus remains outside app package
+PASS .old stable backend baseline preserved
+PASS Phase labels removed from player UI
+PASS Implementation jargon removed from normal player UI
+PASS Engine status is player-facing
+PASS Directory copy is player-facing
+
+Phase 5 corpus/reference audit: 20 PASS / 0 BLOCK
+{
+  "phase": 7,
+  "checks": 143,
+  "passed": 143,
+  "failed": 0,
+  "failures": []
+}
+[phase5-ads-config] PASS — advertising disabled; no provider request will be emitted.
+Stockfish vendor assets verified.
